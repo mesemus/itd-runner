@@ -1,0 +1,432 @@
+extracting messages from invenio_pidstore/__init__.py (encoding="utf-8")
+extracting messages from invenio_pidstore/admin.py (encoding="utf-8")
+extracting messages from invenio_pidstore/cli.py (encoding="utf-8")
+extracting messages from invenio_pidstore/config.py (encoding="utf-8")
+extracting messages from invenio_pidstore/errors.py (encoding="utf-8")
+extracting messages from invenio_pidstore/ext.py (encoding="utf-8")
+extracting messages from invenio_pidstore/fetchers.py (encoding="utf-8")
+extracting messages from invenio_pidstore/minters.py (encoding="utf-8")
+extracting messages from invenio_pidstore/models.py (encoding="utf-8")
+extracting messages from invenio_pidstore/proxies.py (encoding="utf-8")
+extracting messages from invenio_pidstore/resolver.py (encoding="utf-8")
+extracting messages from invenio_pidstore/alembic/734dbec0f3f8_change_datetime_types.py (encoding="utf-8")
+extracting messages from invenio_pidstore/alembic/999c62899c20_create_pidstore_tables.py (encoding="utf-8")
+extracting messages from invenio_pidstore/alembic/f615cee99600_create_pidstore_branch.py (encoding="utf-8")
+extracting messages from invenio_pidstore/providers/__init__.py (encoding="utf-8")
+extracting messages from invenio_pidstore/providers/base.py (encoding="utf-8")
+extracting messages from invenio_pidstore/providers/datacite.py (encoding="utf-8")
+extracting messages from invenio_pidstore/providers/recordid.py (encoding="utf-8")
+extracting messages from invenio_pidstore/providers/recordid_v2.py (encoding="utf-8")
+writing PO template file to /dev/null
+ Image postgres:18 Pulling 
+ Image redis:7 Pulling 
+ 8e4857f35fce Pulling fs layer 0B
+ c1436cf65049 Pulling fs layer 0B
+ 7cb67b3b537a Pulling fs layer 0B
+ a1361b767ece Pulling fs layer 0B
+ 40748add9f4f Pulling fs layer 0B
+ 0f12a37b90bb Pulling fs layer 0B
+ 84a852dae169 Pulling fs layer 0B
+ edf2405c6afe Pulling fs layer 0B
+ 1c59edd7eb40 Pulling fs layer 0B
+ 61061a425fb0 Pulling fs layer 0B
+ 0afa8bd0fe3a Pulling fs layer 0B
+ 7fe3468bf416 Pulling fs layer 0B
+ 817018563f08 Pulling fs layer 0B
+ dcadfd589ed7 Pulling fs layer 0B
+ b1dd3d113aab Pulling fs layer 0B
+ fb36845717af Pulling fs layer 0B
+ a13218a43344 Pulling fs layer 0B
+ 3ed90300cc1a Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 8e4857f35fce Download complete 0B
+ 3ed90300cc1a Download complete 0B
+ 4f4fb700ef54 Already exists 0B
+ 7cb67b3b537a Download complete 0B
+ 0f12a37b90bb Downloading 4.194MB
+ 817018563f08 Download complete 0B
+ b1dd3d113aab Downloading 3.146MB
+ c1436cf65049 Download complete 0B
+ 40748add9f4f Downloading 7.34MB
+ edf2405c6afe Downloading 4.194MB
+ 1c59edd7eb40 Download complete 0B
+ dcadfd589ed7 Download complete 0B
+ 61061a425fb0 Download complete 0B
+ a1361b767ece Downloading 5.243MB
+ 84a852dae169 Download complete 0B
+ fb36845717af Download complete 0B
+ a13218a43344 Downloading 2.097MB
+ 7fe3468bf416 Download complete 0B
+ 0afa8bd0fe3a Download complete 0B
+ 59e8b6ceb028 Download complete 0B
+ b1dd3d113aab Downloading 13.63MB
+ a13218a43344 Downloading 13.63MB
+ 3c65b9afb00e Download complete 0B
+ 971ecd1c75ec Download complete 0B
+ 0f12a37b90bb Download complete 0B
+ 40748add9f4f Downloading 18.87MB
+ edf2405c6afe Downloading 15.73MB
+ 592e13125349 Download complete 0B
+ a1361b767ece Download complete 0B
+ 40748add9f4f Download complete 0B
+ edf2405c6afe Downloading 33.55MB
+ b1dd3d113aab Download complete 0B
+ a13218a43344 Download complete 0B
+ b1dd3d113aab Extracting 1B
+ 40748add9f4f Extracting 1B
+ edf2405c6afe Downloading 54.53MB
+ b1dd3d113aab Extracting 1B
+ 40748add9f4f Extracting 1B
+ edf2405c6afe Downloading 76.55MB
+ b1dd3d113aab Extracting 1B
+ 40748add9f4f Extracting 1B
+ edf2405c6afe Downloading 98.57MB
+ b1dd3d113aab Extracting 1B
+ 40748add9f4f Extracting 1B
+ edf2405c6afe Downloading 118.5MB
+ b1dd3d113aab Extracting 1B
+ 40748add9f4f Extracting 1B
+ edf2405c6afe Download complete 0B
+ b1dd3d113aab Extracting 1B
+ 40748add9f4f Extracting 1B
+ b1dd3d113aab Extracting 1B
+ 40748add9f4f Extracting 1B
+ b1dd3d113aab Extracting 1B
+ 40748add9f4f Extracting 1B
+ b1dd3d113aab Extracting 1B
+ 40748add9f4f Extracting 1B
+ b1dd3d113aab Extracting 1B
+ 40748add9f4f Extracting 1B
+ b1dd3d113aab Extracting 1B
+ 40748add9f4f Pull complete 0B
+ 8e4857f35fce Pull complete 0B
+ b1dd3d113aab Extracting 2B
+ 0f12a37b90bb Extracting 1B
+ dcadfd589ed7 Pull complete 0B
+ fb36845717af Pull complete 0B
+ 0f12a37b90bb Pull complete 0B
+ b1dd3d113aab Pull complete 0B
+ a13218a43344 Extracting 1B
+ a13218a43344 Extracting 1B
+ c1436cf65049 Extracting 1B
+ c1436cf65049 Pull complete 0B
+ a13218a43344 Extracting 1B
+ a1361b767ece Extracting 1B
+ a13218a43344 Extracting 1B
+ a1361b767ece Extracting 1B
+ 3ed90300cc1a Pull complete 0B
+ 4f4fb700ef54 Pull complete 0B
+ 817018563f08 Pull complete 0B
+ a13218a43344 Pull complete 0B
+ Image redis:7 Pulled 
+ 84a852dae169 Extracting 1B
+ a1361b767ece Pull complete 0B
+ 84a852dae169 Pull complete 0B
+ 7fe3468bf416 Pull complete 0B
+ 0afa8bd0fe3a Pull complete 0B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 2B
+ edf2405c6afe Extracting 2B
+ edf2405c6afe Extracting 2B
+ edf2405c6afe Extracting 2B
+ edf2405c6afe Extracting 2B
+ edf2405c6afe Extracting 2B
+ edf2405c6afe Extracting 2B
+ edf2405c6afe Extracting 2B
+ edf2405c6afe Extracting 2B
+ 7cb67b3b537a Pull complete 0B
+ 1c59edd7eb40 Pull complete 0B
+ 61061a425fb0 Pull complete 0B
+ edf2405c6afe Pull complete 0B
+ Image postgres:18 Pulled 
+ Network docker_services_cli_default Creating 
+ Network docker_services_cli_default Created 
+ Container docker_services_cli-postgresql-1 Creating 
+ Container docker_services_cli-redis-1 Creating 
+ Container docker_services_cli-postgresql-1 Created 
+ Container docker_services_cli-redis-1 Created 
+ Container docker_services_cli-redis-1 Starting 
+ Container docker_services_cli-postgresql-1 Starting 
+ Container docker_services_cli-postgresql-1 Started 
+ Container docker_services_cli-redis-1 Started 
+::warning file=workdir/tests/invenio-pidstore/original/tests/conftest.py,line=21::@pytest.yield_fixture is deprecated.%0AUse @pytest.fixture instead; they are the same.
+::warning file=workdir/tests/invenio-pidstore/original/tests/conftest.py,line=45::@pytest.yield_fixture is deprecated.%0AUse @pytest.fixture instead; they are the same.
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original
+configfile: pyproject.toml
+testpaths: tests, invenio_pidstore
+plugins: github-actions-annotate-failures-0.4.2, black-0.6.0, isort-4.0.0, invenio-4.1.0, pydocstyle-2.4.0, cov-7.1.0, flask-1.3.0, platformdirs-4.14.9, pycodestyle-2.5.0
+collected 124 items
+::warning file=workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/flask_admin/contrib/__init__.py,line=2::pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+::warning file=workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/flask_admin/contrib/__init__.py,line=2::Deprecated call to `pkg_resources.declare_namespace('flask_admin.contrib')`.%0AImplementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+::warning file=workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/pkg_resources/__init__.py,line=2560::Deprecated call to `pkg_resources.declare_namespace('flask_admin')`.%0AImplementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+
+tests/conftest.py ...                                                    [  2%]
+tests/test_admin.py .....                                                [  6%]
+tests/test_cli.py ...::warning file=workdir/tests/invenio-pidstore/original/tests/test_cli.py,line=23::'isolated_filesystem' is deprecated and will be removed in Click 9.0. Use 'tempfile.TemporaryDirectory' or pytest's 'tmp_path' fixture with absolute paths instead.
+.::warning file=workdir/tests/invenio-pidstore/original/tests/test_cli.py,line=133::'isolated_filesystem' is deprecated and will be removed in Click 9.0. Use 'tempfile.TemporaryDirectory' or pytest's 'tmp_path' fixture with absolute paths instead.
+.::warning file=workdir/tests/invenio-pidstore/original/tests/test_cli.py,line=248::'isolated_filesystem' is deprecated and will be removed in Click 9.0. Use 'tempfile.TemporaryDirectory' or pytest's 'tmp_path' fixture with absolute paths instead.
+                                                  [ 10%]
+tests/test_ext.py .......                                                [ 16%]
+tests/test_fetchers.py ....::warning file=workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py,line=1413::unclosed database in <sqlite3.Connection object at 0x74fc1a273880>
+::warning file=workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py,line=1413::unclosed database in <sqlite3.Connection object at 0x74fc1a2c66b0>
+::warning file=workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py,line=1413::unclosed database in <sqlite3.Connection object at 0x74fc1a2c6b60>
+::warning file=workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py,line=1413::unclosed database in <sqlite3.Connection object at 0x74fc1a23e110>
+::warning file=workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py,line=1413::unclosed database in <sqlite3.Connection object at 0x74fc19f36020>
+.                                             [ 20%]
+tests/test_invenio_pidstore.py ...s............                          [ 33%]
+tests/test_minters.py .....                                              [ 37%]
+tests/test_providers.py ...........::warning file=workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/event/attr.py,line=516::unclosed database in <sqlite3.Connection object at 0x74fc1a2c4400>
+::warning file=workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/event/attr.py,line=516::unclosed database in <sqlite3.Connection object at 0x74fc1a23df30>
+::warning file=workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/event/attr.py,line=516::unclosed database in <sqlite3.Connection object at 0x74fc19eec5e0>
+.                                     [ 46%]
+tests/test_recordidentifier.py ...                                       [ 49%]
+tests/test_resolver.py .....                                             [ 53%]
+invenio_pidstore/__init__.py ....                                        [ 56%]
+invenio_pidstore/admin.py ...                                            [ 58%]
+invenio_pidstore/alembic/734dbec0f3f8_change_datetime_types.py ...       [ 61%]
+invenio_pidstore/alembic/999c62899c20_create_pidstore_tables.py ...      [ 63%]
+invenio_pidstore/alembic/f615cee99600_create_pidstore_branch.py ...      [ 66%]
+invenio_pidstore/cli.py ...                                              [ 68%]
+invenio_pidstore/config.py ...                                           [ 70%]
+invenio_pidstore/errors.py ...                                           [ 73%]
+invenio_pidstore/ext.py ...                                              [ 75%]
+invenio_pidstore/fetchers.py ...                                         [ 78%]
+invenio_pidstore/minters.py ...                                          [ 80%]
+invenio_pidstore/models.py ...                                           [ 83%]
+invenio_pidstore/providers/__init__.py ...                               [ 85%]
+invenio_pidstore/providers/base.py ...                                   [ 87%]
+invenio_pidstore/providers/datacite.py ...                               [ 90%]
+invenio_pidstore/providers/recordid.py ...                               [ 92%]
+invenio_pidstore/providers/recordid_v2.py ...                            [ 95%]
+invenio_pidstore/proxies.py ...                                          [ 97%]
+invenio_pidstore/resolver.py ...                                         [100%]
+
+=============================== warnings summary ===============================
+tests/conftest.py:21
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/tests/conftest.py:21: PytestDeprecationWarning: @pytest.yield_fixture is deprecated.
+  Use @pytest.fixture instead; they are the same.
+    @pytest.yield_fixture()
+
+tests/conftest.py:45
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/tests/conftest.py:45: PytestDeprecationWarning: @pytest.yield_fixture is deprecated.
+  Use @pytest.fixture instead; they are the same.
+    @pytest.yield_fixture()
+
+.venv/lib/python3.14/site-packages/flask_admin/contrib/__init__.py:2
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/flask_admin/contrib/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+    __import__('pkg_resources').declare_namespace(__name__)
+
+.venv/lib/python3.14/site-packages/flask_admin/contrib/__init__.py:2
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/flask_admin/contrib/__init__.py:2: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('flask_admin.contrib')`.
+  Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+    __import__('pkg_resources').declare_namespace(__name__)
+
+.venv/lib/python3.14/site-packages/pkg_resources/__init__.py:2560
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/pkg_resources/__init__.py:2560: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('flask_admin')`.
+  Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+    declare_namespace(parent)
+
+tests/test_cli.py::test_pid_creation
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/tests/test_cli.py:23: DeprecationWarning: 'isolated_filesystem' is deprecated and will be removed in Click 9.0. Use 'tempfile.TemporaryDirectory' or pytest's 'tmp_path' fixture with absolute paths instead.
+    with runner.isolated_filesystem():
+
+tests/test_cli.py::test_pid_assign
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/tests/test_cli.py:133: DeprecationWarning: 'isolated_filesystem' is deprecated and will be removed in Click 9.0. Use 'tempfile.TemporaryDirectory' or pytest's 'tmp_path' fixture with absolute paths instead.
+    with runner.isolated_filesystem():
+
+tests/test_cli.py::test_pid_unassign
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/tests/test_cli.py:248: DeprecationWarning: 'isolated_filesystem' is deprecated and will be removed in Click 9.0. Use 'tempfile.TemporaryDirectory' or pytest's 'tmp_path' fixture with absolute paths instead.
+    with runner.isolated_filesystem():
+
+tests/test_fetchers.py::test_recid_fetcher_v2
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py:1413: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a273880>
+    (k, obj.__dict__[k]) for k in names.difference(kw) if k in obj.__dict__
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_fetchers.py::test_recid_fetcher_v2
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py:1413: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a2c66b0>
+    (k, obj.__dict__[k]) for k in names.difference(kw) if k in obj.__dict__
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_fetchers.py::test_recid_fetcher_v2
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py:1413: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a2c6b60>
+    (k, obj.__dict__[k]) for k in names.difference(kw) if k in obj.__dict__
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_fetchers.py::test_recid_fetcher_v2
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py:1413: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a23e110>
+    (k, obj.__dict__[k]) for k in names.difference(kw) if k in obj.__dict__
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_fetchers.py::test_recid_fetcher_v2
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py:1413: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19f36020>
+    (k, obj.__dict__[k]) for k in names.difference(kw) if k in obj.__dict__
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_providers.py::test_datacite_sync
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/event/attr.py:516: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a2c4400>
+    fn(*args, **kw)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_providers.py::test_datacite_sync
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/event/attr.py:516: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a23df30>
+    fn(*args, **kw)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_providers.py::test_datacite_sync
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/sqlalchemy/event/attr.py:516: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19eec5e0>
+    fn(*args, **kw)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/invenio-pidstore/original_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.10-final-0 _______________
+
+Name                                                              Stmts   Miss  Cover   Missing
+-----------------------------------------------------------------------------------------------
+invenio_pidstore/__init__.py                                          4      0   100%
+invenio_pidstore/admin.py                                            30      0   100%
+invenio_pidstore/alembic/734dbec0f3f8_change_datetime_types.py       13      6    54%   21-23, 28-30
+invenio_pidstore/alembic/999c62899c20_create_pidstore_tables.py      21     12    43%   19-44, 59-64
+invenio_pidstore/alembic/f615cee99600_create_pidstore_branch.py       8      0   100%
+invenio_pidstore/cli.py                                              73      0   100%
+invenio_pidstore/config.py                                            5      0   100%
+invenio_pidstore/errors.py                                           25      0   100%
+invenio_pidstore/ext.py                                              60      1    98%   140
+invenio_pidstore/fetchers.py                                         13      0   100%
+invenio_pidstore/minters.py                                          16      0   100%
+invenio_pidstore/models.py                                          245      0   100%
+invenio_pidstore/providers/__init__.py                                0      0   100%
+invenio_pidstore/providers/base.py                                   31      0   100%
+invenio_pidstore/providers/datacite.py                               94      0   100%
+invenio_pidstore/providers/recordid.py                               18      0   100%
+invenio_pidstore/providers/recordid_v2.py                            32      0   100%
+invenio_pidstore/proxies.py                                           4      0   100%
+invenio_pidstore/resolver.py                                         29      2    93%   59-60
+-----------------------------------------------------------------------------------------------
+TOTAL                                                               721     21    97%
+================= 123 passed, 1 skipped, 16 warnings in 14.67s =================
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a111b70>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a112020>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a1113f0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a111d50>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a1136a0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1b9698a0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19f37f10>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19e587c0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19e59d50>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1b9694e0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a6072e0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19f36110>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19f35d50>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19eef4c0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19f362f0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a2c4310>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a2c48b0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a606d40>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19eefa60>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19eeef20>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19eee6b0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19dec7c0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19eedf30>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a272b60>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19eee3e0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19f375b0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a2c4040>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc1a2c7100>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19eec8b0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19eee4d0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pidstore/original/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x74fc19dedb70>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ Container docker_services_cli-postgresql-1 Stopping 
+ Container docker_services_cli-redis-1 Stopping 
+ Container docker_services_cli-postgresql-1 Stopped 
+ Container docker_services_cli-postgresql-1 Removing 
+ Container docker_services_cli-redis-1 Stopped 
+ Container docker_services_cli-redis-1 Removing 
+ Container docker_services_cli-postgresql-1 Removed 
+ Container docker_services_cli-redis-1 Removed 
+ Network docker_services_cli_default Removing 
+ Network docker_services_cli_default Removed 
