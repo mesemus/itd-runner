@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "e424abaf",
+    "message": "fix: render tombstone page when removal reason or citation is missing"
+  },
+  {
+    "hash": "677164c3",
+    "message": "fix(forms): stop rich editor error after editing"
+  },
+  {
+    "hash": "67f562bb",
+    "message": "[skip ci] Bump version to v15.0.0a8"
+  },
+  {
+    "hash": "90951c15",
+    "message": "Infrastructure upgrade"
+  },
+  {
+    "hash": "b24d7db1",
+    "message": "Tombstone text & exit code"
+  },
+  {
+    "hash": "b0ab5652",
+    "message": "[skip ci] Bump version to v15.0.0a7"
+  },
+  {
+    "hash": "fb35e58f",
+    "message": "fix: type UIResource constructor to take its UI config"
+  },
+  {
+    "hash": "f2415410",
+    "message": "[skip ci] Bump version to v15.0.0a6"
+  },
+  {
+    "hash": "393af94f",
+    "message": "fix: non-themed pywebpack support"
+  },
+  {
+    "hash": "fa1a8035",
+    "message": "[skip ci] Bump version to v15.0.0a5"
+  },
+  {
+    "hash": "8986fb1e",
+    "message": "fix: use drag-ghost class instead of hidden on dragged creatibutor item"
+  },
+  {
+    "hash": "a7a161fd",
+    "message": "Removed react ref"
+  },
+  {
+    "hash": "d2ad5dc6",
+    "message": "[skip ci] Bump version to v15.0.0a4"
+  },
+  {
+    "hash": "0157855b",
+    "message": "fix: publish was prevented on warnings from invenio-checks"
+  },
+  {
+    "hash": "c584108d",
+    "message": "feat: simplify usage by accepting only value property which can be either text or list of values"
+  },
+  {
+    "hash": "9853382e",
+    "message": "fix: remove group"
+  },
+  {
+    "hash": "e1af48f7",
+    "message": "feat: implement show more/less jinjax component"
+  },
+  {
+    "hash": "44cea29c",
+    "message": "[skip ci] Bump version to v15.0.0a3"
+  },
+  {
+    "hash": "4626ba49",
+    "message": "updated dependencies for oarepo 15"
+  },
+  {
+    "hash": "f5218a46",
+    "message": "[skip ci] Bump version to v15.0.0a2"
+  },
+  {
+    "hash": "9497ce78",
+    "message": "fix(forms): review fixes for typed EDTF dates"
+  },
+  {
+    "hash": "96b14349",
+    "message": "feat(forms): type EDTF dates into the date pickers"
+  },
+  {
+    "hash": "11994e73",
+    "message": "feat: add default validation error handler for UI resources"
+  },
+  {
+    "hash": "9dcc3301",
+    "message": "feat: move auto scroll list from ccmm_invenio"
+  },
+  {
+    "hash": "764e94a5",
+    "message": "Bump version from 14.0.0 to 15.0.0a1"
+  },
+  {
+    "hash": "e44ed022",
+    "message": "refactor!: remove dead banners hook"
+  },
+  {
+    "hash": "85a0deb7",
+    "message": "style: prettier fix in FundingRemoteSelectField"
+  },
+  {
+    "hash": "d61dce20",
+    "message": "fix: record detail/preview fixes carried over from #498"
+  },
+  {
+    "hash": "1030f8dd",
+    "message": "refactor!: remove dead UI code"
+  },
+  {
+    "hash": "c2a4b6e9",
+    "message": "docs: add CONTRIBUTING and LICENSE, refresh README"
+  },
+  {
+    "hash": "45c3034b",
+    "message": "[skip ci] Bump version to v14.1.0"
+  },
+  {
+    "hash": "467192ba",
+    "message": "fix: add optional css.html template partial - reaction to changes in nrp-model-copier"
+  },
+  {
+    "hash": "b0b32fda",
+    "message": "Major version bump due to major bump in packages: pytest-oarepo, oarepo-runtime, oarepo-model, oarepo-theme"
+  },
+  {
+    "hash": "d3f321dc",
+    "message": "[skip ci] Bump version to v13.7.3"
+  },
+  {
+    "hash": "5fd477bd",
+    "message": "lint"
+  },
+  {
+    "hash": "738e85bd",
+    "message": "fix: Better rendering of export errors (previously 500 was returned)"
+  },
+  {
+    "hash": "8b470843",
+    "message": "lint changes"
+  },
+  {
+    "hash": "6ebfed50",
+    "message": "License headers + script"
+  },
+  {
+    "hash": "9e0982ae",
+    "message": "Update copyright headers in CreatibutorsField files"
+  },
+  {
+    "hash": "da1c7a9e",
+    "message": "license headers"
+  },
+  {
+    "hash": "c97f3857",
+    "message": "fix: keep invenio_theme accordion settings for accordions with a .trigger"
+  },
+  {
+    "hash": "b2b0d3d9",
+    "message": "fix(theme): add the language name CSS rule"
+  },
+  {
+    "hash": "e90cebcd",
+    "message": "fix(theme): capitalize language names with CSS instead of a template copy"
+  },
+  {
+    "hash": "8ddf773e",
+    "message": "fix(theme): capitalize language names and translate on/off toggle"
+  },
+  {
+    "hash": "96dc26bd",
+    "message": "fix(forms): don't accept typed text in EDTF date pickers"
+  },
+  {
+    "hash": "5cf18347",
+    "message": "docs(filters): clarify ui_label/ui_hint/ui_help defaults and TypeError, test empty und text"
+  },
+  {
+    "hash": "3964e02f",
+    "message": "fix(filters): default ui_label/ui_hint/ui_help to empty string"
+  },
+  {
+    "hash": "665600dd",
+    "message": "feat(filters): add ui_label, ui_hint, and ui_help filters for FieldData"
+  },
+  {
+    "hash": "fc471c36",
+    "message": "[skip ci] Bump version to v13.7.1"
+  },
+  {
+    "hash": "dc5c091c",
+    "message": "fix: sorted exports"
+  }
+]

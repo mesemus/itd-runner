@@ -1,0 +1,12 @@
+{
+  "PytestCollectionWarning: cannot collect test class 'TestService' because it has a __init__ constructor (from: tests/service_components/test_topo_graph.py)": 1,
+  "PytestCollectionWarning: cannot collect test class 'TestRecord' because it has a __init__ constructor (from: tests/test_arbitrary_relations.py)": 1,
+  "RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead.": 1,
+  "PytestCollectionWarning: cannot collect test class 'TestRecord' because it has a __init__ constructor (from: tests/test_internal_relation.py)": 1,
+  "PytestCollectionWarning: cannot collect test class 'TestRecord' because it has a __init__ constructor (from: tests/test_internal_relations.py)": 1,
+  "PytestCollectionWarning: cannot collect test class 'TestSchema' because it has a __init__ constructor (from: tests/test_locale.py)": 1,
+  "PytestCollectionWarning: cannot collect test class 'TestUniversalPIDProvider' because it has a __init__ constructor (from: tests/test_pid_providers.py)": 1,
+  "UserWarning: Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:": 1,
+  "SAWarning: Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)": 1,
+  "RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.": 4
+}

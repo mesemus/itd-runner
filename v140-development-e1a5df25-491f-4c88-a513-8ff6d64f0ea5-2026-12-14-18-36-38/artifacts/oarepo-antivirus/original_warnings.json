@@ -1,0 +1,4 @@
+{
+  "RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead.": 1,
+  "DeprecationWarning: subject_nested is deprecated. Use subject_combined instead.": 1
+}

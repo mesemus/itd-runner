@@ -1,0 +1,81 @@
+🚀 Starting services...
+  ✓ Services started
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py,line=1218::The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-workflows/original
+configfile: pyproject.toml
+plugins: invenio-4.1.1, platformdirs-4.15.1, pycodestyle-2.5.0, cov-7.1.0, pydocstyle-2.4.0, github-actions-annotate-failures-0.4.3, Faker-40.83.0, flask-1.3.0, isort-4.0.0
+collected 140 items
+
+tests/test_action_resolver.py .........                                  [  6%]
+tests/test_auto_approve.py .::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+..                                           [  8%]
+tests/test_composite.py ........................::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+.................        [ 37%]
+tests/test_conditional_generators.py ......                              [ 42%]
+tests/test_multiple_recipients.py .::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+...                                   [ 45%]
+tests/test_permission_explainers.py .::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+......                              [ 50%]
+tests/test_permission_generators.py .........::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+...................         [ 70%]
+tests/test_request_create_permissions.py ......::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+.....                     [ 77%]
+tests/test_workflow.py .::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+..                                          [ 83%]
+tests/test_workflow_field.py .::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+.                                          [ 85%]
+tests/test_workflow_permission.py .::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+.....                                 [ 89%]
+tests/test_workflow_requests.py .::warning file=workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+..............                          [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218: RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+    super().__init__(**kwargs)
+
+tests/test_auto_approve.py: 1 warning
+tests/test_composite.py: 1 warning
+tests/test_multiple_recipients.py: 1 warning
+tests/test_permission_explainers.py: 1 warning
+tests/test_permission_generators.py: 1 warning
+tests/test_request_create_permissions.py: 1 warning
+tests/test_workflow.py: 1 warning
+tests/test_workflow_field.py: 1 warning
+tests/test_workflow_permission.py: 1 warning
+tests/test_workflow_requests.py: 1 warning
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py:183: UserWarning: Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+    warnings.warn(
+
+tests/test_workflow.py: 20 warnings
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-workflows/original/.venv/lib/python3.14/site-packages/flask_security/utils.py:77: DeprecationWarning: Remember me support has been removed.
+    warnings.warn("Remember me support has been removed.", DeprecationWarning)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/oarepo-workflows/original_junit.xml -
+================= 140 passed, 31 warnings in 80.40s (0:01:20) ==================
+🛑 Stopping services...
+  ✓ Services stopped
+✨ ✓ All tests passed!

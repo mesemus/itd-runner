@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "e5712d7",
+    "message": "backport to 0 / added realm information into repository info endpoint (#12)"
+  },
+  {
+    "hash": "19acdc4",
+    "message": "[skip ci] Bump version to v0.2.0"
+  },
+  {
+    "hash": "e9cb183",
+    "message": "new readme"
+  },
+  {
+    "hash": "7a3657a",
+    "message": "enable guarded by KRB5_KTNAME"
+  },
+  {
+    "hash": "15a0494",
+    "message": "new linter and headers"
+  },
+  {
+    "hash": "fb33b13",
+    "message": "Merge pull request #5 from oarepo/github-workflows"
+  },
+  {
+    "hash": "fe21f48",
+    "message": "added correct github workflows"
+  },
+  {
+    "hash": "8af16f2",
+    "message": "Merge pull request #2 from oarepo/rdm14"
+  },
+  {
+    "hash": "22ec4b8",
+    "message": "KERBEROS_ENABLED config autoloading"
+  },
+  {
+    "hash": "543972f",
+    "message": "resolved dependencies request"
+  },
+  {
+    "hash": "604d337",
+    "message": "kerberos out token included on nonexistent principal mapping bug fix"
+  },
+  {
+    "hash": "cca4c97",
+    "message": "after review"
+  },
+  {
+    "hash": "937cb8f",
+    "message": "savepoint"
+  },
+  {
+    "hash": "d6c4117",
+    "message": "self review #2"
+  },
+  {
+    "hash": "0a12d4b",
+    "message": "self review #1"
+  },
+  {
+    "hash": "b5d2598",
+    "message": "savepoint"
+  },
+  {
+    "hash": "4d9492e",
+    "message": "savepoint"
+  },
+  {
+    "hash": "c2c808b",
+    "message": "after lint"
+  },
+  {
+    "hash": "ca6b007",
+    "message": "after format"
+  },
+  {
+    "hash": "0fffd1e",
+    "message": "savepoint"
+  },
+  {
+    "hash": "e97ec3e",
+    "message": "main folder format fixes"
+  },
+  {
+    "hash": "7c08f51",
+    "message": "resources format fixes"
+  },
+  {
+    "hash": "da6cd8e",
+    "message": "cli format fixes"
+  },
+  {
+    "hash": "7aa8854",
+    "message": "copyright file upload"
+  },
+  {
+    "hash": "f2beb74",
+    "message": "text update for setting up local kdc"
+  },
+  {
+    "hash": "d56bf4c",
+    "message": "Code refactoring (comments, logger, imports)"
+  },
+  {
+    "hash": "19f675c",
+    "message": "Reorder after/before request function prioritizing Kerberos extension"
+  },
+  {
+    "hash": "6184474",
+    "message": "Fake commit for searching error in tests"
+  },
+  {
+    "hash": "9c4095b",
+    "message": "Fake commit for searching error in tests"
+  },
+  {
+    "hash": "0f2795c",
+    "message": "Fake commit for searching error in tests"
+  },
+  {
+    "hash": "961cc00",
+    "message": "Fixture changes for specific tests"
+  },
+  {
+    "hash": "1f54c82",
+    "message": "Updates for pull requests changes"
+  },
+  {
+    "hash": "c632912",
+    "message": "Delete oarepo_kerberos/wsgi.py"
+  },
+  {
+    "hash": "b21c4a6",
+    "message": "Delete tests/flask.keytab"
+  },
+  {
+    "hash": "e6fc026",
+    "message": "readme and run-tests small update"
+  },
+  {
+    "hash": "2ea9459",
+    "message": "tests for cli"
+  },
+  {
+    "hash": "cec4264",
+    "message": "kerberos deps install job"
+  },
+  {
+    "hash": "7e25476",
+    "message": "kerberos deps install job"
+  },
+  {
+    "hash": "0b301b1",
+    "message": "remove install deps job from pipeline"
+  },
+  {
+    "hash": "a1100e2",
+    "message": "Merge remote-tracking branch 'refs/remotes/origin/github-workflow' into auth-first-version"
+  },
+  {
+    "hash": "d1f9382",
+    "message": "First version of github workflow"
+  },
+  {
+    "hash": "3869941",
+    "message": "run-tests.sh update and changes to run tests"
+  },
+  {
+    "hash": "a0fa0cd",
+    "message": "changes to run tests"
+  },
+  {
+    "hash": "f114803",
+    "message": "changes to run tests"
+  },
+  {
+    "hash": "13cefb0",
+    "message": "skeleton for testing"
+  },
+  {
+    "hash": "49f0dd4",
+    "message": "Merge branch 'refs/heads/tests' into auth-first-version"
+  },
+  {
+    "hash": "9d14f2f",
+    "message": "tests: latest version (conftest, test file, docker-compose for tests"
+  },
+  {
+    "hash": "0b54d1c",
+    "message": "conftest.py setup"
+  },
+  {
+    "hash": "bede11f",
+    "message": "tests init and local keytab added"
+  },
+  {
+    "hash": "361663b",
+    "message": "fix: allowing multiple kerberos accounts for single user"
+  }
+]

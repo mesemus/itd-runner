@@ -1,0 +1,18 @@
+🚀 Starting services
+  ✓ Services started
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-glitchtip/original
+configfile: pyproject.toml
+plugins: platformdirs-4.14.10, Faker-40.69.0
+collected 3 items
+tests/test_initialization.py .                                           [ 33%]
+tests/test_user.py ..                                                    [100%]
+=============================== warnings summary ===============================
+tests/test_initialization.py::test_glitchtip_initialization
+    super(_Client, self).__init__(options=get_options(*args, **kwargs))
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/oarepo-glitchtip/original_junit.xml -
+========================= 3 passed, 1 warning in 3.48s =========================
+🛑 Stopping services
+  ✓ Services stopped
+✨ ✓ All tests passed!

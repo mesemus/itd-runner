@@ -1,0 +1,81 @@
+🚀 Starting services
+  ✓ Services started
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-requests/original
+configfile: pyproject.toml
+plugins: invenio-4.1.1, platformdirs-4.15.1, pycodestyle-2.5.0, cov-7.1.0, pydocstyle-2.4.0, github-actions-annotate-failures-0.4.3, Faker-40.83.0, flask-1.3.0, isort-4.0.0
+collected 88 items
+tests/test_requests/test_allowed_request_types_link_and_service.py 
+   [  3%]
+tests/test_requests/test_autoaccept.py 
+                                [  5%]
+tests/test_requests/test_conditional_recipient.py 
+                     [  7%]
+tests/test_requests/test_create_conditions.py 
+                         [ 10%]
+tests/test_requests/test_default_recipient_method.py 
+                   [ 11%]
+tests/test_requests/test_delete.py 
+                                    [ 13%]
+tests/test_requests/test_edit.py 
+                                     [ 17%]
+tests/test_requests/test_error_handlers.py 
+                       [ 25%]
+tests/test_requests/test_expand.py 
+                                  [ 29%]
+tests/test_requests/test_group_membership_notifications.py 
+         [ 35%]
+tests/test_requests/test_index_refresh.py 
+                              [ 36%]
+tests/test_requests/test_new_version.py 
+                             [ 40%]
+tests/test_requests/test_no_recipient.py 
+                               [ 42%]
+tests/test_requests/test_notifications.py 
+                [ 59%]
+tests/test_requests/test_param_interpreters.py 
+                       [ 62%]
+tests/test_requests/test_payload_schema.py 
+                             [ 63%]
+tests/test_requests/test_publish.py 
+                               [ 70%]
+tests/test_requests/test_publish_topic_type.py 
+                   [ 78%]
+tests/test_requests/test_record_requests.py 
+                           [ 80%]
+tests/test_requests/test_search.py 
+                                    [ 82%]
+tests/test_requests/test_system_resolver.py 
+                            [ 84%]
+tests/test_requests/test_topic_resolve.py 
+                              [ 85%]
+tests/test_requests/test_user_access_request_payload.py 
+               [ 87%]
+tests/test_requests/test_workflows.py 
+                              [ 93%]
+tests/test_ui/test_overrides.py 
+                                        [ 94%]
+tests/test_ui/test_ui_resource.py sssss                                  [100%]
+=============================== warnings summary ===============================
+venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-requests/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218: RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead
+    super().__init__(**kwargs)
+venv/lib/python3.14/site-packages/pytest_oarepo/workflows/events.py:12
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-requests/original/.venv/lib/python3.14/site-packages/pytest_oarepo/workflows/events.py:12: PytestCollectionWarning: cannot collect test class 'TestEventType' because it has a __init__ constructor (from: tests/test_requests/test_workflows.py)
+    class TestEventType(CommentEventType):
+    warnings.warn(
+tests/test_requests/test_edit.py::test_publish
+tests/test_requests/test_edit.py::test_publish_changed_metadata_title_uses_draft_title
+tests/test_requests/test_new_version.py::test_new_version_files
+tests/test_requests/test_new_version.py::test_publish
+tests/test_requests/test_notifications.py::test_publish_submit_notification_when_creator_is_receiver[publish_changed_metadata-You are publishing changed metadata on record Test Dataset]
+tests/test_requests/test_notifications.py::test_publish_submit_notification_when_creator_is_receiver[publish_new_version-You are publishing new version of record Test Dataset]
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-requests/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py:714: SAWarning: Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+    return db.session.query(cls).filter_by(id=file_id).one_or_none()
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/oarepo-requests/original_junit.xml -
+=========== 83 passed, 5 skipped, 138 warnings in 233.13s (0:03:53) ============
+🛑 Stopping services
+  ✓ Services stopped
+✨ ✓ All tests passed!

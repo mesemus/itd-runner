@@ -1,0 +1,23 @@
+🚀 Starting services...
+  ✓ Services started
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-glitchtip/original
+configfile: pyproject.toml
+plugins: Faker-40.83.0, platformdirs-4.14.10
+collected 3 items
+
+tests/test_initialization.py .                                           [ 33%]
+tests/test_user.py ..                                                    [100%]
+
+=============================== warnings summary ===============================
+tests/test_initialization.py::test_glitchtip_initialization
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-glitchtip/original/.venv/lib/python3.14/site-packages/sentry_sdk/client.py:546: DeprecationWarning: The send_default_pii option is deprecated. Use data_collection instead. See https://docs.sentry.io/platforms/python/data-management/data-collected/
+    super(_Client, self).__init__(options=get_options(*args, **kwargs))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/oarepo-glitchtip/original_junit.xml -
+========================= 3 passed, 1 warning in 3.61s =========================
+🛑 Stopping services...
+  ✓ Services stopped
+✨ ✓ All tests passed!

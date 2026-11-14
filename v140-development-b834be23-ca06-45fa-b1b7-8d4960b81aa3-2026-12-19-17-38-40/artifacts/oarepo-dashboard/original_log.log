@@ -1,0 +1,31 @@
+🚀 Starting services...
+  ✓ Services started
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-dashboard/original
+configfile: pyproject.toml
+testpaths: tests
+plugins: invenio-4.1.1, pycodestyle-2.5.0, cov-7.1.0, pydocstyle-2.4.0, github-actions-annotate-failures-0.4.3, Faker-40.83.0, flask-1.3.0, isort-4.0.0, platformdirs-4.14.10
+collected 1 item
+::warning file=workdir/tests/oarepo-dashboard/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py,line=1218::The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+::warning file=workdir/tests/oarepo-dashboard/original/.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py,line=72::subject_nested is deprecated. Use subject_combined instead.
+::warning file=workdir/tests/oarepo-dashboard/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py,line=1218::The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+
+tests/test_alias_entry_point.py .                                        [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-dashboard/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218: RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+    super().__init__(**kwargs)
+
+.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-dashboard/original/.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72: DeprecationWarning: subject_nested is deprecated. Use subject_combined instead.
+    warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/oarepo-dashboard/original_junit.xml -
+======================== 1 passed, 3 warnings in 14.11s ========================
+🛑 Stopping services...
+  ✓ Services stopped
+✨ ✓ All tests passed!

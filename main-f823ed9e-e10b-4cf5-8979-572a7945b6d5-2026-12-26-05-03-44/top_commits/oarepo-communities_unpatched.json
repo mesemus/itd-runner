@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "fb57a97",
+    "message": "fix: re-enabling danger zone to be closer to InvenioRDM"
+  },
+  {
+    "hash": "519c8da",
+    "message": "[skip ci] Bump version to v15.0.0a3"
+  },
+  {
+    "hash": "3a7d526",
+    "message": "fix: pass HEADER_PERMISSIONS as list to has_permissions_to"
+  },
+  {
+    "hash": "a64c4ed",
+    "message": "test: use a constant for the collections UI URL"
+  },
+  {
+    "hash": "e5f18ee",
+    "message": "test: merge duplicate menu visibility tests into one parametrized test"
+  },
+  {
+    "hash": "40d58c6",
+    "message": "fix: remove unnecessary pid_value injection into menu kwargs"
+  },
+  {
+    "hash": "6037e0e",
+    "message": "fix: add COLLECTIONS_GLOBAL_ENABLED and drop hardcoded global slug"
+  },
+  {
+    "hash": "c43df7e",
+    "message": "fix: correct year in license headers"
+  },
+  {
+    "hash": "a30d3e5",
+    "message": "Switch license headers to SPDX and apply lint fixes"
+  },
+  {
+    "hash": "2557d88",
+    "message": "Add tests for global collections"
+  },
+  {
+    "hash": "3c18f29",
+    "message": "fix: move oarepo-rdm to dependencies"
+  },
+  {
+    "hash": "b44b928",
+    "message": "fix: drop INVENIO_ prefix from collections config keys"
+  },
+  {
+    "hash": "3152399",
+    "message": "feat: add global collections"
+  },
+  {
+    "hash": "8e240a8",
+    "message": "[skip ci] Bump version to v15.0.0a2"
+  },
+  {
+    "hash": "104eb23",
+    "message": "fix: removed unneeded pytest-invenio"
+  },
+  {
+    "hash": "8aa11ef",
+    "message": "removed local sources"
+  },
+  {
+    "hash": "c18c976",
+    "message": "updated dependencies for oarepo 15"
+  },
+  {
+    "hash": "afa8699",
+    "message": "Bump version from 14.x to 15.0.0a1"
+  },
+  {
+    "hash": "99e031c",
+    "message": "Major version bump due to major bump in packages: oarepo-runtime, oarepo-rdm, oarepo-workflows, oarepo-requests"
+  },
+  {
+    "hash": "6d3a16a",
+    "message": "[skip ci] Bump version to v13.1.0"
+  },
+  {
+    "hash": "759c172",
+    "message": "fix: make community collection cards span full grid width"
+  },
+  {
+    "hash": "27d52df",
+    "message": "fix: register oarepo search UI overrides for community collection page"
+  },
+  {
+    "hash": "5b60d91",
+    "message": "revert: drop global collections support (reverts #171)"
+  },
+  {
+    "hash": "cf10e81",
+    "message": "Bump version from 12.1.6 to 13.0.0"
+  },
+  {
+    "hash": "fd731be",
+    "message": "review nitpicks"
+  },
+  {
+    "hash": "ac554b4",
+    "message": "added missing init file"
+  },
+  {
+    "hash": "c97f0c2",
+    "message": "removed accept state test"
+  },
+  {
+    "hash": "3b69239",
+    "message": "removed todo and review comments"
+  },
+  {
+    "hash": "5d2a8b6",
+    "message": "pytest-oarepo dependency bumped"
+  },
+  {
+    "hash": "71a2718",
+    "message": "typing"
+  },
+  {
+    "hash": "d41b380",
+    "message": "license headers"
+  },
+  {
+    "hash": "1c0a69e",
+    "message": "[skip ci] Bump version to v12.1.6"
+  },
+  {
+    "hash": "4951f13",
+    "message": "fix: translate community menu tabs"
+  },
+  {
+    "hash": "ccfb123",
+    "message": "reverted linter changes"
+  },
+  {
+    "hash": "b354567",
+    "message": "hack: disabling tests - need to enable them in review"
+  },
+  {
+    "hash": "9cb9ce9",
+    "message": "Fix: removed deprecated CommunityInclusionComponent from the config"
+  },
+  {
+    "hash": "4648d4f",
+    "message": "[skip ci] Bump version to v12.1.5"
+  },
+  {
+    "hash": "f322d33",
+    "message": "fix: removed obsolete oarepo.fixtures"
+  },
+  {
+    "hash": "667a21d",
+    "message": "[skip ci] Bump version to v12.1.4"
+  },
+  {
+    "hash": "282b35f",
+    "message": "moved notification templates; added test"
+  },
+  {
+    "hash": "39ca800",
+    "message": "[skip ci] Bump version to v12.1.3"
+  },
+  {
+    "hash": "35030eb",
+    "message": "collections translations"
+  },
+  {
+    "hash": "d376e9a",
+    "message": "copied czech translations for overriden templates from invenio"
+  },
+  {
+    "hash": "6ca0ea5",
+    "message": "translations"
+  },
+  {
+    "hash": "16ca32a",
+    "message": "removed '@' from before username in invenio notification templates"
+  },
+  {
+    "hash": "6e7ada0",
+    "message": "added community submission templates"
+  },
+  {
+    "hash": "f3d4c83",
+    "message": "added notification templates"
+  },
+  {
+    "hash": "ffdf726",
+    "message": "[skip ci] Bump version to v12.1.2"
+  },
+  {
+    "hash": "c7e0d4b",
+    "message": "Restrict community request notifications"
+  },
+  {
+    "hash": "06b5405",
+    "message": "[skip ci] Bump version to v12.1.1"
+  }
+]

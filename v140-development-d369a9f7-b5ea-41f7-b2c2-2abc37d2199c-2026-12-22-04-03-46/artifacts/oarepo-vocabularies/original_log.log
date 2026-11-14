@@ -1,0 +1,343 @@
+🚀 Starting services...
+  ✓ Services started
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py,line=1218::The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py,line=72::subject_nested is deprecated. Use subject_combined instead.
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py,line=1218::The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original
+configfile: pyproject.toml
+testpaths: tests
+plugins: mock-3.17.0, invenio-4.1.1, pycodestyle-2.5.0, cov-7.1.0, time-machine-3.6.0, pydocstyle-2.4.0, github-actions-annotate-failures-0.4.3, Faker-40.83.0, flask-1.3.0, isort-4.0.0, platformdirs-4.14.10
+collected 205 items
+::warning file=workdir/tests/oarepo-vocabularies/original/tests/test_uicreate.py,line=30::cannot collect test class 'TestPermissionPolicy' because it has a __init__ constructor (from: tests/test_uicreate.py)
+::warning file=workdir/tests/oarepo-vocabularies/original/tests/test_uiedit.py,line=35::cannot collect test class 'TestPermissionPolicy' because it has a __init__ constructor (from: tests/test_uiedit.py)
+
+tests/test_cf.py .s.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+sss.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.                                                [  3%]
+tests/test_complex_import.py s                                           [  4%]
+tests/test_datastream_updates.py .                                       [  4%]
+tests/test_empty_record.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+                                             [  5%]
+tests/test_graph.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+...::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.                                                [  7%]
+tests/test_hierarchy.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=194::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/models.py,line=129::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/models.py,line=129::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=202::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=194::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=202::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+                                [ 16%]
+tests/test_hierarchy_model.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+                                          [ 16%]
+tests/test_import.py s                                                   [ 17%]
+tests/test_jsonld.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+                                                  [ 18%]
+tests/test_newer_than.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+..                                             [ 19%]
+tests/test_no_hierarchy.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+                                             [ 20%]
+tests/test_openaire.py sssssss                                           [ 23%]
+tests/test_orcid.py sssss                                                [ 25%]
+tests/test_orcid_affiliations.py ..............                          [ 32%]
+tests/test_orcid_bulk_writer.py .............                            [ 39%]
+tests/test_orcid_bulk_writer_db.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+....                                 [ 41%]
+tests/test_orcid_figshare.py .............                               [ 47%]
+tests/test_orcid_job.py ..........                                       [ 52%]
+tests/test_orcid_registration.py ..                                      [ 53%]
+tests/test_orcid_stream.py ...                                           [ 55%]
+tests/test_orcid_urls.py .......................                         [ 66%]
+tests/test_permissions.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+.::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=202::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+..::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+..                                         [ 69%]
+tests/test_rdf_serializations.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+...::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/rdflib/plugins/parsers/jsonld.py,line=159::ConjunctiveGraph is deprecated, use Dataset instead.
+....::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/rdflib/plugins/parsers/jsonld.py,line=159::ConjunctiveGraph is deprecated, use Dataset instead.
+....::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/rdflib/plugins/parsers/jsonld.py,line=159::ConjunctiveGraph is deprecated, use Dataset instead.
+                            [ 75%]
+tests/test_relations_in_cf.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=167::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=168::Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+                                          [ 75%]
+tests/test_serializations.py ss                                          [ 76%]
+tests/test_services.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+...::warning file=workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py,line=202::The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+....                                          [ 80%]
+tests/test_skos.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+.....                                                [ 83%]
+tests/test_skos_import.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+..............                                [ 90%]
+tests/test_type_resource.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+..::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/oarepo_ui/ext.py,line=70::JinjaX default loader should be an instance of FileSystemLoader but is <class 'invenio_app.helpers.ThemeJinjaLoader'>. Expect problems.
+                                          [ 92%]
+tests/test_type_service.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+                                             [ 92%]
+tests/test_uicreate.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/oarepo_ui/ext.py,line=70::JinjaX default loader should be an instance of FileSystemLoader but is <class 'invenio_app.helpers.ThemeJinjaLoader'>. Expect problems.
+                                                [ 93%]
+tests/test_uidetail.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/oarepo_ui/ext.py,line=70::JinjaX default loader should be an instance of FileSystemLoader but is <class 'invenio_app.helpers.ThemeJinjaLoader'>. Expect problems.
+.::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+                                        [ 98%]
+tests/test_uiedit.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/oarepo_ui/ext.py,line=70::JinjaX default loader should be an instance of FileSystemLoader but is <class 'invenio_app.helpers.ThemeJinjaLoader'>. Expect problems.
+                                                  [ 99%]
+tests/test_uisearch.py .::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/oarepo_ui/ext.py,line=70::JinjaX default loader should be an instance of FileSystemLoader but is <class 'invenio_app.helpers.ThemeJinjaLoader'>. Expect problems.
+                                                 [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218: RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+    super().__init__(**kwargs)
+
+.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72: DeprecationWarning: subject_nested is deprecated. Use subject_combined instead.
+    warn(
+
+tests/test_uicreate.py:30
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original/tests/test_uicreate.py:30: PytestCollectionWarning: cannot collect test class 'TestPermissionPolicy' because it has a __init__ constructor (from: tests/test_uicreate.py)
+    class TestPermissionPolicy(RecordPermissionPolicy):
+
+tests/test_uiedit.py:35
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original/tests/test_uiedit.py:35: PytestCollectionWarning: cannot collect test class 'TestPermissionPolicy' because it has a __init__ constructor (from: tests/test_uiedit.py)
+    class TestPermissionPolicy(RecordPermissionPolicy):
+
+tests/test_cf.py: 6 warnings
+tests/test_graph.py: 2 warnings
+tests/test_hierarchy.py: 42 warnings
+tests/test_jsonld.py: 1 warning
+tests/test_permissions.py: 1 warning
+tests/test_relations_in_cf.py: 1 warning
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py:167: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+    hierarchy_obj.data.parent_hierarchy_metadata = VocabularyHierarchy.query.get(current_parent_record.id)
+
+tests/test_cf.py: 2 warnings
+tests/test_graph.py: 1 warning
+tests/test_hierarchy.py: 17 warnings
+tests/test_jsonld.py: 1 warning
+tests/test_permissions.py: 1 warning
+tests/test_relations_in_cf.py: 1 warning
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py:168: SAWarning: Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed
+    db.session.flush()
+
+tests/test_empty_record.py: 2 warnings
+tests/test_graph.py: 2 warnings
+tests/test_hierarchy.py: 2 warnings
+tests/test_hierarchy_model.py: 2 warnings
+tests/test_jsonld.py: 2 warnings
+tests/test_newer_than.py: 2 warnings
+tests/test_no_hierarchy.py: 2 warnings
+tests/test_orcid_bulk_writer_db.py: 2 warnings
+tests/test_permissions.py: 2 warnings
+tests/test_rdf_serializations.py: 2 warnings
+tests/test_relations_in_cf.py: 2 warnings
+tests/test_services.py: 2 warnings
+tests/test_skos.py: 2 warnings
+tests/test_skos_import.py: 2 warnings
+tests/test_type_resource.py: 2 warnings
+tests/test_type_service.py: 2 warnings
+tests/test_uicreate.py: 2 warnings
+tests/test_uidetail.py: 2 warnings
+tests/test_uiedit.py: 2 warnings
+tests/test_uisearch.py: 2 warnings
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py:183: UserWarning: Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:
+    warnings.warn(
+
+tests/test_empty_record.py: 1 warning
+tests/test_graph.py: 1 warning
+tests/test_hierarchy.py: 1 warning
+tests/test_hierarchy_model.py: 1 warning
+tests/test_jsonld.py: 1 warning
+tests/test_newer_than.py: 1 warning
+tests/test_no_hierarchy.py: 1 warning
+tests/test_orcid_bulk_writer_db.py: 1 warning
+tests/test_permissions.py: 1 warning
+tests/test_rdf_serializations.py: 1 warning
+tests/test_relations_in_cf.py: 1 warning
+tests/test_services.py: 1 warning
+tests/test_skos.py: 1 warning
+tests/test_skos_import.py: 1 warning
+tests/test_type_resource.py: 1 warning
+tests/test_type_service.py: 1 warning
+tests/test_uicreate.py: 1 warning
+tests/test_uidetail.py: 1 warning
+tests/test_uiedit.py: 1 warning
+tests/test_uisearch.py: 1 warning
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py:24: FutureWarning: CSRF validation will be enabled by default in the version 1.3.x
+    self.init_app(app)
+
+tests/test_hierarchy.py::test_hierarchy_change_parents_set_parent_to_none
+tests/test_hierarchy.py::test_hierarchy_change_parents_move_under_other_branch
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py:194: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+    previous_parent_hierarchy = VocabularyHierarchy.query.get(previous_parent_record.id)
+
+tests/test_hierarchy.py::test_hierarchy_change_parents_set_new_root_parent
+tests/test_hierarchy.py::test_hierarchy_change_parents_set_new_root_parent
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/models.py:129: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+    child_hierarchy = cast("VocabularyHierarchy", db.session.query(VocabularyHierarchy).get(child))
+
+tests/test_hierarchy.py::test_hierarchy_delete_record
+tests/test_hierarchy.py::test_leaf
+tests/test_permissions.py::test_permissions_create_read_update_delete_only_languages
+tests/test_services.py::test_services_delete
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original/oarepo_vocabularies/records/systemfields/hierarchy_system_field.py:202: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+    hierarchy_entry = VocabularyHierarchy.query.get(record.id)
+
+tests/test_rdf_serializations.py::test_read[jsonld]
+tests/test_rdf_serializations.py::test_read_via_ui_content_negotiation[jsonld]
+tests/test_rdf_serializations.py::test_search[jsonld]
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/rdflib/plugins/parsers/jsonld.py:159: DeprecationWarning: ConjunctiveGraph is deprecated, use Dataset instead.
+    conj_sink = ConjunctiveGraph(store=sink.store, identifier=sink.identifier)
+
+tests/test_type_resource.py::test_ui_endpoint_without_slash
+tests/test_uicreate.py::test_uicreate
+tests/test_uidetail.py::test_uidetail
+tests/test_uiedit.py::test_uiedit
+tests/test_uisearch.py::test_search
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/oarepo_ui/ext.py:70: UserWarning: JinjaX default loader should be an instance of FileSystemLoader but is <class 'invenio_app.helpers.ThemeJinjaLoader'>. Expect problems.
+    self._catalog_config(self._catalog, self.app.jinja_env)
+
+tests/test_uicreate.py: 2 warnings
+tests/test_uidetail.py: 10 warnings
+tests/test_uiedit.py: 2 warnings
+tests/test_uisearch.py: 1 warning
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-vocabularies/original/.venv/lib/python3.14/site-packages/flask_security/utils.py:77: DeprecationWarning: Remember me support has been removed.
+    warnings.warn("Remember me support has been removed.", DeprecationWarning)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/oarepo-vocabularies/original_junit.xml -
+========== 185 passed, 20 skipped, 172 warnings in 261.65s (0:04:21) ===========
+🛑 Stopping services...
+  ✓ Services stopped
+✨ ✓ All tests passed!

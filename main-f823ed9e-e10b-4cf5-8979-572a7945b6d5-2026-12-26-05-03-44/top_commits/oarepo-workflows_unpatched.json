@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "6923efa",
+    "message": "format"
+  },
+  {
+    "hash": "44d25b7",
+    "message": "auto_request_need removed"
+  },
+  {
+    "hash": "99f773c",
+    "message": "updated dependencies for oarepo 15"
+  },
+  {
+    "hash": "09370cd",
+    "message": "Bump version from 9.0.0 to 10.0.0a1"
+  },
+  {
+    "hash": "f660d6d",
+    "message": "Major version bump due to major bump in packages: oarepo-runtime, oarepo-model, oarepo-rdm"
+  },
+  {
+    "hash": "7e78849",
+    "message": "[skip ci] Bump version to v8.1.1"
+  },
+  {
+    "hash": "3cd2338",
+    "message": "returning empty permissions if topic is not resolvable on comment"
+  },
+  {
+    "hash": "a8dd83a",
+    "message": "[skip ci] Bump version to v8.1.0"
+  },
+  {
+    "hash": "e0a093d",
+    "message": "removed match_all"
+  },
+  {
+    "hash": "1778a1b",
+    "message": "RequireAll can't be created without generators"
+  },
+  {
+    "hash": "924c194",
+    "message": "query_filter implementation for RequireAll"
+  },
+  {
+    "hash": "7ac53b7",
+    "message": "[skip ci] Bump version to v8.0.1"
+  },
+  {
+    "hash": "6bded8f",
+    "message": "generic topic in RequestTypeWithCreationChecks"
+  },
+  {
+    "hash": "20993c6",
+    "message": "feat!: remove the AutoRequest generator"
+  },
+  {
+    "hash": "e8c7db8",
+    "message": "fix: use invenio's can_create_comment for comment and log events"
+  },
+  {
+    "hash": "3173d1a",
+    "message": "fix: declare the workflows mapping preset as modifying record-mapping"
+  },
+  {
+    "hash": "c5265a2",
+    "message": "feat: add RequestTypeWithCreationChecks protocol"
+  },
+  {
+    "hash": "465f4d1",
+    "message": "refactor: detect draft-enabled records with isinstance instead of duck typing"
+  },
+  {
+    "hash": "f79c57e",
+    "message": "refactor: adapt type annotations from mypy/pyright to ty"
+  },
+  {
+    "hash": "91b5189",
+    "message": "style: clean up noqa comments for the shared ruff config"
+  },
+  {
+    "hash": "f985b86",
+    "message": "chore: switch license headers to SPDX format"
+  },
+  {
+    "hash": "97e2c7d",
+    "message": "build: bump to 8.0.0 with oarepo-model 6 and oarepo-rdm 9"
+  },
+  {
+    "hash": "6d860ab",
+    "message": "build: remove legacy setup.py"
+  },
+  {
+    "hash": "5877140",
+    "message": "build: replace run.sh with oarepo-cli wrapper"
+  },
+  {
+    "hash": "8dc7f66",
+    "message": "[skip ci] Bump version to v7.3.0"
+  },
+  {
+    "hash": "1aff969",
+    "message": "feat: explainer for workflow permissions"
+  },
+  {
+    "hash": "01fbc9a",
+    "message": "[skip ci] Bump version to v7.2.0"
+  },
+  {
+    "hash": "a99e199",
+    "message": "permission changes to handle creating requests for request types with topic without defined workflow; format (#64)"
+  },
+  {
+    "hash": "0b953d3",
+    "message": "[skip ci] Bump version to v7.1.0"
+  },
+  {
+    "hash": "60269c4",
+    "message": "fix: invenio sometimes does not pass event type to permissions (#63)"
+  },
+  {
+    "hash": "fafbabb",
+    "message": "Major version bump due to major bump in packages: invenio-rdm-records (#62)"
+  },
+  {
+    "hash": "94e7c22",
+    "message": "[skip ci] Bump version to v6.1.0"
+  },
+  {
+    "hash": "835078d",
+    "message": "feat: enable RequireAll in workflows, fixed community permissions in \u2026 (#61)"
+  },
+  {
+    "hash": "b6e9d1f",
+    "message": "[skip ci] Bump version to v6.0.1"
+  },
+  {
+    "hash": "18747be",
+    "message": "Use Generator from invenio_records_permissions (#60)"
+  },
+  {
+    "hash": "66b2055",
+    "message": "Major version bump due to major bump in invenio packages (#58)"
+  },
+  {
+    "hash": "92b863b",
+    "message": "fix: renamed composite generators to better names (#59)"
+  },
+  {
+    "hash": "c9c6abe",
+    "message": "[skip ci] Bump version to v5.0.1"
+  },
+  {
+    "hash": "a3e4926",
+    "message": "Fix: user quota management permissions (#57)"
+  },
+  {
+    "hash": "073461d",
+    "message": "Chore: Major version bump due to changes in invenio (#56)"
+  },
+  {
+    "hash": "acd0a32",
+    "message": "[skip ci] Bump version to v4.2.1"
+  },
+  {
+    "hash": "16b03f3",
+    "message": "fix(generators): do not raise exception when workflow not found (#55)"
+  },
+  {
+    "hash": "3fa4b83",
+    "message": "[skip ci] Bump version to v4.2.0"
+  },
+  {
+    "hash": "a21791d",
+    "message": "RecordOwners can become recipients of a request (#54)"
+  },
+  {
+    "hash": "1f375f8",
+    "message": "[skip ci] Bump version to v4.1.0"
+  },
+  {
+    "hash": "5925c48",
+    "message": "Feat datarepo workflows (#53)"
+  },
+  {
+    "hash": "843a73f",
+    "message": "[skip ci] Bump version to v4.0.2"
+  },
+  {
+    "hash": "e070787",
+    "message": "fix: SameAs not working in policy (#52)"
+  },
+  {
+    "hash": "0cf37c8",
+    "message": "[skip ci] Bump version to v4.0.1"
+  },
+  {
+    "hash": "f6c2755",
+    "message": "Fix workflow field to allow null values (#48)"
+  }
+]

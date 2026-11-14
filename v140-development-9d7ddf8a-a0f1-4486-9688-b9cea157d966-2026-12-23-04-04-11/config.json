@@ -1,0 +1,4163 @@
+{
+  "_extra": {
+    "hooks": {}
+  },
+  "audit": true,
+  "debug": false,
+  "dependency_graph": {
+    "aiobotocore": [
+      "aiohttp",
+      "aioitertools",
+      "botocore",
+      "jmespath",
+      "multidict",
+      "python-dateutil",
+      "wrapt"
+    ],
+    "aiohappyeyeballs": [],
+    "aiohttp": [
+      "aiohappyeyeballs",
+      "aiosignal",
+      "attrs",
+      "frozenlist",
+      "multidict",
+      "propcache",
+      "yarl"
+    ],
+    "aioitertools": [],
+    "aiosignal": [
+      "frozenlist"
+    ],
+    "alembic": [
+      "mako",
+      "sqlalchemy",
+      "typing-extensions"
+    ],
+    "amqp": [
+      "vine"
+    ],
+    "aniso8601": [],
+    "arrow": [
+      "python-dateutil",
+      "tzdata"
+    ],
+    "asttokens": [],
+    "attrs": [],
+    "babel": [],
+    "babel-edtf": [
+      "babel",
+      "edtf"
+    ],
+    "base32-lib": [],
+    "beautifulsoup4": [
+      "soupsieve",
+      "typing-extensions"
+    ],
+    "bibtexparser": [
+      "pyparsing"
+    ],
+    "billiard": [],
+    "binaryornot": [],
+    "bleach": [
+      "webencodings"
+    ],
+    "blinker": [],
+    "boto3": [
+      "botocore",
+      "jmespath",
+      "s3transfer"
+    ],
+    "botocore": [
+      "jmespath",
+      "python-dateutil",
+      "urllib3"
+    ],
+    "brotli": [],
+    "brotlicffi": [
+      "cffi"
+    ],
+    "cachelib": [],
+    "cachetools": [],
+    "cairocffi": [
+      "cffi"
+    ],
+    "cairosvg": [
+      "cairocffi",
+      "cssselect2",
+      "defusedxml",
+      "pillow",
+      "tinycss2"
+    ],
+    "ccmm-invenio": [
+      "idutils",
+      "invenio-rdm-records",
+      "langdetect",
+      "oarepo",
+      "oarepo-model",
+      "oarepo-rdm",
+      "oarepo-related-resources",
+      "oarepo-runtime",
+      "pycountry",
+      "pygml",
+      "pyproj",
+      "shapely",
+      "xmlschema"
+    ],
+    "celery": [
+      "billiard",
+      "click",
+      "click-didyoumean",
+      "click-plugins",
+      "click-repl",
+      "kombu",
+      "python-dateutil",
+      "tzdata",
+      "vine"
+    ],
+    "celery-types": [
+      "typing-extensions"
+    ],
+    "certifi": [],
+    "cffi": [
+      "pycparser"
+    ],
+    "charset-normalizer": [],
+    "citeproc-py": [
+      "lxml"
+    ],
+    "citeproc-py-styles": [
+      "lxml"
+    ],
+    "clamd": [],
+    "click": [],
+    "click-default-group": [
+      "click"
+    ],
+    "click-didyoumean": [
+      "click"
+    ],
+    "click-plugins": [
+      "click"
+    ],
+    "click-repl": [
+      "click",
+      "prompt-toolkit",
+      "typing-extensions"
+    ],
+    "colorama": [],
+    "commonmeta-py": [
+      "babel",
+      "base32-lib",
+      "beautifulsoup4",
+      "bibtexparser",
+      "citeproc-py",
+      "citeproc-py-styles",
+      "click",
+      "commonmeta-schema",
+      "datacite",
+      "dateparser",
+      "edtf",
+      "furl",
+      "isbnlib",
+      "jsonschema",
+      "jsonschema-rs",
+      "lxml",
+      "marshmallow-utils",
+      "nameparser",
+      "nh3",
+      "pikepdf",
+      "pillow",
+      "psycopg",
+      "psycopg-binary",
+      "pycountry",
+      "pyjwt",
+      "python-dateutil",
+      "pyyaml",
+      "requests",
+      "requests-toolbelt",
+      "typing-extensions",
+      "weasyprint",
+      "xmlschema",
+      "xmltodict",
+      "zstandard"
+    ],
+    "commonmeta-schema": [],
+    "counter-robots": [],
+    "cryptography": [
+      "cffi"
+    ],
+    "cssselect2": [
+      "tinycss2",
+      "webencodings"
+    ],
+    "datacite": [
+      "idutils",
+      "jsonresolver",
+      "jsonschema",
+      "lxml",
+      "requests"
+    ],
+    "dateparser": [
+      "python-dateutil",
+      "pytz",
+      "regex",
+      "tzlocal"
+    ],
+    "dcxml": [
+      "lxml"
+    ],
+    "decorator": [],
+    "deepmerge": [],
+    "defusedxml": [],
+    "deprecated": [
+      "wrapt"
+    ],
+    "dictdiffer": [],
+    "dnspython": [],
+    "dojson": [
+      "click",
+      "lxml",
+      "simplejson"
+    ],
+    "dotenv": [
+      "python-dotenv"
+    ],
+    "edtf": [
+      "pyparsing",
+      "python-dateutil"
+    ],
+    "elementpath": [],
+    "email-validator": [
+      "dnspython",
+      "idna"
+    ],
+    "et-xmlfile": [],
+    "events": [],
+    "executing": [],
+    "faker": [
+      "tzdata"
+    ],
+    "fastjsonschema": [],
+    "filelock": [],
+    "flask": [
+      "blinker",
+      "click",
+      "itsdangerous",
+      "jinja2",
+      "markupsafe",
+      "werkzeug"
+    ],
+    "flask-alembic": [
+      "alembic",
+      "flask",
+      "sqlalchemy"
+    ],
+    "flask-babel": [
+      "babel",
+      "flask",
+      "jinja2",
+      "pytz"
+    ],
+    "flask-caching": [
+      "cachelib",
+      "flask"
+    ],
+    "flask-celeryext": [
+      "celery",
+      "flask"
+    ],
+    "flask-collect-invenio": [
+      "flask"
+    ],
+    "flask-cors": [
+      "flask",
+      "werkzeug"
+    ],
+    "flask-debugtoolbar": [
+      "flask"
+    ],
+    "flask-gssapi": [
+      "flask",
+      "gssapi"
+    ],
+    "flask-iiif": [
+      "blinker",
+      "cachelib",
+      "flask",
+      "flask-restful",
+      "pillow",
+      "six"
+    ],
+    "flask-kvsession-invenio": [
+      "flask",
+      "itsdangerous",
+      "simplekv",
+      "werkzeug"
+    ],
+    "flask-limiter": [
+      "flask",
+      "limits",
+      "ordered-set",
+      "typing-extensions"
+    ],
+    "flask-login": [
+      "flask",
+      "werkzeug"
+    ],
+    "flask-mail": [
+      "blinker",
+      "flask"
+    ],
+    "flask-menu": [
+      "flask"
+    ],
+    "flask-oauthlib-invenio": [
+      "cachelib",
+      "flask",
+      "oauthlib",
+      "requests-oauthlib"
+    ],
+    "flask-principal": [
+      "blinker",
+      "flask"
+    ],
+    "flask-resources": [
+      "flask",
+      "marshmallow",
+      "speaklater"
+    ],
+    "flask-restful": [
+      "aniso8601",
+      "flask",
+      "pytz",
+      "six"
+    ],
+    "flask-security-invenio": [
+      "email-validator",
+      "flask",
+      "flask-babel",
+      "flask-login",
+      "flask-mail",
+      "flask-principal",
+      "flask-wtf",
+      "itsdangerous",
+      "libpass",
+      "markupsafe",
+      "speaklater",
+      "zxcvbn"
+    ],
+    "flask-shell-ipython": [
+      "click",
+      "flask",
+      "ipython"
+    ],
+    "flask-sqlalchemy": [
+      "flask",
+      "sqlalchemy"
+    ],
+    "flask-talisman": [
+      "six"
+    ],
+    "flask-webpackext": [
+      "flask",
+      "pywebpack"
+    ],
+    "flask-wtf": [
+      "flask",
+      "itsdangerous",
+      "wtforms"
+    ],
+    "fonttools": [],
+    "frozendict": [],
+    "frozenlist": [],
+    "fsspec": [],
+    "ftfy": [
+      "wcwidth"
+    ],
+    "furl": [
+      "orderedmultidict",
+      "six"
+    ],
+    "future": [],
+    "geographiclib": [],
+    "geojson": [],
+    "geopy": [
+      "geographiclib"
+    ],
+    "github3-py": [
+      "cryptography",
+      "pyjwt",
+      "python-dateutil",
+      "requests",
+      "uritemplate"
+    ],
+    "graphlib": [],
+    "greenlet": [],
+    "gssapi": [
+      "decorator"
+    ],
+    "h11": [],
+    "html5lib": [
+      "six",
+      "webencodings"
+    ],
+    "httplink": [],
+    "idna": [],
+    "idutils": [
+      "isbnlib2"
+    ],
+    "importlib-metadata": [
+      "lazy-importer",
+      "zipp"
+    ],
+    "importlib-resources": [],
+    "infinity": [],
+    "iniconfig": [],
+    "intervals": [
+      "infinity"
+    ],
+    "invenio-access": [
+      "invenio-accounts",
+      "invenio-base",
+      "invenio-i18n"
+    ],
+    "invenio-accounts": [
+      "cryptography",
+      "flask-kvsession-invenio",
+      "flask-security-invenio",
+      "invenio-celery",
+      "invenio-i18n",
+      "invenio-mail",
+      "invenio-rest",
+      "invenio-theme",
+      "limits",
+      "maxminddb-geolite2",
+      "pyjwt",
+      "simplekv",
+      "ua-parser"
+    ],
+    "invenio-administration": [
+      "flask-menu",
+      "flask-principal",
+      "invenio-accounts",
+      "invenio-base",
+      "invenio-db",
+      "invenio-i18n",
+      "invenio-records-resources",
+      "invenio-search-ui",
+      "invenio-theme",
+      "psycopg2-binary",
+      "pymysql"
+    ],
+    "invenio-app": [
+      "flask",
+      "flask-limiter",
+      "flask-shell-ipython",
+      "flask-talisman",
+      "invenio-base",
+      "invenio-cache",
+      "invenio-celery",
+      "invenio-config",
+      "uritools"
+    ],
+    "invenio-app-rdm": [
+      "cairosvg",
+      "invenio-access",
+      "invenio-accounts",
+      "invenio-app",
+      "invenio-assets",
+      "invenio-audit-logs",
+      "invenio-banners",
+      "invenio-base",
+      "invenio-cache",
+      "invenio-celery",
+      "invenio-collections",
+      "invenio-communities",
+      "invenio-config",
+      "invenio-db",
+      "invenio-files-rest",
+      "invenio-formatter",
+      "invenio-i18n",
+      "invenio-indexer",
+      "invenio-jsonschemas",
+      "invenio-logging",
+      "invenio-mail",
+      "invenio-oaiserver",
+      "invenio-oauth2server",
+      "invenio-oauthclient",
+      "invenio-pages",
+      "invenio-pidstore",
+      "invenio-previewer",
+      "invenio-rdm-records",
+      "invenio-records",
+      "invenio-records-files",
+      "invenio-records-rest",
+      "invenio-records-ui",
+      "invenio-rest",
+      "invenio-search-ui",
+      "invenio-sitemap",
+      "invenio-theme",
+      "invenio-userprofiles",
+      "psycopg2-binary",
+      "pymysql"
+    ],
+    "invenio-assets": [
+      "flask-collect-invenio",
+      "flask-webpackext",
+      "invenio-base"
+    ],
+    "invenio-audit-logs": [
+      "invenio-accounts",
+      "invenio-administration",
+      "invenio-base",
+      "invenio-i18n",
+      "invenio-indexer",
+      "invenio-records-resources"
+    ],
+    "invenio-banners": [
+      "invenio-administration",
+      "invenio-i18n",
+      "invenio-records-resources"
+    ],
+    "invenio-base": [
+      "blinker",
+      "flask",
+      "importlib-metadata",
+      "importlib-resources",
+      "itsdangerous",
+      "markupsafe",
+      "watchdog",
+      "werkzeug"
+    ],
+    "invenio-cache": [
+      "flask-caching",
+      "invenio-base"
+    ],
+    "invenio-celery": [
+      "celery",
+      "flask-celeryext",
+      "invenio-base",
+      "msgpack",
+      "redis"
+    ],
+    "invenio-checks": [
+      "invenio-base",
+      "invenio-communities",
+      "invenio-drafts-resources",
+      "invenio-i18n"
+    ],
+    "invenio-collections": [
+      "invenio-administration",
+      "invenio-records-resources",
+      "invenio-search-ui"
+    ],
+    "invenio-communities": [
+      "invenio-administration",
+      "invenio-collections",
+      "invenio-oaiserver",
+      "invenio-records-resources",
+      "invenio-requests",
+      "invenio-search-ui",
+      "invenio-vocabularies"
+    ],
+    "invenio-config": [
+      "flask",
+      "invenio-base"
+    ],
+    "invenio-db": [
+      "alembic",
+      "flask-alembic",
+      "flask-sqlalchemy",
+      "greenlet",
+      "invenio-base",
+      "sqlalchemy",
+      "sqlalchemy-continuum",
+      "sqlalchemy-utils"
+    ],
+    "invenio-drafts-resources": [
+      "invenio-audit-logs",
+      "invenio-i18n",
+      "invenio-records-resources"
+    ],
+    "invenio-files-rest": [
+      "click-default-group",
+      "flask-wtf",
+      "invenio-accounts",
+      "invenio-i18n",
+      "marshmallow-utils"
+    ],
+    "invenio-formatter": [
+      "arrow",
+      "bleach",
+      "invenio-base",
+      "invenio-i18n",
+      "pillow"
+    ],
+    "invenio-i18n": [
+      "babel",
+      "flask-babel",
+      "invenio-base",
+      "polib",
+      "pytz",
+      "rich-click"
+    ],
+    "invenio-indexer": [
+      "invenio-db",
+      "invenio-pidstore",
+      "invenio-records",
+      "pytz"
+    ],
+    "invenio-jobs": [
+      "invenio-administration",
+      "invenio-base",
+      "invenio-celery",
+      "invenio-i18n",
+      "invenio-records-resources",
+      "invenio-users-resources"
+    ],
+    "invenio-jsonschemas": [
+      "invenio-base",
+      "jsonref"
+    ],
+    "invenio-logging": [
+      "invenio-celery",
+      "invenio-db"
+    ],
+    "invenio-mail": [
+      "flask",
+      "flask-mail"
+    ],
+    "invenio-notifications": [
+      "invenio-base",
+      "invenio-i18n"
+    ],
+    "invenio-oaiserver": [
+      "arrow",
+      "dojson",
+      "invenio-base",
+      "invenio-i18n",
+      "invenio-pidstore",
+      "invenio-records",
+      "invenio-rest",
+      "lxml"
+    ],
+    "invenio-oauth2server": [
+      "cachelib",
+      "flask-oauthlib-invenio",
+      "flask-wtf",
+      "future",
+      "importlib-metadata",
+      "invenio-accounts",
+      "invenio-base",
+      "invenio-i18n",
+      "invenio-theme",
+      "pyjwt",
+      "requests-oauthlib",
+      "wtforms",
+      "wtforms-alchemy"
+    ],
+    "invenio-oauthclient": [
+      "blinker",
+      "flask-oauthlib-invenio",
+      "github3-py",
+      "invenio-accounts",
+      "invenio-base",
+      "invenio-i18n",
+      "invenio-mail",
+      "invenio-theme",
+      "markupsafe",
+      "oauthlib",
+      "requests-oauthlib",
+      "uritemplate",
+      "uritools"
+    ],
+    "invenio-pages": [
+      "invenio-administration",
+      "invenio-base",
+      "invenio-records-resources",
+      "invenio-rest"
+    ],
+    "invenio-pidstore": [
+      "base32-lib",
+      "importlib-metadata",
+      "importlib-resources",
+      "invenio-base",
+      "invenio-i18n"
+    ],
+    "invenio-previewer": [
+      "charset-normalizer",
+      "invenio-assets",
+      "invenio-base",
+      "invenio-formatter",
+      "invenio-i18n",
+      "invenio-pidstore",
+      "invenio-records-ui",
+      "lxml-html-clean",
+      "mistune",
+      "nbconvert",
+      "nbformat"
+    ],
+    "invenio-queues": [
+      "invenio-base",
+      "invenio-celery",
+      "redis"
+    ],
+    "invenio-rdm-records": [
+      "arrow",
+      "babel-edtf",
+      "citeproc-py",
+      "citeproc-py-styles",
+      "commonmeta-py",
+      "datacite",
+      "dcxml",
+      "faker",
+      "flask-iiif",
+      "invenio-administration",
+      "invenio-audit-logs",
+      "invenio-base",
+      "invenio-checks",
+      "invenio-collections",
+      "invenio-communities",
+      "invenio-drafts-resources",
+      "invenio-i18n",
+      "invenio-jobs",
+      "invenio-oaiserver",
+      "invenio-oauth2server",
+      "invenio-records-resources",
+      "invenio-stats",
+      "invenio-vocabularies",
+      "nameparser",
+      "pycountry",
+      "pydash",
+      "python-slugify",
+      "pytz",
+      "pyyaml"
+    ],
+    "invenio-records": [
+      "arrow",
+      "invenio-celery",
+      "invenio-i18n",
+      "jsonpatch",
+      "jsonref",
+      "jsonresolver",
+      "jsonschema"
+    ],
+    "invenio-records-files": [
+      "invenio-base",
+      "invenio-files-rest",
+      "invenio-records",
+      "invenio-records-rest"
+    ],
+    "invenio-records-permissions": [
+      "invenio-access"
+    ],
+    "invenio-records-resources": [
+      "babel-edtf",
+      "flask-resources",
+      "invenio-accounts",
+      "invenio-base",
+      "invenio-db",
+      "invenio-files-rest",
+      "invenio-i18n",
+      "invenio-indexer",
+      "invenio-jsonschemas",
+      "invenio-pidstore",
+      "invenio-records",
+      "invenio-records-permissions",
+      "invenio-stats",
+      "luqum",
+      "marshmallow-utils",
+      "uritemplate",
+      "wand",
+      "xmltodict",
+      "zipstream-ng"
+    ],
+    "invenio-records-rest": [
+      "bleach",
+      "ftfy",
+      "invenio-base",
+      "invenio-i18n",
+      "invenio-indexer",
+      "invenio-pidstore",
+      "invenio-records",
+      "invenio-rest",
+      "marshmallow-utils"
+    ],
+    "invenio-records-ui": [
+      "invenio-base",
+      "invenio-i18n",
+      "invenio-pidstore",
+      "invenio-records"
+    ],
+    "invenio-requests": [
+      "invenio-records-resources",
+      "invenio-theme",
+      "invenio-users-resources"
+    ],
+    "invenio-rest": [
+      "flask-cors",
+      "invenio-base",
+      "invenio-logging",
+      "itsdangerous",
+      "marshmallow",
+      "marshmallow-utils",
+      "webargs"
+    ],
+    "invenio-s3": [
+      "aiobotocore",
+      "invenio-files-rest",
+      "s3fs"
+    ],
+    "invenio-search": [
+      "dictdiffer",
+      "invenio-base"
+    ],
+    "invenio-search-ui": [
+      "babel",
+      "invenio-assets",
+      "invenio-base",
+      "invenio-i18n"
+    ],
+    "invenio-sitemap": [
+      "arrow",
+      "invenio-base",
+      "invenio-cache",
+      "invenio-celery"
+    ],
+    "invenio-stats": [
+      "counter-robots",
+      "invenio-base",
+      "invenio-cache",
+      "invenio-celery",
+      "invenio-i18n",
+      "invenio-queues",
+      "maxminddb-geolite2",
+      "python-dateutil",
+      "python-geoip"
+    ],
+    "invenio-theme": [
+      "flask-menu",
+      "invenio-assets",
+      "invenio-base",
+      "invenio-i18n",
+      "jsmin"
+    ],
+    "invenio-userprofiles": [
+      "invenio-accounts",
+      "invenio-i18n"
+    ],
+    "invenio-users-resources": [
+      "invenio-accounts",
+      "invenio-administration",
+      "invenio-base",
+      "invenio-i18n",
+      "invenio-notifications",
+      "invenio-oauthclient",
+      "invenio-records-resources"
+    ],
+    "invenio-vocabularies": [
+      "invenio-administration",
+      "invenio-i18n",
+      "invenio-jobs",
+      "invenio-records-resources",
+      "lxml",
+      "pycountry",
+      "pyyaml",
+      "regex",
+      "sparqlwrapper"
+    ],
+    "ipython": [
+      "colorama",
+      "ipython-pygments-lexers",
+      "jedi",
+      "matplotlib-inline",
+      "pexpect",
+      "prompt-toolkit",
+      "psutil",
+      "pygments",
+      "stack-data",
+      "traitlets"
+    ],
+    "ipython-pygments-lexers": [
+      "pygments"
+    ],
+    "isbnlib": [],
+    "isbnlib2": [],
+    "itsdangerous": [],
+    "jedi": [
+      "parso"
+    ],
+    "jinja2": [
+      "markupsafe"
+    ],
+    "jinja2-simple-tags": [
+      "jinja2"
+    ],
+    "jinjax": [
+      "jinja2",
+      "markupsafe"
+    ],
+    "jmespath": [],
+    "jsmin": [],
+    "json5": [],
+    "jsonpatch": [
+      "jsonpointer"
+    ],
+    "jsonpointer": [],
+    "jsonref": [],
+    "jsonresolver": [
+      "jsonschema-specifications",
+      "pluggy",
+      "werkzeug"
+    ],
+    "jsonschema": [
+      "attrs",
+      "jsonschema-specifications",
+      "referencing",
+      "rpds-py"
+    ],
+    "jsonschema-rs": [],
+    "jsonschema-specifications": [
+      "referencing"
+    ],
+    "jupyter-client": [
+      "jupyter-core",
+      "python-dateutil",
+      "pyzmq",
+      "tornado",
+      "traitlets",
+      "typing-extensions"
+    ],
+    "jupyter-core": [
+      "platformdirs",
+      "traitlets"
+    ],
+    "jupyterlab-pygments": [],
+    "kombu": [
+      "amqp",
+      "tzdata",
+      "vine"
+    ],
+    "krb5": [],
+    "langcodes": [],
+    "langdetect": [
+      "six"
+    ],
+    "lazy-importer": [],
+    "libpass": [
+      "passlib"
+    ],
+    "limits": [
+      "deprecated",
+      "packaging",
+      "typing-extensions"
+    ],
+    "luqum": [
+      "ply"
+    ],
+    "lxml": [],
+    "lxml-html-clean": [
+      "lxml"
+    ],
+    "mako": [
+      "markupsafe"
+    ],
+    "markdown-it-py": [
+      "mdurl"
+    ],
+    "markupsafe": [],
+    "marshmallow": [
+      "packaging"
+    ],
+    "marshmallow-i18n-messages": [
+      "babel",
+      "marshmallow",
+      "marshmallow-utils",
+      "speaklater"
+    ],
+    "marshmallow-oneofschema": [
+      "marshmallow"
+    ],
+    "marshmallow-utils": [
+      "arrow",
+      "babel",
+      "babel-edtf",
+      "bleach",
+      "edtf",
+      "ftfy",
+      "geojson",
+      "idutils",
+      "marshmallow",
+      "marshmallow-oneofschema",
+      "pycountry",
+      "tinycss2",
+      "uritemplate",
+      "werkzeug"
+    ],
+    "matplotlib-inline": [
+      "traitlets"
+    ],
+    "maxminddb": [],
+    "maxminddb-geolite2": [
+      "maxminddb"
+    ],
+    "mdurl": [],
+    "mistune": [],
+    "msgpack": [],
+    "multidict": [],
+    "nameparser": [],
+    "nbclient": [
+      "jupyter-client",
+      "jupyter-core",
+      "nbformat",
+      "traitlets"
+    ],
+    "nbconvert": [
+      "beautifulsoup4",
+      "defusedxml",
+      "jinja2",
+      "jupyter-core",
+      "jupyterlab-pygments",
+      "markupsafe",
+      "mistune",
+      "nbclient",
+      "nbformat",
+      "packaging",
+      "pandocfilters",
+      "pygments",
+      "traitlets",
+      "turbohtml"
+    ],
+    "nbformat": [
+      "fastjsonschema",
+      "jsonschema",
+      "jupyter-core",
+      "traitlets"
+    ],
+    "nh3": [],
+    "numpy": [],
+    "oarepo": [
+      "aiobotocore",
+      "aiohappyeyeballs",
+      "aiohttp",
+      "aioitertools",
+      "aiosignal",
+      "alembic",
+      "amqp",
+      "aniso8601",
+      "arrow",
+      "asttokens",
+      "attrs",
+      "babel",
+      "babel-edtf",
+      "base32-lib",
+      "beautifulsoup4",
+      "bibtexparser",
+      "billiard",
+      "binaryornot",
+      "bleach",
+      "blinker",
+      "botocore",
+      "brotli",
+      "brotlicffi",
+      "cachelib",
+      "cairocffi",
+      "cairosvg",
+      "celery",
+      "certifi",
+      "cffi",
+      "charset-normalizer",
+      "citeproc-py",
+      "citeproc-py-styles",
+      "click",
+      "click-default-group",
+      "click-didyoumean",
+      "click-plugins",
+      "click-repl",
+      "colorama",
+      "commonmeta-py",
+      "commonmeta-schema",
+      "counter-robots",
+      "cryptography",
+      "cssselect2",
+      "datacite",
+      "dateparser",
+      "dcxml",
+      "defusedxml",
+      "deprecated",
+      "dictdiffer",
+      "dnspython",
+      "dojson",
+      "edtf",
+      "elementpath",
+      "email-validator",
+      "events",
+      "executing",
+      "fastjsonschema",
+      "filelock",
+      "flask",
+      "flask-alembic",
+      "flask-babel",
+      "flask-caching",
+      "flask-celeryext",
+      "flask-collect-invenio",
+      "flask-cors",
+      "flask-iiif",
+      "flask-kvsession-invenio",
+      "flask-limiter",
+      "flask-login",
+      "flask-mail",
+      "flask-menu",
+      "flask-oauthlib-invenio",
+      "flask-principal",
+      "flask-resources",
+      "flask-restful",
+      "flask-security-invenio",
+      "flask-sqlalchemy",
+      "flask-talisman",
+      "flask-webpackext",
+      "flask-wtf",
+      "fonttools",
+      "frozenlist",
+      "fsspec",
+      "ftfy",
+      "furl",
+      "future",
+      "geojson",
+      "github3-py",
+      "greenlet",
+      "h11",
+      "idna",
+      "idutils",
+      "importlib-metadata",
+      "importlib-resources",
+      "infinity",
+      "iniconfig",
+      "intervals",
+      "invenio-access",
+      "invenio-accounts",
+      "invenio-administration",
+      "invenio-app",
+      "invenio-app-rdm",
+      "invenio-assets",
+      "invenio-audit-logs",
+      "invenio-banners",
+      "invenio-base",
+      "invenio-cache",
+      "invenio-celery",
+      "invenio-checks",
+      "invenio-collections",
+      "invenio-communities",
+      "invenio-config",
+      "invenio-db",
+      "invenio-drafts-resources",
+      "invenio-files-rest",
+      "invenio-formatter",
+      "invenio-i18n",
+      "invenio-indexer",
+      "invenio-jobs",
+      "invenio-jsonschemas",
+      "invenio-logging",
+      "invenio-mail",
+      "invenio-notifications",
+      "invenio-oaiserver",
+      "invenio-oauth2server",
+      "invenio-oauthclient",
+      "invenio-pages",
+      "invenio-pidstore",
+      "invenio-previewer",
+      "invenio-queues",
+      "invenio-rdm-records",
+      "invenio-records",
+      "invenio-records-files",
+      "invenio-records-permissions",
+      "invenio-records-resources",
+      "invenio-records-rest",
+      "invenio-records-ui",
+      "invenio-requests",
+      "invenio-rest",
+      "invenio-s3",
+      "invenio-search",
+      "invenio-search-ui",
+      "invenio-sitemap",
+      "invenio-stats",
+      "invenio-theme",
+      "invenio-userprofiles",
+      "invenio-users-resources",
+      "invenio-vocabularies",
+      "isbnlib",
+      "isbnlib2",
+      "itsdangerous",
+      "jedi",
+      "jinja2",
+      "jmespath",
+      "jsmin",
+      "jsonpatch",
+      "jsonpointer",
+      "jsonref",
+      "jsonresolver",
+      "jsonschema",
+      "jsonschema-rs",
+      "jsonschema-specifications",
+      "kombu",
+      "lazy-importer",
+      "libpass",
+      "limits",
+      "luqum",
+      "lxml",
+      "lxml-html-clean",
+      "mako",
+      "markdown-it-py",
+      "markupsafe",
+      "marshmallow",
+      "marshmallow-oneofschema",
+      "marshmallow-utils",
+      "matplotlib-inline",
+      "maxminddb",
+      "maxminddb-geolite2",
+      "mdurl",
+      "mistune",
+      "msgpack",
+      "multidict",
+      "nameparser",
+      "nh3",
+      "oauthlib",
+      "opensearch-dsl",
+      "opensearch-py",
+      "ordered-set",
+      "orderedmultidict",
+      "outcome",
+      "packaging",
+      "pandocfilters",
+      "parso",
+      "passlib",
+      "pexpect",
+      "pikepdf",
+      "pillow",
+      "platformdirs",
+      "pluggy",
+      "ply",
+      "polib",
+      "prompt-toolkit",
+      "propcache",
+      "psutil",
+      "psycopg",
+      "psycopg-binary",
+      "psycopg2-binary",
+      "ptyprocess",
+      "pure-eval",
+      "pycountry",
+      "pycparser",
+      "pydash",
+      "pydyf",
+      "pygments",
+      "pyjwt",
+      "pymysql",
+      "pynpm",
+      "pyparsing",
+      "pyphen",
+      "pysocks",
+      "python-dateutil",
+      "python-discovery",
+      "python-geoip",
+      "python-slugify",
+      "pytz",
+      "pywebpack",
+      "pyyaml",
+      "pyzmq",
+      "rdflib",
+      "redis",
+      "referencing",
+      "regex",
+      "requests",
+      "requests-oauthlib",
+      "requests-toolbelt",
+      "rich",
+      "rich-click",
+      "rpds-py",
+      "s3fs",
+      "simplejson",
+      "simplekv",
+      "six",
+      "sniffio",
+      "snowballstemmer",
+      "sortedcontainers",
+      "soupsieve",
+      "sparqlwrapper",
+      "speaklater",
+      "sqlalchemy",
+      "sqlalchemy-continuum",
+      "sqlalchemy-utils",
+      "stack-data",
+      "text-unidecode",
+      "tinycss2",
+      "tinyhtml5",
+      "toml",
+      "tornado",
+      "traitlets",
+      "trio",
+      "trio-websocket",
+      "turbohtml",
+      "typing-extensions",
+      "tzdata",
+      "tzlocal",
+      "ua-parser",
+      "ua-parser-builtins",
+      "uritemplate",
+      "uritools",
+      "urllib3",
+      "uwsgi",
+      "uwsgi-tools",
+      "uwsgitop",
+      "validators",
+      "vine",
+      "wand",
+      "wcwidth",
+      "weasyprint",
+      "webargs",
+      "webencodings",
+      "websocket-client",
+      "werkzeug",
+      "wrapt",
+      "wsproto",
+      "wtforms",
+      "wtforms-alchemy",
+      "wtforms-components",
+      "xmlschema",
+      "xmltodict",
+      "yarl",
+      "zipp",
+      "zipstream-ng",
+      "zopfli",
+      "zstandard",
+      "zxcvbn"
+    ],
+    "oarepo-antivirus": [
+      "clamd",
+      "oarepo",
+      "oarepo-runtime"
+    ],
+    "oarepo-app": [
+      "json5"
+    ],
+    "oarepo-ark": [
+      "invenio-app-rdm",
+      "invenio-pidstore",
+      "invenio-records-resources"
+    ],
+    "oarepo-checks": [
+      "invenio-checks",
+      "oarepo",
+      "oarepo-invenio-typing-stubs",
+      "oarepo-model",
+      "oarepo-rdm",
+      "oarepo-requests"
+    ],
+    "oarepo-communities": [
+      "invenio-app-rdm",
+      "invenio-checks",
+      "invenio-communities",
+      "invenio-rdm-records",
+      "invenio-search",
+      "oarepo",
+      "oarepo-requests",
+      "oarepo-runtime",
+      "oarepo-workflows"
+    ],
+    "oarepo-config": [
+      "invenio-administration",
+      "invenio-app-rdm",
+      "invenio-base",
+      "invenio-communities",
+      "invenio-i18n",
+      "invenio-jobs",
+      "invenio-oauthclient",
+      "invenio-rdm-records",
+      "invenio-records-permissions",
+      "invenio-requests",
+      "invenio-search-ui",
+      "invenio-stats",
+      "invenio-theme",
+      "invenio-users-resources",
+      "invenio-vocabularies",
+      "oarepo"
+    ],
+    "oarepo-dashboard": [
+      "cachetools",
+      "invenio-assets",
+      "invenio-i18n",
+      "oarepo",
+      "oarepo-rdm",
+      "oarepo-runtime",
+      "oarepo-ui",
+      "openpyxl"
+    ],
+    "oarepo-doi": [
+      "oarepo",
+      "oarepo-runtime"
+    ],
+    "oarepo-formats": [
+      "oarepo-model",
+      "oarepo-runtime",
+      "saxonche",
+      "zipstream-ng"
+    ],
+    "oarepo-glitchtip": [
+      "blinker",
+      "flask",
+      "flask-login",
+      "markupsafe",
+      "oarepo",
+      "sentry-sdk"
+    ],
+    "oarepo-invenio-typing-stubs": [
+      "celery-types"
+    ],
+    "oarepo-kerberos": [
+      "flask-gssapi",
+      "krb5",
+      "oarepo"
+    ],
+    "oarepo-model": [
+      "deepmerge",
+      "dotenv",
+      "geopy",
+      "graphlib",
+      "invenio-rdm-records",
+      "marshmallow-i18n-messages",
+      "oarepo",
+      "oarepo-runtime",
+      "shapely",
+      "wrapt"
+    ],
+    "oarepo-oidc-einfra": [
+      "boto3",
+      "invenio-audit-logs",
+      "invenio-communities",
+      "oarepo",
+      "oarepo-requests",
+      "oarepo-runtime",
+      "tqdm",
+      "urnparse"
+    ],
+    "oarepo-previewer": [
+      "invenio-previewer"
+    ],
+    "oarepo-rdm": [
+      "invenio-app-rdm",
+      "invenio-search",
+      "oarepo",
+      "oarepo-model",
+      "oarepo-runtime",
+      "oarepo-ui"
+    ],
+    "oarepo-reference-repo": [
+      "ccmm-invenio",
+      "marshmallow-i18n-messages",
+      "oarepo",
+      "oarepo-antivirus",
+      "oarepo-app",
+      "oarepo-ark",
+      "oarepo-checks",
+      "oarepo-communities",
+      "oarepo-config",
+      "oarepo-dashboard",
+      "oarepo-doi",
+      "oarepo-formats",
+      "oarepo-glitchtip",
+      "oarepo-invenio-typing-stubs",
+      "oarepo-kerberos",
+      "oarepo-model",
+      "oarepo-oidc-einfra",
+      "oarepo-previewer",
+      "oarepo-rdm",
+      "oarepo-related-resources",
+      "oarepo-requests",
+      "oarepo-runtime",
+      "oarepo-theme",
+      "oarepo-ui",
+      "oarepo-vocabularies",
+      "oarepo-workflows",
+      "pygelf"
+    ],
+    "oarepo-related-resources": [
+      "beautifulsoup4",
+      "boto3",
+      "langcodes",
+      "lxml",
+      "oarepo",
+      "oarepo-runtime",
+      "oarepo-vocabularies",
+      "python-dateutil",
+      "rapidfuzz",
+      "types-python-dateutil"
+    ],
+    "oarepo-requests": [
+      "invenio-app-rdm",
+      "invenio-search",
+      "invenio-search-ui",
+      "oarepo",
+      "oarepo-model",
+      "oarepo-runtime",
+      "oarepo-ui",
+      "oarepo-workflows"
+    ],
+    "oarepo-runtime": [
+      "invenio-app",
+      "invenio-rdm-records",
+      "invenio-search",
+      "langcodes",
+      "oarepo",
+      "oarepo-invenio-typing-stubs",
+      "signposting"
+    ],
+    "oarepo-theme": [
+      "invenio-assets",
+      "oarepo"
+    ],
+    "oarepo-ui": [
+      "deepmerge",
+      "frozendict",
+      "invenio-app-rdm",
+      "invenio-search",
+      "jinja2-simple-tags",
+      "jinjax",
+      "oarepo",
+      "oarepo-runtime",
+      "oarepo-theme",
+      "python-dotenv"
+    ],
+    "oarepo-vocabularies": [
+      "cachetools",
+      "invenio-search",
+      "invenio-vocabularies",
+      "oarepo",
+      "oarepo-runtime",
+      "oarepo-ui",
+      "openpyxl",
+      "orcid",
+      "pyld",
+      "requests",
+      "tqdm"
+    ],
+    "oarepo-workflows": [
+      "invenio-rdm-records",
+      "invenio-search",
+      "oarepo",
+      "oarepo-model",
+      "oarepo-runtime"
+    ],
+    "oauthlib": [],
+    "openpyxl": [
+      "et-xmlfile"
+    ],
+    "opensearch-dsl": [
+      "opensearch-py",
+      "python-dateutil",
+      "six"
+    ],
+    "opensearch-py": [
+      "certifi",
+      "events",
+      "python-dateutil",
+      "requests",
+      "urllib3"
+    ],
+    "orcid": [
+      "beautifulsoup4",
+      "html5lib",
+      "lxml",
+      "requests",
+      "simplejson"
+    ],
+    "ordered-set": [],
+    "orderedmultidict": [
+      "six"
+    ],
+    "outcome": [
+      "attrs"
+    ],
+    "packaging": [],
+    "pandocfilters": [],
+    "parso": [],
+    "passlib": [],
+    "pexpect": [
+      "ptyprocess"
+    ],
+    "pikepdf": [
+      "lxml",
+      "packaging",
+      "pillow"
+    ],
+    "pillow": [],
+    "platformdirs": [],
+    "pluggy": [],
+    "ply": [],
+    "polib": [],
+    "prompt-toolkit": [
+      "wcwidth"
+    ],
+    "propcache": [],
+    "psutil": [],
+    "psycopg": [
+      "tzdata"
+    ],
+    "psycopg-binary": [],
+    "psycopg2-binary": [],
+    "ptyprocess": [],
+    "pure-eval": [],
+    "pycountry": [],
+    "pycparser": [],
+    "pydash": [],
+    "pydyf": [],
+    "pygelf": [],
+    "pygments": [],
+    "pygml": [
+      "lxml"
+    ],
+    "pyjwt": [],
+    "pyld": [
+      "cachetools",
+      "frozendict",
+      "lxml"
+    ],
+    "pymysql": [],
+    "pynpm": [],
+    "pyparsing": [],
+    "pyphen": [],
+    "pyproj": [
+      "certifi"
+    ],
+    "pysocks": [],
+    "python-dateutil": [
+      "six"
+    ],
+    "python-discovery": [
+      "filelock"
+    ],
+    "python-dotenv": [],
+    "python-geoip": [],
+    "python-slugify": [
+      "text-unidecode"
+    ],
+    "pytz": [],
+    "pywebpack": [
+      "pynpm"
+    ],
+    "pyyaml": [],
+    "pyzmq": [
+      "cffi"
+    ],
+    "rapidfuzz": [],
+    "rdflib": [
+      "pyparsing"
+    ],
+    "redis": [],
+    "referencing": [
+      "attrs",
+      "rpds-py"
+    ],
+    "regex": [],
+    "requests": [
+      "certifi",
+      "charset-normalizer",
+      "idna",
+      "urllib3"
+    ],
+    "requests-oauthlib": [
+      "oauthlib",
+      "requests"
+    ],
+    "requests-toolbelt": [
+      "requests"
+    ],
+    "rfc3987": [],
+    "rich": [
+      "markdown-it-py",
+      "pygments"
+    ],
+    "rich-click": [
+      "click",
+      "colorama",
+      "rich"
+    ],
+    "rpds-py": [],
+    "s3fs": [
+      "aiobotocore",
+      "aiohttp",
+      "fsspec"
+    ],
+    "s3transfer": [
+      "botocore"
+    ],
+    "saxonche": [],
+    "sentry-sdk": [
+      "certifi",
+      "urllib3"
+    ],
+    "shapely": [
+      "numpy"
+    ],
+    "signposting": [
+      "beautifulsoup4",
+      "httplink",
+      "requests",
+      "rfc3987"
+    ],
+    "simplejson": [],
+    "simplekv": [],
+    "six": [],
+    "sniffio": [],
+    "snowballstemmer": [],
+    "sortedcontainers": [],
+    "soupsieve": [],
+    "sparqlwrapper": [
+      "rdflib"
+    ],
+    "speaklater": [],
+    "sqlalchemy": [
+      "greenlet",
+      "typing-extensions"
+    ],
+    "sqlalchemy-continuum": [
+      "sqlalchemy"
+    ],
+    "sqlalchemy-utils": [
+      "sqlalchemy"
+    ],
+    "stack-data": [
+      "asttokens",
+      "executing",
+      "pure-eval"
+    ],
+    "text-unidecode": [],
+    "tinycss2": [
+      "webencodings"
+    ],
+    "tinyhtml5": [
+      "webencodings"
+    ],
+    "toml": [],
+    "tornado": [],
+    "tqdm": [
+      "colorama"
+    ],
+    "traitlets": [],
+    "trio": [
+      "attrs",
+      "cffi",
+      "idna",
+      "outcome",
+      "sniffio",
+      "sortedcontainers"
+    ],
+    "trio-websocket": [
+      "outcome",
+      "trio",
+      "wsproto"
+    ],
+    "turbohtml": [],
+    "types-python-dateutil": [],
+    "typing-extensions": [],
+    "tzdata": [],
+    "tzlocal": [
+      "tzdata"
+    ],
+    "ua-parser": [
+      "ua-parser-builtins"
+    ],
+    "ua-parser-builtins": [],
+    "uritemplate": [],
+    "uritools": [],
+    "urllib3": [],
+    "urnparse": [
+      "typing-extensions"
+    ],
+    "uwsgi": [],
+    "uwsgi-tools": [],
+    "uwsgitop": [],
+    "validators": [],
+    "vine": [],
+    "wand": [],
+    "watchdog": [],
+    "wcwidth": [],
+    "weasyprint": [
+      "brotli",
+      "brotlicffi",
+      "cffi",
+      "cssselect2",
+      "fonttools",
+      "pillow",
+      "pydyf",
+      "pyphen",
+      "tinycss2",
+      "tinyhtml5",
+      "zopfli"
+    ],
+    "webargs": [
+      "marshmallow",
+      "packaging"
+    ],
+    "webencodings": [],
+    "websocket-client": [],
+    "werkzeug": [
+      "markupsafe"
+    ],
+    "wrapt": [],
+    "wsproto": [
+      "h11"
+    ],
+    "wtforms": [
+      "markupsafe"
+    ],
+    "wtforms-alchemy": [
+      "sqlalchemy",
+      "sqlalchemy-utils",
+      "wtforms",
+      "wtforms-components"
+    ],
+    "wtforms-components": [
+      "intervals",
+      "markupsafe",
+      "validators",
+      "wtforms"
+    ],
+    "xmlschema": [
+      "elementpath"
+    ],
+    "xmltodict": [],
+    "yarl": [
+      "idna",
+      "multidict",
+      "propcache"
+    ],
+    "zipp": [],
+    "zipstream-ng": [],
+    "zopfli": [],
+    "zstandard": [],
+    "zxcvbn": []
+  },
+  "disable_codestyle_checks": false,
+  "env": {
+    "PIP_EXTRA_INDEX_URL": "https://gitlab.cesnet.cz/api/v4/projects/1408/packages/pypi/simple",
+    "UV_EXTRA_INDEX_URL": "https://gitlab.cesnet.cz/api/v4/projects/1408/packages/pypi/simple"
+  },
+  "github": [
+    {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [],
+      "extras": [
+        "tests"
+      ],
+      "freeze": [],
+      "include": [
+        "ccmm-.*"
+      ],
+      "install": [
+        "./run.sh",
+        "venv"
+      ],
+      "org": "NRP-CZ",
+      "package_map": {},
+      "slow_packages": {},
+      "test": [
+        "./run.sh",
+        "test"
+      ]
+    },
+    {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [
+        "oarepo-reference-repo",
+        "oarepo-invenio-typing-stubs"
+      ],
+      "extras": [
+        "tests"
+      ],
+      "freeze": [],
+      "include": [
+        "oarepo-.*"
+      ],
+      "install": [
+        "./run.sh",
+        "venv"
+      ],
+      "org": "oarepo",
+      "package_map": {},
+      "slow_packages": {},
+      "test": [
+        "./run.sh",
+        "test"
+      ]
+    }
+  ],
+  "name": "v14.0-development-9d7ddf8a-a0f1-4486-9688-b9cea157d966",
+  "packages": {
+    "aiobotocore": "2.26.0",
+    "aiohappyeyeballs": "2.7.1",
+    "aiohttp": "3.14.5",
+    "aioitertools": "0.13.0",
+    "aiosignal": "1.4.0",
+    "alembic": "1.20.1",
+    "amqp": "5.4.2",
+    "aniso8601": "10.0.1",
+    "arrow": "1.4.0",
+    "asttokens": "3.0.2",
+    "attrs": "26.1.0",
+    "babel": "2.19.0",
+    "babel-edtf": "1.2.2",
+    "base32-lib": "1.1.1",
+    "beautifulsoup4": "4.15.0",
+    "bibtexparser": "1.4.4",
+    "billiard": "4.3.2",
+    "binaryornot": "0.6.0",
+    "bleach": "6.4.0",
+    "blinker": "1.9.0",
+    "boto3": "1.41.5",
+    "botocore": "1.41.5",
+    "brotli": "1.2.1",
+    "brotlicffi": "1.2.1.0",
+    "cachelib": "0.17.2",
+    "cachetools": "8.0.5",
+    "cairocffi": "1.7.1",
+    "cairosvg": "2.9.1",
+    "ccmm-invenio": "2.6.5",
+    "celery": "5.4.0",
+    "celery-types": "0.26.0",
+    "certifi": "2026.11.20",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.3",
+    "citeproc-py": "0.13.1",
+    "citeproc-py-styles": "0.2.0+oarepo.1.apxcu7lc52dxrmsf",
+    "clamd": "1.0.2",
+    "click": "8.5.1",
+    "click-default-group": "1.2.4",
+    "click-didyoumean": "0.3.1",
+    "click-plugins": "1.1.1.2",
+    "click-repl": "0.4.1",
+    "colorama": "0.4.6",
+    "commonmeta-py": "0.323",
+    "commonmeta-schema": "1.0.14",
+    "counter-robots": "2025.11",
+    "cryptography": "51.0.1",
+    "cssselect2": "0.10.1",
+    "datacite": "1.4.2",
+    "dateparser": "1.2.0",
+    "dcxml": "0.1.3",
+    "decorator": "5.3.2",
+    "deepmerge": "4.0.1",
+    "defusedxml": "0.7.1",
+    "deprecated": "3.0.1",
+    "dictdiffer": "0.10.0",
+    "dnspython": "2.9.2",
+    "dojson": "1.7.1",
+    "dotenv": "0.9.9",
+    "edtf": "5.0.2",
+    "elementpath": "5.1.4",
+    "email-validator": "2.4.0",
+    "et-xmlfile": "2.0.0",
+    "events": "0.5",
+    "executing": "2.3.0",
+    "faker": "40.83.0",
+    "fastjsonschema": "2.22.3",
+    "filelock": "4.5.1",
+    "flask": "3.1.3",
+    "flask-alembic": "3.1.1",
+    "flask-babel": "4.0.0",
+    "flask-caching": "2.5.1",
+    "flask-celeryext": "0.5.1",
+    "flask-collect-invenio": "1.4.1",
+    "flask-cors": "6.0.5",
+    "flask-debugtoolbar": "0.16.0",
+    "flask-gssapi": "1.5.0",
+    "flask-iiif": "2.1.0",
+    "flask-kvsession-invenio": "1.0.1",
+    "flask-limiter": "4.1.1",
+    "flask-login": "0.6.3",
+    "flask-mail": "0.9.1",
+    "flask-menu": "2.0.1",
+    "flask-oauthlib-invenio": "2.0.0",
+    "flask-principal": "0.4.0",
+    "flask-resources": "1.3.1",
+    "flask-restful": "0.3.10",
+    "flask-security-invenio": "4.2.5",
+    "flask-shell-ipython": "0.5.3",
+    "flask-sqlalchemy": "3.1.1",
+    "flask-talisman": "0.8.1",
+    "flask-webpackext": "2.1.1",
+    "flask-wtf": "1.3.0",
+    "fonttools": "4.69.1",
+    "frozendict": "2.5.1",
+    "frozenlist": "1.8.0",
+    "fsspec": "2026.9.0",
+    "ftfy": "6.3.1",
+    "furl": "2.1.4",
+    "future": "1.0.0",
+    "geographiclib": "2.1",
+    "geojson": "3.3.0",
+    "geopy": "2.5.0",
+    "github3-py": "4.0.1",
+    "graphlib": "0.9.5",
+    "greenlet": "3.5.6",
+    "gssapi": "1.12.0",
+    "h11": "0.16.0",
+    "html5lib": "1.1",
+    "httplink": "0.2.0",
+    "idna": "3.22",
+    "idutils": "1.7.2",
+    "importlib-metadata": "10.2.0",
+    "importlib-resources": "7.1.0",
+    "infinity": "1.5",
+    "iniconfig": "2.3.1",
+    "intervals": "0.9.2",
+    "invenio-access": "6.1.1",
+    "invenio-accounts": "8.3.2",
+    "invenio-administration": "6.1.1+oarepo.2.zpvs2xk2qjftphc5",
+    "invenio-app": "3.2.1",
+    "invenio-app-rdm": "14.0.7+oarepo.1.adcnbv2l2apgaiwe",
+    "invenio-assets": "4.2.10",
+    "invenio-audit-logs": "3.0.2",
+    "invenio-banners": "7.1.1",
+    "invenio-base": "2.4.1",
+    "invenio-cache": "3.0.2",
+    "invenio-celery": "2.2.1",
+    "invenio-checks": "10.2.1",
+    "invenio-collections": "9.1.1",
+    "invenio-communities": "28.3.0+oarepo.1.oitvifb6streehxk",
+    "invenio-config": "1.1.1",
+    "invenio-db": "2.7.1+oarepo.1.qijrpvzxccdjww27",
+    "invenio-drafts-resources": "10.1.1+oarepo.1.foxf5iwzq4gl6sye",
+    "invenio-files-rest": "5.1.1",
+    "invenio-formatter": "4.1.0",
+    "invenio-i18n": "3.6.0",
+    "invenio-indexer": "5.0.1",
+    "invenio-jobs": "10.1.2",
+    "invenio-jsonschemas": "2.1.1+oarepo.1.dcdcs7yhenkuvvwt",
+    "invenio-logging": "4.3.1",
+    "invenio-mail": "2.3.2",
+    "invenio-notifications": "1.4.0+oarepo.3.nchd5zfc7333twv4",
+    "invenio-oaiserver": "5.1.2+oarepo.1.jcj22lcgefrmwuf6",
+    "invenio-oauth2server": "5.2.1",
+    "invenio-oauthclient": "8.1.1",
+    "invenio-pages": "9.1.1",
+    "invenio-pidstore": "3.1.1",
+    "invenio-previewer": "5.2.3",
+    "invenio-queues": "1.0.4",
+    "invenio-rdm-records": "32.3.3+oarepo.1.kvrfluopzdgqj7fd",
+    "invenio-records": "5.1.0",
+    "invenio-records-files": "3.0.2",
+    "invenio-records-permissions": "3.0.2",
+    "invenio-records-resources": "10.2.4+oarepo.1.qzhcziwljxt4qcp4",
+    "invenio-records-rest": "5.1.3",
+    "invenio-records-ui": "4.1.2",
+    "invenio-requests": "14.1.1+oarepo.1.aq2tlye7mxzugo2d",
+    "invenio-rest": "3.0.3",
+    "invenio-s3": "5.1.1",
+    "invenio-search": "3.1.4+oarepo.1.zrzylgs6ojaohn5r",
+    "invenio-search-ui": "4.3.1",
+    "invenio-sitemap": "1.0.1",
+    "invenio-stats": "6.2.0",
+    "invenio-theme": "4.9.0",
+    "invenio-userprofiles": "6.1.3",
+    "invenio-users-resources": "12.1.2",
+    "invenio-vocabularies": "13.1.2+oarepo.1.uaitwmxazuv62xk3",
+    "ipython": "9.19.1",
+    "ipython-pygments-lexers": "1.2.0",
+    "isbnlib": "3.10.14",
+    "isbnlib2": "3.11.26",
+    "itsdangerous": "2.2.0",
+    "jedi": "0.20.2",
+    "jinja2": "3.1.6",
+    "jinja2-simple-tags": "0.6.1",
+    "jinjax": "0.69",
+    "jmespath": "1.1.0",
+    "jsmin": "3.0.1",
+    "json5": "0.17.3",
+    "jsonpatch": "1.48",
+    "jsonpointer": "3.12",
+    "jsonref": "1.1.0",
+    "jsonresolver": "0.5.2",
+    "jsonschema": "4.26.0",
+    "jsonschema-rs": "0.65.0",
+    "jsonschema-specifications": "2025.9.1",
+    "jupyter-client": "8.10.0",
+    "jupyter-core": "5.9.1",
+    "jupyterlab-pygments": "0.3.0",
+    "kombu": "5.7.0",
+    "krb5": "0.10.0",
+    "langcodes": "3.5.2",
+    "langdetect": "1.0.9",
+    "lazy-importer": "0.1.0",
+    "libpass": "1.9.6",
+    "limits": "5.8.0",
+    "luqum": "1.0.0",
+    "lxml": "6.2.1",
+    "lxml-html-clean": "0.4.7",
+    "mako": "1.4.3",
+    "markdown-it-py": "4.3.0",
+    "markupsafe": "3.0.4",
+    "marshmallow": "3.26.2",
+    "marshmallow-i18n-messages": "0.4.1",
+    "marshmallow-oneofschema": "3.2.0",
+    "marshmallow-utils": "0.15.4",
+    "matplotlib-inline": "0.2.2",
+    "maxminddb": "3.3.0",
+    "maxminddb-geolite2": "2018.703",
+    "mdurl": "0.1.2",
+    "mistune": "3.4.0",
+    "msgpack": "1.2.4",
+    "multidict": "6.9.1",
+    "nameparser": "1.4.0",
+    "nbclient": "0.11.0",
+    "nbconvert": "7.18.0",
+    "nbformat": "5.11.1",
+    "nh3": "0.2.22",
+    "numpy": "2.6.0rc1",
+    "oarepo": "14.2.8+3.rdm.14.0.7",
+    "oarepo-antivirus": "1.0.2",
+    "oarepo-app": "8.3.9",
+    "oarepo-ark": "1.0.0",
+    "oarepo-checks": "3.0.1",
+    "oarepo-communities": "14.1.0",
+    "oarepo-config": "3.4.0",
+    "oarepo-dashboard": "9.0.1",
+    "oarepo-doi": "8.0.3",
+    "oarepo-formats": "1.1.1",
+    "oarepo-glitchtip": "1.3.2",
+    "oarepo-invenio-typing-stubs": "0.1.47",
+    "oarepo-kerberos": "0.3.0",
+    "oarepo-model": "7.0.2",
+    "oarepo-oidc-einfra": "9.1.1",
+    "oarepo-previewer": "1.0.2",
+    "oarepo-rdm": "10.0.3",
+    "oarepo-reference-repo": "1.0.0",
+    "oarepo-related-resources": "7.0.0",
+    "oarepo-requests": "11.0.2",
+    "oarepo-runtime": "8.0.4",
+    "oarepo-theme": "7.0.2",
+    "oarepo-ui": "14.2.4",
+    "oarepo-vocabularies": "11.0.2",
+    "oarepo-workflows": "9.0.1",
+    "oauthlib": "4.0.1",
+    "openpyxl": "3.1.5",
+    "opensearch-dsl": "2.1.0",
+    "opensearch-py": "2.8.0",
+    "orcid": "1.0.3",
+    "ordered-set": "4.1.0",
+    "orderedmultidict": "1.0.2",
+    "outcome": "1.3.0.post0",
+    "packaging": "26.4",
+    "pandocfilters": "1.5.1",
+    "parso": "0.8.8",
+    "passlib": "1.9.6",
+    "pexpect": "4.9.0",
+    "pikepdf": "10.18.4",
+    "pillow": "13.0.0",
+    "platformdirs": "4.14.10",
+    "pluggy": "1.7.0",
+    "ply": "3.11",
+    "polib": "1.2.0",
+    "prompt-toolkit": "3.0.53",
+    "propcache": "0.5.4",
+    "psutil": "7.2.2",
+    "psycopg": "3.3.10",
+    "psycopg-binary": "3.3.10",
+    "psycopg2-binary": "2.9.13",
+    "ptyprocess": "0.7.0",
+    "pure-eval": "0.2.4",
+    "pycountry": "26.2.16",
+    "pycparser": "3.12",
+    "pydash": "6.0.2",
+    "pydyf": "0.13.0",
+    "pygelf": "0.4.3",
+    "pygments": "2.21.0",
+    "pygml": "0.3.2",
+    "pyjwt": "2.15.1",
+    "pyld": "3.3.0",
+    "pymysql": "1.2.4",
+    "pynpm": "0.3.2",
+    "pyparsing": "3.3.3",
+    "pyphen": "0.19.0",
+    "pyproj": "3.8.0",
+    "pysocks": "1.7.1",
+    "python-dateutil": "2.9.0.post0",
+    "python-discovery": "1.9.11",
+    "python-dotenv": "1.2.4",
+    "python-geoip": "1.2",
+    "python-slugify": "9.2.1",
+    "pytz": "2024.1",
+    "pywebpack": "2.4.0",
+    "pyyaml": "6.0.4",
+    "pyzmq": "27.3.0",
+    "rapidfuzz": "4.0.1",
+    "rdflib": "7.6.0",
+    "redis": "8.2.0",
+    "referencing": "0.37.0",
+    "regex": "2026.12.10",
+    "requests": "2.34.2",
+    "requests-oauthlib": "2.0.0",
+    "requests-toolbelt": "1.0.0",
+    "rfc3987": "1.3.8",
+    "rich": "15.0.0",
+    "rich-click": "1.9.9",
+    "rpds-py": "2026.9.1",
+    "s3fs": "2026.9.0",
+    "s3transfer": "0.15.0",
+    "saxonche": "13.1.1",
+    "sentry-sdk": "2.78.0",
+    "shapely": "2.2.0",
+    "signposting": "0.9.9",
+    "simplejson": "4.3.0",
+    "simplekv": "0.14.1",
+    "six": "1.17.0",
+    "sniffio": "1.3.1",
+    "snowballstemmer": "2.2.0",
+    "sortedcontainers": "2.4.0",
+    "soupsieve": "4.1.4",
+    "sparqlwrapper": "2.0.0",
+    "speaklater": "1.3",
+    "sqlalchemy": "2.0.59",
+    "sqlalchemy-continuum": "1.5.2",
+    "sqlalchemy-utils": "0.41.2",
+    "stack-data": "0.6.3",
+    "text-unidecode": "1.3",
+    "tinycss2": "1.5.1",
+    "tinyhtml5": "2.1.0",
+    "toml": "0.10.2",
+    "tornado": "6.6.2",
+    "tqdm": "4.70.2",
+    "traitlets": "5.16.1",
+    "trio": "0.35.0",
+    "trio-websocket": "0.12.2",
+    "turbohtml": "1.16.5",
+    "types-python-dateutil": "2.9.0.20261218",
+    "typing-extensions": "4.16.0",
+    "tzdata": "2026.6",
+    "tzlocal": "5.4.5",
+    "ua-parser": "1.0.2",
+    "ua-parser-builtins": "202610",
+    "uritemplate": "4.2.0",
+    "uritools": "7.0.3",
+    "urllib3": "2.8.0",
+    "urnparse": "0.2.2",
+    "uwsgi": "2.0.31",
+    "uwsgi-tools": "1.1.1",
+    "uwsgitop": "0.12",
+    "validators": "0.36.0",
+    "vine": "5.1.0",
+    "wand": "0.6.13",
+    "watchdog": "7.1.1",
+    "wcwidth": "0.9.6",
+    "weasyprint": "70.0",
+    "webargs": "8.7.1",
+    "webencodings": "0.6.1",
+    "websocket-client": "1.9.2",
+    "werkzeug": "3.1.9",
+    "wrapt": "1.17.3",
+    "wsproto": "1.3.2",
+    "wtforms": "3.3.2",
+    "wtforms-alchemy": "0.19.1",
+    "wtforms-components": "0.12.0",
+    "xmlschema": "4.3.2",
+    "xmltodict": "0.12.0",
+    "yarl": "1.25.1",
+    "zipp": "4.1.2",
+    "zipstream-ng": "1.9.3",
+    "zopfli": "0.4.3",
+    "zstandard": "0.26.0",
+    "zxcvbn": "4.5.0"
+  },
+  "patch_mode": "pinned",
+  "patches": [],
+  "python_version": "3.14",
+  "root_package": "oarepo-reference-repo",
+  "seed_repository": {
+    "_extra": {},
+    "e2e": null,
+    "git": {
+      "actual_version": null,
+      "base": null,
+      "branch": "v14.0-development",
+      "commit": "251d4777602fe036b3faae4670a13aa9e3b566eb",
+      "commits_from_version": [
+        "e5e955daef1860e22d5fa7e6897d1406e214ac43",
+        "0bc70d6bb6a50127ccc162e7be9b104e337c879b",
+        "94a9dfb63fa1982cfac27daa4a3495138ecd0bee",
+        "01297b5c9b630fc03e398f991ee2711fc71778bf",
+        "56a84cb9b8a529320db0d397b512e092c762e5a4",
+        "d7c504fe674928d06909a1a68707d7e094ebdc53",
+        "c0320f9f7ecda5be33c9d134ce49eb80d16da055",
+        "251d4777602fe036b3faae4670a13aa9e3b566eb"
+      ],
+      "org": "oarepo",
+      "package": "oarepo-reference-repo",
+      "pr": null,
+      "pr_info": null,
+      "repo": "oarepo-reference-repo"
+    },
+    "install": [
+      "./run.sh",
+      "install"
+    ],
+    "test": []
+  },
+  "slow_test_splitting": true,
+  "started_at": "2026-12-23T04:01:04.442506+00:00",
+  "test_mode": "stop-on-success",
+  "test_scope": "all",
+  "test_timeout": 90,
+  "tested_packages": {
+    "ccmm-invenio": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "ccmm-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "NRP-CZ",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "2.6.5",
+        "base": null,
+        "branch": "v2.6.5",
+        "commit": "e5bc60dc06052f85a6d0ff328b75e48dd2d5f7e0",
+        "commits_from_version": [],
+        "org": "NRP-CZ",
+        "package": "ccmm-invenio",
+        "pr": null,
+        "pr_info": null,
+        "repo": "ccmm-invenio"
+      },
+      "unpatched_reference": {
+        "actual_version": "2.6.5",
+        "base": null,
+        "branch": null,
+        "commit": "e5bc60dc06052f85a6d0ff328b75e48dd2d5f7e0",
+        "commits_from_version": [],
+        "org": "NRP-CZ",
+        "package": "ccmm-invenio",
+        "pr": null,
+        "pr_info": null,
+        "repo": "ccmm-invenio"
+      }
+    },
+    "oarepo-antivirus": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "1.0.2",
+        "base": null,
+        "branch": "v1.0.2",
+        "commit": "46cf1cd341fde647a9811a2677a9b8fc87b817f8",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-antivirus",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-antivirus"
+      },
+      "unpatched_reference": {
+        "actual_version": "1.0.2",
+        "base": null,
+        "branch": null,
+        "commit": "46cf1cd341fde647a9811a2677a9b8fc87b817f8",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-antivirus",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-antivirus"
+      }
+    },
+    "oarepo-app": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "8.3.9",
+        "base": null,
+        "branch": "v8.3.9",
+        "commit": "f982e06fcd5e73a95e4861d75caa52c7ecff38d5",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-app",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-app"
+      },
+      "unpatched_reference": {
+        "actual_version": "8.3.9",
+        "base": null,
+        "branch": null,
+        "commit": "f982e06fcd5e73a95e4861d75caa52c7ecff38d5",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-app",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-app"
+      }
+    },
+    "oarepo-ark": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "1.0.0",
+        "base": null,
+        "branch": "v1.0.0",
+        "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-ark",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-ark"
+      },
+      "unpatched_reference": {
+        "actual_version": "1.0.0",
+        "base": null,
+        "branch": null,
+        "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-ark",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-ark"
+      }
+    },
+    "oarepo-checks": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "3.0.1",
+        "base": null,
+        "branch": "v3.0.1",
+        "commit": "bb954ce1c78daf20adcde2d74075fb827a5c5740",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-checks",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-checks"
+      },
+      "unpatched_reference": {
+        "actual_version": "3.0.1",
+        "base": null,
+        "branch": null,
+        "commit": "bb954ce1c78daf20adcde2d74075fb827a5c5740",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-checks",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-checks"
+      }
+    },
+    "oarepo-communities": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "14.1.0",
+        "base": null,
+        "branch": "v14.1.0",
+        "commit": "93e1131cc49fa7313ff53e00caf05a2940664029",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-communities",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-communities"
+      },
+      "unpatched_reference": {
+        "actual_version": "14.1.0",
+        "base": null,
+        "branch": null,
+        "commit": "93e1131cc49fa7313ff53e00caf05a2940664029",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-communities",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-communities"
+      }
+    },
+    "oarepo-config": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "3.4.0",
+        "base": null,
+        "branch": "v3.4.0",
+        "commit": "b3e08449b197edd792f29c804bdb16a4193fd78d",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-config",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-config"
+      },
+      "unpatched_reference": {
+        "actual_version": "3.4.0",
+        "base": null,
+        "branch": null,
+        "commit": "b3e08449b197edd792f29c804bdb16a4193fd78d",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-config",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-config"
+      }
+    },
+    "oarepo-dashboard": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "9.0.1",
+        "base": null,
+        "branch": "v9.0.1",
+        "commit": "cfce5c446d8231e3c584d8372c6a8571dead665f",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-dashboard",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-dashboard"
+      },
+      "unpatched_reference": {
+        "actual_version": "9.0.1",
+        "base": null,
+        "branch": null,
+        "commit": "cfce5c446d8231e3c584d8372c6a8571dead665f",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-dashboard",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-dashboard"
+      }
+    },
+    "oarepo-doi": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "8.0.3",
+        "base": null,
+        "branch": "v8.0.3",
+        "commit": "a157638016bd0988e945a3922ac51294985edddf",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-doi",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-doi"
+      },
+      "unpatched_reference": {
+        "actual_version": "8.0.3",
+        "base": null,
+        "branch": null,
+        "commit": "a157638016bd0988e945a3922ac51294985edddf",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-doi",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-doi"
+      }
+    },
+    "oarepo-formats": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "1.1.1",
+        "base": null,
+        "branch": "v1.1.1",
+        "commit": "f2267690170cf4ac16dc12e6837bc97c8ed6ebeb",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-formats",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-formats"
+      },
+      "unpatched_reference": {
+        "actual_version": "1.1.1",
+        "base": null,
+        "branch": null,
+        "commit": "f2267690170cf4ac16dc12e6837bc97c8ed6ebeb",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-formats",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-formats"
+      }
+    },
+    "oarepo-glitchtip": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "1.3.2",
+        "base": null,
+        "branch": "v1.3.2",
+        "commit": "a811703253f7a760a898a222704fc9dae323efc2",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-glitchtip",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-glitchtip"
+      },
+      "unpatched_reference": {
+        "actual_version": "1.3.2",
+        "base": null,
+        "branch": null,
+        "commit": "a811703253f7a760a898a222704fc9dae323efc2",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-glitchtip",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-glitchtip"
+      }
+    },
+    "oarepo-kerberos": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "0.3.0",
+        "base": null,
+        "branch": "v0.3.0",
+        "commit": "e5712d791760dc943ac61ff9ed2504879adffbcc",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-kerberos",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-kerberos"
+      },
+      "unpatched_reference": {
+        "actual_version": "0.3.0",
+        "base": null,
+        "branch": null,
+        "commit": "e5712d791760dc943ac61ff9ed2504879adffbcc",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-kerberos",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-kerberos"
+      }
+    },
+    "oarepo-model": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "7.0.2",
+        "base": null,
+        "branch": "v7.0.2",
+        "commit": "9a25f260bfcb86c2860f003b4912c2f76548d74b",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-model",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-model"
+      },
+      "unpatched_reference": {
+        "actual_version": "7.0.2",
+        "base": null,
+        "branch": null,
+        "commit": "9a25f260bfcb86c2860f003b4912c2f76548d74b",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-model",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-model"
+      }
+    },
+    "oarepo-oidc-einfra": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "9.1.1",
+        "base": null,
+        "branch": "v9.1.1",
+        "commit": "c0de9464c08f58237fa566923ce0258094d3331c",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-oidc-einfra",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-oidc-einfra"
+      },
+      "unpatched_reference": {
+        "actual_version": "9.1.1",
+        "base": null,
+        "branch": null,
+        "commit": "c0de9464c08f58237fa566923ce0258094d3331c",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-oidc-einfra",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-oidc-einfra"
+      }
+    },
+    "oarepo-previewer": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "1.0.2",
+        "base": null,
+        "branch": "v1.0.2",
+        "commit": "e7ab59e185e4ca36c10acf1c3d9e9d6347cec892",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-previewer",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-previewer"
+      },
+      "unpatched_reference": {
+        "actual_version": "1.0.2",
+        "base": null,
+        "branch": null,
+        "commit": "e7ab59e185e4ca36c10acf1c3d9e9d6347cec892",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-previewer",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-previewer"
+      }
+    },
+    "oarepo-rdm": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "10.0.3",
+        "base": null,
+        "branch": "v10.0.3",
+        "commit": "c24564fbe0a4c12499f3968b7d54bc15efcd1d00",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-rdm",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-rdm"
+      },
+      "unpatched_reference": {
+        "actual_version": "10.0.3",
+        "base": null,
+        "branch": null,
+        "commit": "c24564fbe0a4c12499f3968b7d54bc15efcd1d00",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-rdm",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-rdm"
+      }
+    },
+    "oarepo-related-resources": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "7.0.0",
+        "base": null,
+        "branch": "v7.0.0",
+        "commit": "8a593de0194a3234d4a45ecaa02ea25f0e248132",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-related-resources",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-related-resources"
+      },
+      "unpatched_reference": {
+        "actual_version": "7.0.0",
+        "base": null,
+        "branch": null,
+        "commit": "8a593de0194a3234d4a45ecaa02ea25f0e248132",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-related-resources",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-related-resources"
+      }
+    },
+    "oarepo-requests": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "11.0.2",
+        "base": null,
+        "branch": "v11.0.2",
+        "commit": "32c039a898520e1e4f27bbf78c044cd4f7716866",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-requests",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-requests"
+      },
+      "unpatched_reference": {
+        "actual_version": "11.0.2",
+        "base": null,
+        "branch": null,
+        "commit": "32c039a898520e1e4f27bbf78c044cd4f7716866",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-requests",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-requests"
+      }
+    },
+    "oarepo-runtime": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "8.0.4",
+        "base": null,
+        "branch": "v8.0.4",
+        "commit": "2c294f92cfb4d595ca82ac90d663aef1ffd984dc",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-runtime",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-runtime"
+      },
+      "unpatched_reference": {
+        "actual_version": "8.0.4",
+        "base": null,
+        "branch": null,
+        "commit": "2c294f92cfb4d595ca82ac90d663aef1ffd984dc",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-runtime",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-runtime"
+      }
+    },
+    "oarepo-theme": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "7.0.2",
+        "base": null,
+        "branch": "v7.0.2",
+        "commit": "ee966ab4372deb29144925383a772ed56f210adb",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-theme",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-theme"
+      },
+      "unpatched_reference": {
+        "actual_version": "7.0.2",
+        "base": null,
+        "branch": null,
+        "commit": "ee966ab4372deb29144925383a772ed56f210adb",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-theme",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-theme"
+      }
+    },
+    "oarepo-ui": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "14.2.4",
+        "base": null,
+        "branch": "v14.2.4",
+        "commit": "5e2cdd9be1c9f4d26109075be94ae378894ca120",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-ui",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-ui"
+      },
+      "unpatched_reference": {
+        "actual_version": "14.2.4",
+        "base": null,
+        "branch": null,
+        "commit": "5e2cdd9be1c9f4d26109075be94ae378894ca120",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-ui",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-ui"
+      }
+    },
+    "oarepo-vocabularies": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "11.0.2",
+        "base": null,
+        "branch": "v11.0.2",
+        "commit": "a06d3d82ffb365a60d94a1d2bfb2f9c249a159f7",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-vocabularies",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-vocabularies"
+      },
+      "unpatched_reference": {
+        "actual_version": "11.0.2",
+        "base": null,
+        "branch": null,
+        "commit": "a06d3d82ffb365a60d94a1d2bfb2f9c249a159f7",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-vocabularies",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-vocabularies"
+      }
+    },
+    "oarepo-workflows": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [
+          "./run.sh",
+          "venv"
+        ],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "9.0.1",
+        "base": null,
+        "branch": "v9.0.1",
+        "commit": "089420b6f3055a24ed8531bcc67ca725f31988f3",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-workflows",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-workflows"
+      },
+      "unpatched_reference": {
+        "actual_version": "9.0.1",
+        "base": null,
+        "branch": null,
+        "commit": "089420b6f3055a24ed8531bcc67ca725f31988f3",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-workflows",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-workflows"
+      }
+    }
+  },
+  "use_editable_installation": true,
+  "uv_executable": "uv",
+  "verbose": true,
+  "webpack_dependencies": {
+    "ccmm_invenio_i18n": {
+      "distribution": "ccmm-invenio",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {},
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "ccmm_invenio_ui": {
+      "distribution": "ccmm-invenio",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {
+            "@geoman-io/leaflet-geoman-free": "^2.20.1",
+            "@terraformer/wkt": "^2.2.2",
+            "leaflet": "^1.9.4",
+            "sanitize-html": "2.13.0"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "components": {
+      "distribution": "oarepo-reference-repo",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {},
+          "devDependencies": {
+            "less": "4.5.1"
+          },
+          "peerDependencies": {}
+        }
+      }
+    },
+    "i18n": {
+      "distribution": "oarepo-reference-repo",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {},
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "invenio_administration": {
+      "distribution": "invenio-administration",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {
+            "@babel/runtime": "^7.9.0",
+            "@tinymce/tinymce-react": "^4.3.0",
+            "formik": "^2.2.9",
+            "i18next": "^20.3.0",
+            "i18next-browser-languagedetector": "^6.1.0",
+            "luxon": "^1.23.0",
+            "path": "^0.12.7",
+            "prop-types": "^15.7.2",
+            "react-copy-to-clipboard": "^5.0.0",
+            "react-i18next": "^11.11.0",
+            "react-invenio-forms": "^4.0.0",
+            "react-searchkit": "^3.0.0",
+            "tinymce": "^6.7.2",
+            "yup": "^0.32.0"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "invenio_app_rdm_theme": {
+      "distribution": "invenio-app-rdm",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {
+            "@babel/runtime": "^7.9.0",
+            "@tinymce/tinymce-react": "^4.3.0",
+            "formik": "^2.1.0",
+            "i18next": "^20.3.0",
+            "i18next-browser-languagedetector": "^6.1.0",
+            "json-diff-kit": "^1.0.30",
+            "luxon": "^1.23.0",
+            "path": "^0.12.7",
+            "prop-types": "^15.7.2",
+            "react-dnd": "^11.1.0",
+            "react-dnd-html5-backend": "^11.1.0",
+            "react-dropzone": "^11.0.0",
+            "react-i18next": "^11.11.0",
+            "react-invenio-forms": "^4.0.0",
+            "react-json-view": "^1.21.3",
+            "react-searchkit": "^3.0.0",
+            "tinymce": "^6.7.2",
+            "yup": "^0.32.0"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "invenio_collections": {
+      "distribution": "invenio-collections",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {
+            "@semantic-ui-react/css-patch": "^1.0.0",
+            "axios": "^1.7.7",
+            "formik": "^2.1.0",
+            "i18next": "^20.3.0",
+            "i18next-browser-languagedetector": "^6.1.0",
+            "lodash": "^4.17.0",
+            "prop-types": "^15.7.0",
+            "react": "^16.13.0",
+            "react-dom": "^16.13.0",
+            "react-i18next": "^11.11.0",
+            "react-invenio-forms": "^4.0.0",
+            "semantic-ui-css": "^2.4.0",
+            "semantic-ui-react": "^2.1.0",
+            "yup": "^0.32.11"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "invenio_communities": {
+      "distribution": "invenio-communities",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {
+            "@semantic-ui-react/css-patch": "^1.0.0",
+            "@tinymce/tinymce-react": "^4.3.0",
+            "axios": "^1.7.7",
+            "formik": "^2.1.0",
+            "i18next": "^20.3.0",
+            "i18next-browser-languagedetector": "^6.1.0",
+            "lodash": "^4.17.0",
+            "luxon": "^1.23.0",
+            "path": "^0.12.0",
+            "prop-types": "^15.7.0",
+            "qs": "^6.9.0",
+            "react": "^16.13.0",
+            "react-dom": "^16.13.0",
+            "react-i18next": "^11.11.0",
+            "react-invenio-forms": "^4.0.0",
+            "react-redux": "^7.2.0",
+            "react-router-dom": "^6.3.0",
+            "react-searchkit": "^3.0.0",
+            "redux": "^4.0.0",
+            "redux-thunk": "^2.3.0",
+            "semantic-ui-css": "^2.4.0",
+            "semantic-ui-react": "^2.1.0",
+            "tinymce": "^6.7.2",
+            "yup": "^0.32.11"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "invenio_i18n": {
+      "distribution": "invenio-i18n",
+      "themes": {
+        "bootstrap3": {
+          "dependencies": {
+            "angular": "~1.4.9",
+            "angular-gettext": "~2.3.8"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        },
+        "semantic-ui": {
+          "dependencies": {
+            "font-awesome": "~4.4.0",
+            "jquery": "~3.2.1",
+            "semantic-ui-css": "^2.4.1",
+            "semantic-ui-less": "^2.4.1"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "invenio_previewer_theme": {
+      "distribution": "invenio-previewer",
+      "themes": {
+        "bootstrap3": {
+          "dependencies": {
+            "bootstrap-sass": "~3.3.5",
+            "flightjs": "~1.5.1",
+            "font-awesome": "~4.5.0",
+            "jquery": "^3.3.1",
+            "leaflet": "^1.9.4",
+            "papaparse": "^5.4.1",
+            "pdfjs-dist": "^5.0",
+            "prismjs": "^1.15.0",
+            "replaywebpage": "^2.3.16"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        },
+        "semantic-ui": {
+          "dependencies": {
+            "ajv": "^8.0.0",
+            "flightjs": "~1.5.1",
+            "font-awesome": "~4.5.0",
+            "jquery": "^3.3.1",
+            "leaflet": "^1.9.4",
+            "papaparse": "^5.4.1",
+            "pdfjs-dist": "^5.0",
+            "prismjs": "^1.15.0",
+            "replaywebpage": "^2.3.16",
+            "video.js": "^8.6.1"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "invenio_rdm_records": {
+      "distribution": "invenio-rdm-records",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {
+            "@babel/runtime": "^7.9.0",
+            "@semantic-ui-react/css-patch": "^1.0.0",
+            "@tinymce/tinymce-react": "^4.3.0",
+            "@uppy/aws-s3-multipart": "^3.12.0",
+            "@uppy/core": "^3.13.1",
+            "@uppy/dashboard": "^3.9.1",
+            "@uppy/drag-drop": "^3.1.1",
+            "@uppy/file-input": "^3.1.2",
+            "@uppy/image-editor": "^2.4.6",
+            "@uppy/locales": "^3.5.4",
+            "@uppy/progress-bar": "^3.1.1",
+            "@uppy/react": "^3.4.0",
+            "@visx/group": "^3.12.0",
+            "@visx/responsive": "^3.12.0",
+            "@visx/scale": "^3.12.0",
+            "@visx/shape": "^3.12.0",
+            "@visx/text": "^3.12.0",
+            "axios": "^1.7.7",
+            "formik": "^2.1.0",
+            "hash-wasm": "^4.12.0",
+            "i18next": "^20.3.0",
+            "i18next-browser-languagedetector": "^6.1.0",
+            "jquery": "^3.2.1",
+            "lodash": "^4.17.0",
+            "luxon": "^1.23.0",
+            "path": "^0.12.7",
+            "prop-types": "^15.7.2",
+            "query-string": "^7.0.0",
+            "react": "^16.13.0",
+            "react-copy-to-clipboard": "^5.0.0",
+            "react-dnd": "^11.1.0",
+            "react-dnd-html5-backend": "^11.1.0",
+            "react-dom": "^16.13.0",
+            "react-dropzone": "^11.0.0",
+            "react-i18next": "^11.11.0",
+            "react-invenio-forms": "^4.11.0",
+            "react-redux": "^7.2.0",
+            "react-searchkit": "^3.0.0",
+            "redux": "^4.0.0",
+            "redux-thunk": "^2.3.0",
+            "semantic-ui-css": "^2.4.0",
+            "semantic-ui-react": "^2.1.0",
+            "tinymce": "^6.7.2",
+            "yup": "^0.32.0"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "invenio_requests": {
+      "distribution": "invenio-requests",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {
+            "@semantic-ui-react/css-patch": "^1.0.0",
+            "@tinymce/tinymce-react": "^4.3.0",
+            "axios": "^1.7.7",
+            "i18next": "^20.3.0",
+            "i18next-browser-languagedetector": "^6.1.0",
+            "lodash": "^4.17.15",
+            "luxon": "^1.21.1",
+            "path": "^0.12.7",
+            "prop-types": "^15.7.2",
+            "qs": "^6.9.1",
+            "react": "^16.12.0",
+            "react-dom": "^16.11.0",
+            "react-i18next": "^11.11.0",
+            "react-overridable": "^1.0.0",
+            "react-redux": "^7.2.0",
+            "redux": "^4.0.5",
+            "redux-devtools-extension": "^2.13.8",
+            "redux-thunk": "^2.3.0",
+            "semantic-ui-css": "^2.4.1",
+            "semantic-ui-react": "^2.1.1",
+            "tinymce": "^6.7.2",
+            "yup": "^0.32.11"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "invenio_search_ui": {
+      "distribution": "invenio-search-ui",
+      "themes": {
+        "bootstrap3": {
+          "dependencies": {
+            "almond": "~0.3.1",
+            "angular": "~1.4.10",
+            "angular-loading-bar": "~0.9.0",
+            "d3": "^3.5.17",
+            "invenio-search-js": "^1.3.1",
+            "jquery": "~3.2.1"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        },
+        "semantic-ui": {
+          "dependencies": {
+            "@babel/runtime": "^7.9.0",
+            "@semantic-ui-react/css-patch": "^1.0.0",
+            "@visx/responsive": "^3.12.0",
+            "@visx/scale": "^3.12.0",
+            "@visx/shape": "^3.12.0",
+            "axios": "^1.7.7",
+            "i18next": "^20.3.0",
+            "i18next-browser-languagedetector": "^6.1.0",
+            "lodash": "^4.17.0",
+            "qs": "^6.8.0",
+            "react": "^16.13.0",
+            "react-dom": "^16.13.0",
+            "react-i18next": "^11.11.0",
+            "react-invenio-forms": "^4.0.0",
+            "react-overridable": "^1.0.0",
+            "react-redux": "^7.2.0",
+            "react-searchkit": "^3.0.0",
+            "redux": "^4.0.0",
+            "redux-thunk": "^2.3.0",
+            "semantic-ui-css": "^2.4.0",
+            "semantic-ui-react": "^2.1.0"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "invenio_theme": {
+      "distribution": "invenio-theme",
+      "themes": {
+        "bootstrap3": {
+          "dependencies": {
+            "admin-lte": "~2.4.8",
+            "bootstrap-sass": "~3.3.5",
+            "font-awesome": "~4.4.0",
+            "jquery": "~3.2.1",
+            "moment": "~2.23.0",
+            "select2": "~4.0.2"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        },
+        "semantic-ui": {
+          "dependencies": {
+            "@artsy/fresnel": "^6.1.0",
+            "admin-lte": "~2.4.8",
+            "font-awesome": "~4.4.0",
+            "jquery": "~3.2.1",
+            "select2": "~4.0.2",
+            "semantic-ui-css": "^2.4.1",
+            "semantic-ui-less": "^2.4.1"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "invenio_vocabularies": {
+      "distribution": "invenio-vocabularies",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {
+            "@babel/runtime": "^7.9.0",
+            "@ckeditor/ckeditor5-build-classic": "^16.0.0",
+            "@ckeditor/ckeditor5-react": "^2.1.0",
+            "formik": "^2.1.0",
+            "i18next": "^20.3.0",
+            "i18next-browser-languagedetector": "^6.1.0",
+            "luxon": "^1.23.0",
+            "path": "^0.12.7",
+            "prop-types": "^15.7.2",
+            "react-copy-to-clipboard": "^5.0.0",
+            "react-dnd": "^11.1.0",
+            "react-dnd-html5-backend": "^11.1.0",
+            "react-dropzone": "^11.0.0",
+            "react-i18next": "^11.11.0",
+            "react-invenio-forms": "^4.6.0",
+            "react-searchkit": "^3.0.0",
+            "yup": "^0.32.0"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "jobs": {
+      "distribution": "invenio-jobs",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {
+            "@microlink/react-json-view": "^1.21.3",
+            "react-invenio-forms": "^4.0.0",
+            "react-searchkit": "^3.0.0"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "oarepo": {
+      "distribution": "oarepo",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {
+            "@babel/runtime": "^7.26.10",
+            "@semantic-ui-react/css-patch": "^1.0.0",
+            "@tinymce/tinymce-react": "^4.3.0",
+            "axios": "^1.8.2",
+            "formik": "^2.1.0",
+            "i18next": "^20.3.0",
+            "i18next-browser-languagedetector": "^6.1.0",
+            "lodash": "^4.17.0",
+            "luxon": "^1.23.0",
+            "path": "^0.12.7",
+            "prop-types": "^15.7.2",
+            "query-string": "^7.0.0",
+            "react": "^16.13.0",
+            "react-copy-to-clipboard": "^5.0.0",
+            "react-dnd": "^11.1.0",
+            "react-dnd-html5-backend": "^11.1.0",
+            "react-dom": "^16.13.0",
+            "react-dropzone": "^11.0.0",
+            "react-i18next": "^11.11.0",
+            "react-invenio-forms": "^4.6.0",
+            "react-redux": "^7.2.0",
+            "react-searchkit": "^3.0.0",
+            "redux": "^4.0.0",
+            "redux-thunk": "^2.3.0",
+            "semantic-ui-css": "^2.4.0",
+            "semantic-ui-react": "^2.1.0",
+            "tinymce": "^6.7.2",
+            "yup": "^0.32.0"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "oarepo_ark": {
+      "distribution": "oarepo-ark",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {},
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "oarepo_communities_i18n": {
+      "distribution": "oarepo-communities",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {},
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "oarepo_communities_records_ui_theme": {
+      "distribution": "oarepo-communities",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {},
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "oarepo_dashboard_components_ui_theme": {
+      "distribution": "oarepo-dashboard",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {},
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "oarepo_dashboard_i18n": {
+      "distribution": "oarepo-dashboard",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {},
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "oarepo_previewer_theme": {
+      "distribution": "oarepo-previewer",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {
+            "molstar": "^5.11.0",
+            "sanitize-html": "2.13.0"
+          },
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "oarepo_rdm_i18n": {
+      "distribution": "oarepo-rdm",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {},
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "oarepo_rdm_theme": {
+      "distribution": "oarepo-rdm",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {},
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "oarepo_requests_ui_theme": {
+      "distribution": "oarepo-requests",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {},
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "oarepo_theme": {
+      "distribution": "oarepo-theme",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {},
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "oarepo_ui_theme": {
+      "distribution": "oarepo-ui",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {
+            "@tanstack/react-query": "^4",
+            "edtf": "^4.0.0",
+            "html-entities": "2.5.2",
+            "react-datepicker": "^4.21.0",
+            "react-error-boundary": "6.0.0",
+            "react-textarea-autosize": "^8.5.0",
+            "sanitize-html": "2.13.0"
+          },
+          "devDependencies": {
+            "eslint-plugin-i18next": "^6.0.3"
+          },
+          "peerDependencies": {}
+        }
+      }
+    },
+    "oarepo_vocabularies_ui_theme": {
+      "distribution": "oarepo-vocabularies",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {},
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    },
+    "ui_datasets": {
+      "distribution": "oarepo-reference-repo",
+      "themes": {
+        "semantic-ui": {
+          "dependencies": {},
+          "devDependencies": {},
+          "peerDependencies": {}
+        }
+      }
+    }
+  }
+}

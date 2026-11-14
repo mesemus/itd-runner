@@ -1,0 +1,46 @@
+[
+  {
+    "hash": "aa8e71f",
+    "message": "Fix/make jsonld export code rdm compatible (#7)"
+  },
+  {
+    "hash": "4755fb1",
+    "message": "Oarepo 15 dep update (#6)"
+  },
+  {
+    "hash": "a39d7b2",
+    "message": "Bump version from 1.x to 2.0.0a1 (#5)"
+  },
+  {
+    "hash": "3422b2f",
+    "message": "[skip ci] Bump version to v1.1.0"
+  },
+  {
+    "hash": "28e2fd1",
+    "message": "Feat/better file error handling (#4)"
+  },
+  {
+    "hash": "20af3fe",
+    "message": "[skip ci] Bump version to v1.0.2"
+  },
+  {
+    "hash": "c9b82a1",
+    "message": "Use UOW for notifications consistently (#3)"
+  },
+  {
+    "hash": "05af02c",
+    "message": "[skip ci] Bump version to v1.0.1"
+  },
+  {
+    "hash": "891f306",
+    "message": "fix: xslt sandbox not working under uwsgi (#2)"
+  },
+  {
+    "hash": "258088c",
+    "message": "fix: global state (#1)"
+  },
+  {
+    "hash": "b0334d4",
+    "message": "Initial import of oarepo-formats 1.0.0"
+  }
+]

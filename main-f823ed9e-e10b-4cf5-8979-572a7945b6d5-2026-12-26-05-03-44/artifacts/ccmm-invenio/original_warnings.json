@@ -1,0 +1,10 @@
+{
+  "RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead.": 1,
+  "UserWarning: Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervmee2he:": 1,
+  "LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)": 1,
+  "SAWarning: Object of type <VocabularyHierarchy> not in session, add operation along 'VocabularyHierarchy.subterms' will not proceed": 1,
+  "RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.": 3,
+  "DeprecationWarning: Relying on context is deprecated, please look for different solutions!": 1,
+  "DeprecationWarning: using object_key in context is deprecated, use class object_key instead.": 1,
+  "DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.": 1
+}

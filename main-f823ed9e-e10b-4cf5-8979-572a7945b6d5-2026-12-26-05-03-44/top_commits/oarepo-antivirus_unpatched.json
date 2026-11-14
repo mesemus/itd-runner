@@ -1,0 +1,182 @@
+[
+  {
+    "hash": "f579ade",
+    "message": "Merge pull request #6 from oarepo/oarepo-15-dep-update"
+  },
+  {
+    "hash": "feee378",
+    "message": "updated dependencies for oarepo 15"
+  },
+  {
+    "hash": "fcd74a3",
+    "message": "Merge pull request #5 from oarepo/rdm-15"
+  },
+  {
+    "hash": "e6450f6",
+    "message": "Bump version from 1.x to 2.0.0a1"
+  },
+  {
+    "hash": "ee6af3c",
+    "message": "[skip ci] Bump version to v1.0.1"
+  },
+  {
+    "hash": "2bc0724",
+    "message": "Update oarepo-runtime dependency version"
+  },
+  {
+    "hash": "5ac0ac1",
+    "message": "Merge pull request #4 from oarepo/linter"
+  },
+  {
+    "hash": "9169489",
+    "message": "core: linting errors"
+  },
+  {
+    "hash": "05128a8",
+    "message": "Merge pull request #3 from oarepo/feature/dr2566/notifications"
+  },
+  {
+    "hash": "1d5bd0b",
+    "message": "chore: removed Notification manager use"
+  },
+  {
+    "hash": "12d043d",
+    "message": "fix: test-setup.sh"
+  },
+  {
+    "hash": "4e2ed93",
+    "message": "fix: review changes 1 iter done"
+  },
+  {
+    "hash": "f1dc0c4",
+    "message": "fix: readme"
+  },
+  {
+    "hash": "83cba57",
+    "message": "chore: final refinements"
+  },
+  {
+    "hash": "414831a",
+    "message": "fix: readme fixed"
+  },
+  {
+    "hash": "353964b",
+    "message": "chore: docstrings & readme updated"
+  },
+  {
+    "hash": "4ef7f91",
+    "message": "chore: tests are passing"
+  },
+  {
+    "hash": "c5a0553",
+    "message": "Merge pull request #2 from oarepo/feature/dr2566/cli"
+  },
+  {
+    "hash": "e6af0f3",
+    "message": "chore: minor formatting changes"
+  },
+  {
+    "hash": "a9d5883",
+    "message": "feature: notification sketched"
+  },
+  {
+    "hash": "ea368f4",
+    "message": "fix: changed location of test-setup.sh"
+  },
+  {
+    "hash": "818e40c",
+    "message": "fix: junit.xml deleted and added to .gitignore"
+  },
+  {
+    "hash": "7926382",
+    "message": "feature: docker compose setting and running the clamav container & test-setup.sh script implemented to start the container"
+  },
+  {
+    "hash": "6185f31",
+    "message": "chore: docstrings updated"
+  },
+  {
+    "hash": "3057450",
+    "message": "chore: lint passes & test passes"
+  },
+  {
+    "hash": "632e31d",
+    "message": "feature: scan all files in the system CLI works"
+  },
+  {
+    "hash": "9c9c099",
+    "message": "chore: changed error handling"
+  },
+  {
+    "hash": "087b134",
+    "message": "feature: antivirus is reachible via CLI with using Celery"
+  },
+  {
+    "hash": "b2417a3",
+    "message": "feature: celery task triggered after cli"
+  },
+  {
+    "hash": "ef5f593",
+    "message": "fix: pkg_resources warning better hidden"
+  },
+  {
+    "hash": "450a54e",
+    "message": "Merge pull request #1 from oarepo/dev_dr2566"
+  },
+  {
+    "hash": "5cf49af",
+    "message": "fix: docs"
+  },
+  {
+    "hash": "9b42c5b",
+    "message": "feature: OARepoAntivirus configurable"
+  },
+  {
+    "hash": "af5f0a1",
+    "message": "fix: workflows added to .github"
+  },
+  {
+    "hash": "7b40b92",
+    "message": "fix: contributing.md location fixed"
+  },
+  {
+    "hash": "7327911",
+    "message": "chore: README.md filled"
+  },
+  {
+    "hash": "77c283d",
+    "message": "chore: linter & tests passes"
+  },
+  {
+    "hash": "22c7388",
+    "message": "feature: tests added & successfully passing"
+  },
+  {
+    "hash": "77b4c71",
+    "message": "chore: antivirus error metadata successfully saving to FileRecord"
+  },
+  {
+    "hash": "0f0f32b",
+    "message": "fix: linter passes"
+  },
+  {
+    "hash": "d0b7804",
+    "message": "feature: Antivirus.scan_stream() implemented"
+  },
+  {
+    "hash": "b119625",
+    "message": "chore: try to implement AntivirusFileProcessor.process()"
+  },
+  {
+    "hash": "90778ee",
+    "message": "chore: new module implemented"
+  },
+  {
+    "hash": "f7ce837",
+    "message": "chore: set up project structure and folder skeleton"
+  },
+  {
+    "hash": "4abb9c9",
+    "message": "Initial commit"
+  }
+]

@@ -1,0 +1,62 @@
+🚀 Starting services
+  ✓ Services started
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original
+configfile: pyproject.toml
+testpaths: tests
+plugins: invenio-4.1.1, pycodestyle-2.5.0, cov-7.1.0, pydocstyle-2.4.0, github-actions-annotate-failures-0.4.3, Faker-40.83.0, flask-1.3.0, isort-4.0.0, platformdirs-4.14.10
+collected 43 items
+tests/settings/test_administration_views.py ...                          [  6%]
+tests/settings/test_api.py .                                             [  9%]
+tests/settings/test_components.py .....                                  [ 20%]
+tests/settings/test_models.py ..                                         [ 25%]
+tests/settings/test_proxies.py .                                         [ 27%]
+tests/settings/test_resource.py ...                                      [ 34%]
+tests/settings/test_results.py ..                                        [ 39%]
+tests/settings/test_service.py ..                                        [ 44%]
+tests/settings/test_views.py .                                           [ 46%]
+tests/test_alembic.py 
+                                                  [ 48%]
+tests/test_cli.py .....                                                  [ 60%]
+tests/test_ext.py ....                                                   [ 69%]
+tests/test_pids_service.py .....                                         [ 81%]
+tests/test_pids_tasks.py ....                                            [ 90%]
+tests/test_serializer.py ..                                              [ 95%]
+tests/test_utils.py .                                                    [ 97%]
+tests/test_version.py .                                                  [100%]
+=============================== warnings summary ===============================
+venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218: RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead
+    super().__init__(**kwargs)
+venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72
+    warn(
+oarepo_doi/settings/models.py:38
+    password = db.Column(EncryptedType(type_in=db.Text, key=_secret_key), nullable=False)  # pyright: ignore[reportCallIssue]
+oarepo_doi/settings/service.py:108
+    "self": CommunityDoiSettingsLink("{+api}/doi_settings/{id}"),
+oarepo_doi/settings/service.py:112
+    "self": CommunityDoiSettingsLink("{+api}/doi_settings/{id}"),
+oarepo_doi/settings/service.py:115
+    links_search = pagination_links("{+api}/doi_settings{?args*}")
+venv/lib/python3.14/site-packages/invenio_records_resources/services/records/links.py:53
+    "prev": Link(
+venv/lib/python3.14/site-packages/invenio_records_resources/services/records/links.py:60
+    "self": Link(tpl),
+venv/lib/python3.14/site-packages/invenio_records_resources/services/records/links.py:61
+    "next": Link(
+venv/lib/python3.14/site-packages/flask_resources/serializers/base.py:134
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py:134: RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead
+    super().__init__(**kwargs)
+venv/lib/python3.14/site-packages/flask_resources/serializers/base.py:55
+    warn(
+venv/lib/python3.14/site-packages/flask_resources/parsers/schema.py:57
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/schema.py:57: RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead
+    super().__init__(**kwargs)
+tests/test_alembic.py::test_settings_tables_upgrade_creates_community_doi_settings_table
+    sqlalchemy_utils.types.encrypted.encrypted_type.EncryptedType(),  # type: ignore[attr-defined]
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/oarepo-doi/original_junit.xml -
+======================= 43 passed, 13 warnings in 0.26s ========================
+🛑 Stopping services
+  ✓ Services stopped
+✨ ✓ All tests passed!

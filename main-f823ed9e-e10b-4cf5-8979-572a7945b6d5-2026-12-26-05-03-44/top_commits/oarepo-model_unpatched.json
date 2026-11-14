@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "0e06ec2",
+    "message": "feat: add AddSortOption high-level customization"
+  },
+  {
+    "hash": "eb6d4ad",
+    "message": "added option to add extra sort option to search options"
+  },
+  {
+    "hash": "adf2e7c",
+    "message": "updated dependencies for oarepo 15"
+  },
+  {
+    "hash": "0cf29e3",
+    "message": "Bump version from 7.0.0 to 8.0.0a1"
+  },
+  {
+    "hash": "498954e",
+    "message": "Major version bump due to major bump in packages: oarepo-runtime"
+  },
+  {
+    "hash": "a379e59",
+    "message": "[skip ci] Bump version to v6.3.0"
+  },
+  {
+    "hash": "846f669",
+    "message": "feat: add html+keyword datatype"
+  },
+  {
+    "hash": "0adfde9",
+    "message": "[skip ci] Bump version to v6.2.3"
+  },
+  {
+    "hash": "f555c68",
+    "message": "fix: import path fixed"
+  },
+  {
+    "hash": "5811fe0",
+    "message": "feature: file processors loading from entrypoint oarepo.file_processors"
+  },
+  {
+    "hash": "9c0ef33",
+    "message": "[skip ci] Bump version to v6.2.2"
+  },
+  {
+    "hash": "93a76ec",
+    "message": "fix: match marshmallow's SERIALIZATION_FUNCS type to satisfy ty"
+  },
+  {
+    "hash": "bf7edad",
+    "message": "fix: save linkset export downloads as .txt"
+  },
+  {
+    "hash": "4e5635b",
+    "message": "[skip ci] Bump version to v6.2.1"
+  },
+  {
+    "hash": "e923da1",
+    "message": "split DraftMappingPreset so it updates the record first and copies into draft the already updated mapping"
+  },
+  {
+    "hash": "45f35e4",
+    "message": "temporary linter exceptions"
+  },
+  {
+    "hash": "b0341e0",
+    "message": "[skip ci] Bump version to v6.2.0"
+  },
+  {
+    "hash": "c4af68d",
+    "message": "Always use RDM file schema"
+  },
+  {
+    "hash": "af7ceeb",
+    "message": "[skip ci] Bump version to v6.1.0"
+  },
+  {
+    "hash": "c8a1b7b",
+    "message": "chores: lint"
+  },
+  {
+    "hash": "3a6d095",
+    "message": "polymorphic-ui"
+  },
+  {
+    "hash": "57088ca",
+    "message": "ui model for polymorphic relations - keeping all the variants for the ui, handling constraints"
+  },
+  {
+    "hash": "2db36ce",
+    "message": "texts for cleaning the dictionary & unit tests for collections."
+  },
+  {
+    "hash": "9707889",
+    "message": "fix: selectively cleaning the relation's dictionary - only if there is id. With no id present, loading the relation's dictionary with its schema."
+  },
+  {
+    "hash": "ddffee9",
+    "message": "feat: extracted marshmallow class + mixins into separate methods (to allow overriding)"
+  },
+  {
+    "hash": "719745e",
+    "message": "[skip ci] Bump version to v6.0.1"
+  },
+  {
+    "hash": "c11c962",
+    "message": "fix: directly nested polymorphic overwriting the value of the discriminator"
+  },
+  {
+    "hash": "b14acfc",
+    "message": "fix: relations and vocabularies need to have their content emptied on load."
+  },
+  {
+    "hash": "a0a4a97",
+    "message": "More documentation (with reference to nrp-cz.github.io)"
+  },
+  {
+    "hash": "1a76ecd",
+    "message": "fix: internal relation targeting a polymorphic field (#152)"
+  },
+  {
+    "hash": "0be34a6",
+    "message": "fix: ui serialization for i18ndict"
+  },
+  {
+    "hash": "d73fb18",
+    "message": "fix: UI serialization not implemented for custom fields"
+  },
+  {
+    "hash": "d2c5586",
+    "message": "fix: generating facets for props.* mapped from vocabularies"
+  },
+  {
+    "hash": "cefb6fb",
+    "message": "feat: indexing of props on a vocabulary relation"
+  },
+  {
+    "hash": "71a35c5",
+    "message": "extra test for vocabulary directly inside a relation"
+  },
+  {
+    "hash": "ec62dca",
+    "message": "feat: url data type"
+  },
+  {
+    "hash": "502fc59",
+    "message": "fix: using Sequence instead of list to fix typing problems in datarepo (covariant sequence instead of invariant list)"
+  },
+  {
+    "hash": "1545105",
+    "message": "fix: facets/filter by related-record id on (lazy) pid-relations (#155)"
+  },
+  {
+    "hash": "be0320a",
+    "message": "feat: making relations searchable"
+  },
+  {
+    "hash": "62e6bc4",
+    "message": "fix: review fixes"
+  },
+  {
+    "hash": "94d1cbe",
+    "message": "fix: ignoring auto-generated docs"
+  },
+  {
+    "hash": "06ec009",
+    "message": "fix: simplified spherical tests"
+  },
+  {
+    "hash": "18d85fd",
+    "message": "fix: test duplication, extracted parametrized tests"
+  },
+  {
+    "hash": "9d6d609",
+    "message": "fix: code duplication in tests"
+  },
+  {
+    "hash": "22ebbd9",
+    "message": "Removed TODOs from the code, created issues"
+  },
+  {
+    "hash": "d75cbe8",
+    "message": "fixed incorrect license headers"
+  },
+  {
+    "hash": "d2c086d",
+    "message": "Version bump"
+  },
+  {
+    "hash": "47fe951",
+    "message": "Revised the library."
+  },
+  {
+    "hash": "40d73f9",
+    "message": "changed version_id type on record mapping to long"
+  },
+  {
+    "hash": "d98a5e5",
+    "message": "bound box fixes, order of longitude and latitude compatible with geojson spec"
+  }
+]

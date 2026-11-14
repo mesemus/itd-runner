@@ -1,0 +1,58 @@
+{
+  "dependencies": [],
+  "package": {
+    "github_entry": {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [
+        "oarepo-reference-repo",
+        "oarepo-invenio-typing-stubs"
+      ],
+      "extras": [
+        "tests"
+      ],
+      "freeze": [],
+      "include": [
+        "oarepo-.*"
+      ],
+      "install": [
+        "./run.sh",
+        "venv"
+      ],
+      "org": "oarepo",
+      "package_map": {},
+      "slow_packages": {},
+      "test": [
+        "./run.sh",
+        "test"
+      ]
+    },
+    "patched_reference": null,
+    "patches": [],
+    "reference": {
+      "actual_version": "9.0.0a1",
+      "base": null,
+      "branch": "v9.0.0a1",
+      "commit": "a125887f1658049714117cbd8531438a67682616",
+      "commits_from_version": [],
+      "org": "oarepo",
+      "package": "oarepo-doi",
+      "pr": null,
+      "pr_info": null,
+      "repo": "oarepo-doi"
+    },
+    "unpatched_reference": {
+      "actual_version": "9.0.0a1",
+      "base": null,
+      "branch": null,
+      "commit": "a125887f1658049714117cbd8531438a67682616",
+      "commits_from_version": [],
+      "org": "oarepo",
+      "package": "oarepo-doi",
+      "pr": null,
+      "pr_info": null,
+      "repo": "oarepo-doi"
+    }
+  },
+  "status": "success"
+}

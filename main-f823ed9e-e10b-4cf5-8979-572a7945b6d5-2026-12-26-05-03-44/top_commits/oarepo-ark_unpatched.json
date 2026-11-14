@@ -1,0 +1,14 @@
+[
+  {
+    "hash": "6214295",
+    "message": "Upgrade to oarepo 15"
+  },
+  {
+    "hash": "5da3d16",
+    "message": "Update pyproject.toml (#1)"
+  },
+  {
+    "hash": "b98d4b8",
+    "message": "ARK minting and resolution for InvenioRDM / OARepo"
+  }
+]

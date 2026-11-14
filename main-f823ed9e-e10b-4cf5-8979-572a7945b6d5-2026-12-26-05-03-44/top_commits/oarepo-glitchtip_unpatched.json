@@ -1,0 +1,90 @@
+[
+  {
+    "hash": "20a9625",
+    "message": "updated dependencies for oarepo 15"
+  },
+  {
+    "hash": "248bbf8",
+    "message": "Bump version from 1.x to 2.0.0a1"
+  },
+  {
+    "hash": "880f9cf",
+    "message": "[skip ci] Bump version to v1.3.1"
+  },
+  {
+    "hash": "38ff234",
+    "message": "fix: remove ignored files"
+  },
+  {
+    "hash": "8f5ff52",
+    "message": "fix: correct sentry version"
+  },
+  {
+    "hash": "f09f574",
+    "message": "tests: code coverage"
+  },
+  {
+    "hash": "84553ec",
+    "message": "fix: refactor workflows"
+  },
+  {
+    "hash": "87663dc",
+    "message": "feat: add oarepo specific files to gitignore"
+  },
+  {
+    "hash": "5df33e4",
+    "message": "feat: rdm14 refactor"
+  },
+  {
+    "hash": "996d4e3",
+    "message": "reverting enabled logs - not available in current sentry-sdk version (#9)"
+  },
+  {
+    "hash": "f518289",
+    "message": "Bump version from 1.1.2 to 1.2.0 (#8)"
+  },
+  {
+    "hash": "de2e9ac",
+    "message": "Specify Sentry SDK version range in pyproject.toml (#7)"
+  },
+  {
+    "hash": "3805961",
+    "message": "chore: migrated to pyproject.toml with hatchling (#6)"
+  },
+  {
+    "hash": "b4b6f4a",
+    "message": "Fake test runner (#5)"
+  },
+  {
+    "hash": "92746e2",
+    "message": "Added stack traces and local variables (#4)"
+  },
+  {
+    "hash": "7178603",
+    "message": "Glitchtip logging integration (#3)"
+  },
+  {
+    "hash": "107d3d4",
+    "message": "Add glitchtip tracing performance (#2)"
+  },
+  {
+    "hash": "b8e35ac",
+    "message": "github action (#1)"
+  },
+  {
+    "hash": "f118a05",
+    "message": "github action"
+  },
+  {
+    "hash": "6e8f5a3",
+    "message": "Tests"
+  },
+  {
+    "hash": "de2dfdd",
+    "message": "Initial version"
+  },
+  {
+    "hash": "c08c78a",
+    "message": "first commit"
+  }
+]
