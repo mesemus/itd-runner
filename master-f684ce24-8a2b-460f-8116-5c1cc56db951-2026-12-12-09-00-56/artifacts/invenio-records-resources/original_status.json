@@ -1,0 +1,82 @@
+{
+  "dependencies": [],
+  "package": {
+    "github_entry": {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [
+        "invenio-xrootd",
+        "invenio-swh"
+      ],
+      "extras": [
+        "tests",
+        "opensearch2",
+        "s3",
+        "devs",
+        "s3fs",
+        "oaipmh",
+        "rdf",
+        "sparql",
+        "postgresql",
+        "admin"
+      ],
+      "freeze": [
+        "setuptools<82.0.0"
+      ],
+      "include": [
+        "invenio-.*",
+        "pytest-invenio",
+        "citeproc-py-styles"
+      ],
+      "install": [],
+      "org": "inveniosoftware",
+      "package_map": {},
+      "slow_packages": {
+        "invenio-rdm-records": [
+          "tests/resources/test_iiif_image_api.py",
+          "tests/resources/test_resources_review.py",
+          "tests/services/test_rdm_service.py"
+        ]
+      },
+      "test": [
+        "./run-tests.sh"
+      ]
+    },
+    "patched_reference": null,
+    "patches": [],
+    "reference": {
+      "actual_version": "11.3.0",
+      "base": null,
+      "branch": "v11.3.0",
+      "commit": "7d4accf5ea6ac92a97b2e9c5f7d5cac82f176397",
+      "commits_from_version": [],
+      "org": "inveniosoftware",
+      "package": "invenio-records-resources",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-records-resources"
+    },
+    "unpatched_reference": {
+      "actual_version": "11.3.0",
+      "base": null,
+      "branch": null,
+      "commit": "701b3bca4f92623aa083124e59c0afc0b8dffff5",
+      "commits_from_version": [
+        "8df669bf067afbdd215ae58fce88b2601a96e930",
+        "916f0b5f974fafe8d6af975cd416699793b02950",
+        "ac70e0995541999809f4a7334ecfadb10e348788",
+        "a659cb573d08bf1c8b6834828704cf486bfb1b8f",
+        "254d88daeaa7f2757e1683036ffb2ed4f2d07f66",
+        "5b2f6432415a09f903cf19190ca0b91d39e8271d",
+        "cc16eade8ad4d43e7653bd92a4fb0045662566de",
+        "701b3bca4f92623aa083124e59c0afc0b8dffff5"
+      ],
+      "org": "inveniosoftware",
+      "package": "invenio-records-resources",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-records-resources"
+    }
+  },
+  "status": "success"
+}

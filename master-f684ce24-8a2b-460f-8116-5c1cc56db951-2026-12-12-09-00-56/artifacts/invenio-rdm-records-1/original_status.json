@@ -1,0 +1,81 @@
+{
+  "dependencies": [],
+  "package": {
+    "github_entry": {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [
+        "invenio-xrootd",
+        "invenio-swh"
+      ],
+      "extras": [
+        "tests",
+        "opensearch2",
+        "s3",
+        "devs",
+        "s3fs",
+        "oaipmh",
+        "rdf",
+        "sparql",
+        "postgresql",
+        "admin"
+      ],
+      "freeze": [
+        "setuptools<82.0.0"
+      ],
+      "include": [
+        "invenio-.*",
+        "pytest-invenio",
+        "citeproc-py-styles"
+      ],
+      "install": [],
+      "org": "inveniosoftware",
+      "package_map": {},
+      "slow_packages": {
+        "invenio-rdm-records": [
+          "tests/resources/test_iiif_image_api.py",
+          "tests/resources/test_resources_review.py",
+          "tests/services/test_rdm_service.py"
+        ]
+      },
+      "test": [
+        "./run-tests.sh"
+      ]
+    },
+    "patched_reference": null,
+    "patches": [],
+    "reference": {
+      "actual_version": "38.2.0",
+      "base": null,
+      "branch": "v38.2.0",
+      "commit": "ec6a0308302d12e0ab16e1edf5da1f35e2f2ea71",
+      "commits_from_version": [],
+      "org": "inveniosoftware",
+      "package": "invenio-rdm-records",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-rdm-records"
+    },
+    "unpatched_reference": {
+      "actual_version": "38.2.0",
+      "base": null,
+      "branch": null,
+      "commit": "b7e90dff1fcb544d78d02f486e5c311d5f51bf57",
+      "commits_from_version": [
+        "3b84c9031472cbea66a29d39c6922c52816d605b",
+        "5e647410ad63bebe4facc3d9fcdd0301c4ab37a2",
+        "678b723a4ae2d155231f205fd24766e3a0ca5d77",
+        "19938e42ea1d5c5a7a8ccd96a2b094a1198e27e7",
+        "f9631e7e3bfc359884552910d3121b2563db13a8",
+        "efa974cea04fcf6c7cf1e538bd07e11c3e16e19e",
+        "b7e90dff1fcb544d78d02f486e5c311d5f51bf57"
+      ],
+      "org": "inveniosoftware",
+      "package": "invenio-rdm-records",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-rdm-records"
+    }
+  },
+  "status": "success"
+}

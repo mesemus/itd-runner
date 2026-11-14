@@ -1,0 +1,78 @@
+{
+  "dependencies": [],
+  "package": {
+    "github_entry": {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [
+        "invenio-xrootd",
+        "invenio-swh"
+      ],
+      "extras": [
+        "tests",
+        "opensearch2",
+        "s3",
+        "devs",
+        "s3fs",
+        "oaipmh",
+        "rdf",
+        "sparql",
+        "postgresql",
+        "admin"
+      ],
+      "freeze": [
+        "setuptools<82.0.0"
+      ],
+      "include": [
+        "invenio-.*",
+        "pytest-invenio",
+        "citeproc-py-styles"
+      ],
+      "install": [],
+      "org": "inveniosoftware",
+      "package_map": {},
+      "slow_packages": {
+        "invenio-rdm-records": [
+          "tests/resources/test_iiif_image_api.py",
+          "tests/resources/test_resources_review.py",
+          "tests/services/test_rdm_service.py"
+        ]
+      },
+      "test": [
+        "./run-tests.sh"
+      ]
+    },
+    "patched_reference": null,
+    "patches": [],
+    "reference": {
+      "actual_version": "15.0.1",
+      "base": null,
+      "branch": "v15.0.1",
+      "commit": "d84e0f9568096ca81e7bc0317303925e0261d83f",
+      "commits_from_version": [],
+      "org": "inveniosoftware",
+      "package": "invenio-vocabularies",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-vocabularies"
+    },
+    "unpatched_reference": {
+      "actual_version": "15.0.1",
+      "base": null,
+      "branch": null,
+      "commit": "afc0bd70c1ee0979f7ec66b716a91f4ccdebd39e",
+      "commits_from_version": [
+        "aaa51dc1936617bc7d7bf5164adac4645b1124f8",
+        "41e6d3df3729325796a2d0035b1bceee68f0567b",
+        "f0cdc29cab98329c2736a38c28ea75d21a2b9acd",
+        "afc0bd70c1ee0979f7ec66b716a91f4ccdebd39e"
+      ],
+      "org": "inveniosoftware",
+      "package": "invenio-vocabularies",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-vocabularies"
+    }
+  },
+  "status": "skipped"
+}
