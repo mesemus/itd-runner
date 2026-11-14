@@ -1,0 +1,115 @@
+🚀 Starting services...
+  ✓ Services started
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-formats/original
+configfile: pyproject.toml
+testpaths: tests
+plugins: github-actions-annotate-failures-0.4.3, platformdirs-4.14.10, Faker-40.69.0, invenio-4.1.1, isort-4.0.0, pydocstyle-2.4.0, cov-7.1.0, flask-1.3.0, pycodestyle-2.5.0
+collected 357 items
+::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py,line=1218::The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+
+tests/api_tests/test_exports.py .::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py,line=72::subject_nested is deprecated. Use subject_combined instead.
+........................                [  7%]
+tests/api_tests/test_readme.py .::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+..                                       [  7%]
+tests/api_tests/test_rocrate_aip.py .::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+....                                [  9%]
+tests/api_tests/test_rocrate_bagit.py .::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+....                              [ 10%]
+tests/api_tests/test_rocrate_export.py .::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+..                               [ 11%]
+tests/api_tests/test_rocrate_import.py .::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+................................ [ 20%]
+...........                                                              [ 23%]
+tests/api_tests/test_rocrate_referenced_files.py .::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py,line=714::Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+.::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py,line=714::Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+.::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py,line=714::Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+.::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py,line=714::Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+.::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py,line=714::Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+.::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py,line=714::Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+.::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py,line=714::Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+.::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py,line=714::Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+.::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py,line=714::Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+.::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py,line=714::Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+.::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py,line=714::Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+.::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py,line=714::Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+            [ 27%]
+tests/api_tests/test_rocrate_zip.py .::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+...                                 [ 28%]
+tests/api_tests/test_xslt.py .::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+.......                                    [ 30%]
+tests/rocrate/exports/test_bag.py ................                       [ 35%]
+tests/rocrate/exports/test_graph.py .                                    [ 35%]
+tests/rocrate/exports/test_provenance.py ....                            [ 36%]
+tests/rocrate/exports/test_schema.py ........                            [ 38%]
+tests/rocrate/exports/test_zip.py .........                              [ 41%]
+tests/rocrate/imports/test_archive.py ............................       [ 49%]
+tests/rocrate/imports/test_crate.py ...............................      [ 57%]
+tests/rocrate/imports/test_crate_datacite.py ................            [ 62%]
+tests/rocrate/imports/test_download.py ..............                    [ 66%]
+tests/rocrate/imports/test_jsonld.py .............................       [ 74%]
+tests/rocrate/imports/test_notifications.py .......                      [ 76%]
+tests/rocrate/imports/test_resource.py ...........                       [ 79%]
+tests/rocrate/imports/test_tasks.py ...............                      [ 83%]
+tests/rocrate/test_model.py .                                            [ 83%]
+tests/rocrate/test_permissions.py .                                      [ 84%]
+tests/test_datacite.py .......                                           [ 85%]
+tests/test_ext.py .                                                      [ 86%]
+tests/test_files.py .                                                    [ 86%]
+tests/xslt/test_cli.py ......                                            [ 88%]
+tests/xslt/test_harvester.py .....                                       [ 89%]
+tests/xslt/test_sandbox.py ..............                                [ 93%]
+tests/xslt/test_sources.py .............                                 [ 97%]
+tests/xslt/test_transform.py ..........                                  [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218: RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+    super().__init__(**kwargs)
+
+tests/api_tests/test_exports.py::test_an_export_is_refused_or_served_before_streaming[zip-files-not-readable]
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72: DeprecationWarning: subject_nested is deprecated. Use subject_combined instead.
+    warn(
+
+tests/api_tests/test_readme.py::test_export_via_accept_header
+tests/api_tests/test_rocrate_aip.py::test_the_aip_export_is_listed_only_for_holders
+tests/api_tests/test_rocrate_bagit.py::test_the_bagit_export
+tests/api_tests/test_rocrate_export.py::test_export_via_accept_header
+tests/api_tests/test_rocrate_import.py::test_a_refused_import_creates_nothing[foreign-media-type]
+tests/api_tests/test_rocrate_referenced_files.py::test_an_archive_carries_the_stored_file_and_references_the_remote_one[application/zip; profile="https://w3id.org/ro/crate"]
+tests/api_tests/test_rocrate_zip.py::test_the_zip_export
+tests/api_tests/test_xslt.py::test_an_xslt_export[dataset-xml]
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py:24: FutureWarning: CSRF validation will be enabled by default in the version 1.3.x
+    self.init_app(app)
+
+tests/api_tests/test_readme.py::test_export_via_accept_header
+tests/api_tests/test_rocrate_aip.py::test_the_aip_export_is_listed_only_for_holders
+tests/api_tests/test_rocrate_bagit.py::test_the_bagit_export
+tests/api_tests/test_rocrate_export.py::test_export_via_accept_header
+tests/api_tests/test_rocrate_import.py::test_a_refused_import_creates_nothing[foreign-media-type]
+tests/api_tests/test_rocrate_referenced_files.py::test_an_archive_carries_the_stored_file_and_references_the_remote_one[application/zip; profile="https://w3id.org/ro/crate"]
+tests/api_tests/test_rocrate_zip.py::test_the_zip_export
+tests/api_tests/test_xslt.py::test_an_xslt_export[dataset-xml]
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py:183: UserWarning: Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+    warnings.warn(
+
+tests/api_tests/test_rocrate_referenced_files.py: 12 warnings
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-formats/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py:714: SAWarning: Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+    return db.session.query(cls).filter_by(id=file_id).one_or_none()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/oarepo-formats/original_junit.xml -
+================= 357 passed, 30 warnings in 334.24s (0:05:34) =================
+🛑 Stopping services...
+  ✓ Services stopped
+✨ ✓ All tests passed!

@@ -1,0 +1,30 @@
+[
+  {
+    "hash": "28e2fd1",
+    "message": "Feat/better file error handling (#4)"
+  },
+  {
+    "hash": "20af3fe",
+    "message": "[skip ci] Bump version to v1.0.2"
+  },
+  {
+    "hash": "c9b82a1",
+    "message": "Use UOW for notifications consistently (#3)"
+  },
+  {
+    "hash": "05af02c",
+    "message": "[skip ci] Bump version to v1.0.1"
+  },
+  {
+    "hash": "891f306",
+    "message": "fix: xslt sandbox not working under uwsgi (#2)"
+  },
+  {
+    "hash": "258088c",
+    "message": "fix: global state (#1)"
+  },
+  {
+    "hash": "b0334d4",
+    "message": "Initial import of oarepo-formats 1.0.0"
+  }
+]

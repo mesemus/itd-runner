@@ -1,0 +1,435 @@
+🚀 Starting services
+  ✓ Services started
+Setting up local Kerberos KDC for tests
+#0 building with "default" instance using docker driver
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 781B done
+#1 DONE 0.0s
+#2 [auth] library/ubuntu:pull token for registry-1.docker.io
+#2 DONE 0.0s
+#3 [internal] load metadata for docker.io/library/ubuntu:latest
+#3 DONE 0.5s
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+#5 [internal] load build context
+#5 transferring context: 894B done
+#5 DONE 0.0s
+#6 [1/6] FROM docker.io/library/ubuntu:latest@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
+#6 resolve docker.io/library/ubuntu:latest@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd 0.0s done
+#6 sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264 407B / 407B 0.0s done
+#6 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 22.02MB / 42.17MB 0.2s
+#6 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 42.17MB / 42.17MB 0.2s done
+#6 extracting sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f
+#6 extracting sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 1.2s done
+#6 DONE 1.5s
+#6 [1/6] FROM docker.io/library/ubuntu:latest@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
+#6 extracting sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264 done
+#6 DONE 1.5s
+#7 [2/6] RUN apt-get update &&     apt-get install -y krb5-kdc krb5-admin-server &&     rm -rf /var/lib/apt/lists/*
+#7 0.227 Get:1 http://archive.ubuntu.com/ubuntu resolute InRelease [136 kB]
+#7 0.338 Get:2 http://archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+#7 0.381 Get:3 http://archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+#7 0.421 Get:4 http://archive.ubuntu.com/ubuntu resolute/universe amd64 Packages [20.1 MB]
+#7 0.500 Get:5 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+#7 0.679 Get:6 http://archive.ubuntu.com/ubuntu resolute/multiverse amd64 Packages [352 kB]
+#7 0.679 Get:7 http://archive.ubuntu.com/ubuntu resolute/main amd64 Packages [1874 kB]
+#7 0.687 Get:8 http://archive.ubuntu.com/ubuntu resolute/restricted amd64 Packages [189 kB]
+#7 0.688 Get:9 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [1222 kB]
+#7 0.695 Get:10 http://archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [873 kB]
+#7 0.706 Get:11 http://archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Packages [21.6 kB]
+#7 0.707 Get:12 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [602 kB]
+#7 0.712 Get:13 http://archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Packages [3308 B]
+#7 1.021 Get:14 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [1055 kB]
+#7 1.510 Get:15 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 Packages [35.0 kB]
+#7 1.512 Get:16 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [764 kB]
+#7 1.567 Get:17 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [840 kB]
+#7 1.698 Fetched 28.5 MB in 2s (18.7 MB/s)
+#7 1.698 Reading package lists
+#7 2.488 Reading package lists
+#7 3.283 Building dependency tree
+#7 3.491 Reading state information
+#7 3.529 Solving dependencies
+#7 3.671 The following additional packages will be installed:
+#7 3.673   bind9-host bind9-libs krb5-config krb5-locales krb5-user libevent-2.1-7t64
+#7 3.673   libgssapi-krb5-2 libgssrpc4t64 libidn2-0 libjemalloc2 libjson-c5
+#7 3.673   libk5crypto3 libkadm5clnt-mit12 libkadm5srv-mit12 libkdb5-10t64 libkeyutils1
+#7 3.673   libkrb5-3 libkrb5support0 liblmdb0 libmaxminddb0 libnghttp2-14 libunistring5
+#7 3.673   liburcu8t64 libuv1t64 libverto-libevent1t64 libverto1t64 libxml2-16
+#7 3.674 Suggested packages:
+#7 3.674   krb5-kdc-ldap krb5-kpropd krb5-k5tls krb5-doc mmdb-bin
+#7 3.724 The following NEW packages will be installed:
+#7 3.725   bind9-host bind9-libs krb5-admin-server krb5-config krb5-kdc krb5-locales
+#7 3.725   krb5-user libevent-2.1-7t64 libgssapi-krb5-2 libgssrpc4t64 libidn2-0
+#7 3.725   libjemalloc2 libjson-c5 libk5crypto3 libkadm5clnt-mit12 libkadm5srv-mit12
+#7 3.725   libkdb5-10t64 libkeyutils1 libkrb5-3 libkrb5support0 liblmdb0 libmaxminddb0
+#7 3.726   libnghttp2-14 libunistring5 liburcu8t64 libuv1t64 libverto-libevent1t64
+#7 3.726   libverto1t64 libxml2-16
+#7 4.016 0 upgraded, 29 newly installed, 0 to remove and 25 not upgraded
+#7 4.016 Need to get 4685 kB of archives
+#7 4.016 After this operation, 14.4 MB of additional disk space will be used
+#7 4.016 Get:1 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 krb5-locales all 1.22.1-2ubuntu4.3 [14.9 kB]
+#7 4.190 Get:2 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libkrb5support0 amd64 1.22.1-2ubuntu4.3 [34.8 kB]
+#7 4.280 Get:3 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libk5crypto3 amd64 1.22.1-2ubuntu4.3 [82.0 kB]
+#7 4.405 Get:4 http://archive.ubuntu.com/ubuntu resolute/main amd64 libkeyutils1 amd64 1.6.3-6ubuntu3 [10.6 kB]
+#7 4.416 Get:5 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libkrb5-3 amd64 1.22.1-2ubuntu4.3 [361 kB]
+#7 4.581 Get:6 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libgssapi-krb5-2 amd64 1.22.1-2ubuntu4.3 [147 kB]
+#7 4.613 Get:7 http://archive.ubuntu.com/ubuntu resolute/main amd64 libunistring5 amd64 1.3-2build1 [610 kB]
+#7 4.695 Get:8 http://archive.ubuntu.com/ubuntu resolute/main amd64 libidn2-0 amd64 2.3.8-4build1 [67.6 kB]
+#7 4.702 Get:9 http://archive.ubuntu.com/ubuntu resolute/main amd64 libjson-c5 amd64 0.18+ds-3 [35.9 kB]
+#7 4.705 Get:10 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libxml2-16 amd64 2.15.2+dfsg-0.1ubuntu0.3 [607 kB]
+#7 4.750 Get:11 http://archive.ubuntu.com/ubuntu resolute/main amd64 libjemalloc2 amd64 5.3.0-4 [263 kB]
+#7 4.765 Get:12 http://archive.ubuntu.com/ubuntu resolute/main amd64 liblmdb0 amd64 0.9.31-1build2 [49.5 kB]
+#7 4.768 Get:13 http://archive.ubuntu.com/ubuntu resolute/main amd64 libmaxminddb0 amd64 1.12.2-1build2 [18.9 kB]
+#7 4.770 Get:14 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libnghttp2-14 amd64 1.68.0-2ubuntu0.3 [71.2 kB]
+#7 4.774 Get:15 http://archive.ubuntu.com/ubuntu resolute/main amd64 liburcu8t64 amd64 0.15.6-1 [64.7 kB]
+#7 4.777 Get:16 http://archive.ubuntu.com/ubuntu resolute/main amd64 libuv1t64 amd64 1.51.0-2ubuntu1 [103 kB]
+#7 4.843 Get:17 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 bind9-libs amd64 1:9.20.24-1ubuntu0.5 [1316 kB]
+#7 4.877 Get:18 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 bind9-host amd64 1:9.20.24-1ubuntu0.5 [49.8 kB]
+#7 4.878 Get:19 http://archive.ubuntu.com/ubuntu resolute/main amd64 krb5-config all 2.7ubuntu1 [20.8 kB]
+#7 4.878 Get:20 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libgssrpc4t64 amd64 1.22.1-2ubuntu4.3 [58.2 kB]
+#7 4.930 Get:21 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libkadm5clnt-mit12 amd64 1.22.1-2ubuntu4.3 [40.3 kB]
+#7 4.931 Get:22 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libkdb5-10t64 amd64 1.22.1-2ubuntu4.3 [41.7 kB]
+#7 4.931 Get:23 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libkadm5srv-mit12 amd64 1.22.1-2ubuntu4.3 [55.2 kB]
+#7 4.932 Get:24 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 krb5-user amd64 1.22.1-2ubuntu4.3 [110 kB]
+#7 4.935 Get:25 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libevent-2.1-7t64 amd64 2.1.12-stable-10ubuntu0.3 [145 kB]
+#7 4.938 Get:26 http://archive.ubuntu.com/ubuntu resolute/main amd64 libverto1t64 amd64 0.3.1-1.2ubuntu4 [10.8 kB]
+#7 5.017 Get:27 http://archive.ubuntu.com/ubuntu resolute/main amd64 libverto-libevent1t64 amd64 0.3.1-1.2ubuntu4 [6580 B]
+#7 5.017 Get:28 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 krb5-kdc amd64 1.22.1-2ubuntu4.3 [191 kB]
+#7 5.021 Get:29 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 krb5-admin-server amd64 1.22.1-2ubuntu4.3 [97.9 kB]
+#7 5.885 Preconfiguring packages 
+#7 5.954 Fetched 4685 kB in 1s (3652 kB/s)
+#7 5.967 Selecting previously unselected package krb5-locales
+#7 5.967 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 7789 files and directories currently installed.)
+#7 5.974 Preparing to unpack .../00-krb5-locales_1.22.1-2ubuntu4.3_all.deb 
+#7 5.975 Unpacking krb5-locales (1.22.1-2ubuntu4.3) 
+#7 5.987 Selecting previously unselected package libkrb5support0:amd64
+#7 5.989 Preparing to unpack .../01-libkrb5support0_1.22.1-2ubuntu4.3_amd64.deb 
+#7 5.990 Unpacking libkrb5support0:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.003 Selecting previously unselected package libk5crypto3:amd64
+#7 6.005 Preparing to unpack .../02-libk5crypto3_1.22.1-2ubuntu4.3_amd64.deb 
+#7 6.005 Unpacking libk5crypto3:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.018 Selecting previously unselected package libkeyutils1:amd64
+#7 6.021 Preparing to unpack .../03-libkeyutils1_1.6.3-6ubuntu3_amd64.deb 
+#7 6.022 Unpacking libkeyutils1:amd64 (1.6.3-6ubuntu3) 
+#7 6.034 Selecting previously unselected package libkrb5-3:amd64
+#7 6.036 Preparing to unpack .../04-libkrb5-3_1.22.1-2ubuntu4.3_amd64.deb 
+#7 6.037 Unpacking libkrb5-3:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.055 Selecting previously unselected package libgssapi-krb5-2:amd64
+#7 6.057 Preparing to unpack .../05-libgssapi-krb5-2_1.22.1-2ubuntu4.3_amd64.deb 
+#7 6.058 Unpacking libgssapi-krb5-2:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.072 Selecting previously unselected package libunistring5:amd64
+#7 6.074 Preparing to unpack .../06-libunistring5_1.3-2build1_amd64.deb 
+#7 6.075 Unpacking libunistring5:amd64 (1.3-2build1) 
+#7 6.096 Selecting previously unselected package libidn2-0:amd64
+#7 6.098 Preparing to unpack .../07-libidn2-0_2.3.8-4build1_amd64.deb 
+#7 6.099 Unpacking libidn2-0:amd64 (2.3.8-4build1) 
+#7 6.113 Selecting previously unselected package libjson-c5:amd64
+#7 6.115 Preparing to unpack .../08-libjson-c5_0.18+ds-3_amd64.deb 
+#7 6.116 Unpacking libjson-c5:amd64 (0.18+ds-3) 
+#7 6.128 Selecting previously unselected package libxml2-16:amd64
+#7 6.131 Preparing to unpack .../09-libxml2-16_2.15.2+dfsg-0.1ubuntu0.3_amd64.deb 
+#7 6.132 Unpacking libxml2-16:amd64 (2.15.2+dfsg-0.1ubuntu0.3) 
+#7 6.152 Selecting previously unselected package libjemalloc2:amd64
+#7 6.154 Preparing to unpack .../10-libjemalloc2_5.3.0-4_amd64.deb 
+#7 6.155 Unpacking libjemalloc2:amd64 (5.3.0-4) 
+#7 6.172 Selecting previously unselected package liblmdb0:amd64
+#7 6.174 Preparing to unpack .../11-liblmdb0_0.9.31-1build2_amd64.deb 
+#7 6.175 Unpacking liblmdb0:amd64 (0.9.31-1build2) 
+#7 6.188 Selecting previously unselected package libmaxminddb0:amd64
+#7 6.191 Preparing to unpack .../12-libmaxminddb0_1.12.2-1build2_amd64.deb 
+#7 6.191 Unpacking libmaxminddb0:amd64 (1.12.2-1build2) 
+#7 6.204 Selecting previously unselected package libnghttp2-14:amd64
+#7 6.206 Preparing to unpack .../13-libnghttp2-14_1.68.0-2ubuntu0.3_amd64.deb 
+#7 6.207 Unpacking libnghttp2-14:amd64 (1.68.0-2ubuntu0.3) 
+#7 6.220 Selecting previously unselected package liburcu8t64:amd64
+#7 6.222 Preparing to unpack .../14-liburcu8t64_0.15.6-1_amd64.deb 
+#7 6.223 Unpacking liburcu8t64:amd64 (0.15.6-1) 
+#7 6.238 Selecting previously unselected package libuv1t64:amd64
+#7 6.240 Preparing to unpack .../15-libuv1t64_1.51.0-2ubuntu1_amd64.deb 
+#7 6.241 Unpacking libuv1t64:amd64 (1.51.0-2ubuntu1) 
+#7 6.254 Selecting previously unselected package bind9-libs:amd64
+#7 6.256 Preparing to unpack .../16-bind9-libs_1%3a9.20.24-1ubuntu0.5_amd64.deb 
+#7 6.257 Unpacking bind9-libs:amd64 (1:9.20.24-1ubuntu0.5) 
+#7 6.283 Selecting previously unselected package bind9-host
+#7 6.286 Preparing to unpack .../17-bind9-host_1%3a9.20.24-1ubuntu0.5_amd64.deb 
+#7 6.286 Unpacking bind9-host (1:9.20.24-1ubuntu0.5) 
+#7 6.299 Selecting previously unselected package krb5-config
+#7 6.301 Preparing to unpack .../18-krb5-config_2.7ubuntu1_all.deb 
+#7 6.302 Unpacking krb5-config (2.7ubuntu1) 
+#7 6.314 Selecting previously unselected package libgssrpc4t64:amd64
+#7 6.317 Preparing to unpack .../19-libgssrpc4t64_1.22.1-2ubuntu4.3_amd64.deb 
+#7 6.318 Unpacking libgssrpc4t64:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.331 Selecting previously unselected package libkadm5clnt-mit12:amd64
+#7 6.333 Preparing to unpack .../20-libkadm5clnt-mit12_1.22.1-2ubuntu4.3_amd64.deb 
+#7 6.334 Unpacking libkadm5clnt-mit12:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.347 Selecting previously unselected package libkdb5-10t64:amd64
+#7 6.349 Preparing to unpack .../21-libkdb5-10t64_1.22.1-2ubuntu4.3_amd64.deb 
+#7 6.350 Unpacking libkdb5-10t64:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.362 Selecting previously unselected package libkadm5srv-mit12:amd64
+#7 6.364 Preparing to unpack .../22-libkadm5srv-mit12_1.22.1-2ubuntu4.3_amd64.deb 
+#7 6.365 Unpacking libkadm5srv-mit12:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.378 Selecting previously unselected package krb5-user
+#7 6.380 Preparing to unpack .../23-krb5-user_1.22.1-2ubuntu4.3_amd64.deb 
+#7 6.381 Unpacking krb5-user (1.22.1-2ubuntu4.3) 
+#7 6.398 Selecting previously unselected package libevent-2.1-7t64:amd64
+#7 6.401 Preparing to unpack .../24-libevent-2.1-7t64_2.1.12-stable-10ubuntu0.3_amd64.deb 
+#7 6.402 Unpacking libevent-2.1-7t64:amd64 (2.1.12-stable-10ubuntu0.3) 
+#7 6.416 Selecting previously unselected package libverto1t64:amd64
+#7 6.418 Preparing to unpack .../25-libverto1t64_0.3.1-1.2ubuntu4_amd64.deb 
+#7 6.419 Unpacking libverto1t64:amd64 (0.3.1-1.2ubuntu4) 
+#7 6.432 Selecting previously unselected package libverto-libevent1t64:amd64
+#7 6.434 Preparing to unpack .../26-libverto-libevent1t64_0.3.1-1.2ubuntu4_amd64.deb 
+#7 6.435 Unpacking libverto-libevent1t64:amd64 (0.3.1-1.2ubuntu4) 
+#7 6.449 Selecting previously unselected package krb5-kdc
+#7 6.451 Preparing to unpack .../27-krb5-kdc_1.22.1-2ubuntu4.3_amd64.deb 
+#7 6.453 Unpacking krb5-kdc (1.22.1-2ubuntu4.3) 
+#7 6.475 Selecting previously unselected package krb5-admin-server
+#7 6.477 Preparing to unpack .../28-krb5-admin-server_1.22.1-2ubuntu4.3_amd64.deb 
+#7 6.479 Unpacking krb5-admin-server (1.22.1-2ubuntu4.3) 
+#7 6.511 Setting up liblmdb0:amd64 (0.9.31-1build2) 
+#7 6.514 Setting up liburcu8t64:amd64 (0.15.6-1) 
+#7 6.516 Setting up libkeyutils1:amd64 (1.6.3-6ubuntu3) 
+#7 6.517 Setting up libxml2-16:amd64 (2.15.2+dfsg-0.1ubuntu0.3) 
+#7 6.519 Setting up libmaxminddb0:amd64 (1.12.2-1build2) 
+#7 6.521 Setting up libuv1t64:amd64 (1.51.0-2ubuntu1) 
+#7 6.523 Setting up libnghttp2-14:amd64 (1.68.0-2ubuntu0.3) 
+#7 6.525 Setting up libevent-2.1-7t64:amd64 (2.1.12-stable-10ubuntu0.3) 
+#7 6.527 Setting up krb5-locales (1.22.1-2ubuntu4.3) 
+#7 6.528 Setting up libjemalloc2:amd64 (5.3.0-4) 
+#7 6.530 Setting up libkrb5support0:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.532 Setting up libunistring5:amd64 (1.3-2build1) 
+#7 6.534 Setting up libk5crypto3:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.536 Setting up libkrb5-3:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.538 Setting up libjson-c5:amd64 (0.18+ds-3) 
+#7 6.540 Setting up libidn2-0:amd64 (2.3.8-4build1) 
+#7 6.541 Setting up libgssapi-krb5-2:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.545 Setting up bind9-libs:amd64 (1:9.20.24-1ubuntu0.5) 
+#7 6.546 Setting up libgssrpc4t64:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.548 Setting up bind9-host (1:9.20.24-1ubuntu0.5) 
+#7 6.550 Setting up libkadm5clnt-mit12:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.552 Setting up libkdb5-10t64:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.555 Setting up krb5-config (2.7ubuntu1) 
+#7 6.728 Setting up libkadm5srv-mit12:amd64 (1.22.1-2ubuntu4.3) 
+#7 6.730 Setting up krb5-user (1.22.1-2ubuntu4.3) 
+#7 6.733 update-alternatives: using /usr/bin/kinit.mit to provide /usr/bin/kinit (kinit) in auto mode
+#7 6.734 update-alternatives: warning: skip creation of /usr/share/man/man1/kinit.1.gz because associated file /usr/share/man/man1/kinit.mit.1.gz (of link group kinit) does not exist
+#7 6.735 update-alternatives: using /usr/bin/klist.mit to provide /usr/bin/klist (klist) in auto mode
+#7 6.735 update-alternatives: warning: skip creation of /usr/share/man/man1/klist.1.gz because associated file /usr/share/man/man1/klist.mit.1.gz (of link group klist) does not exist
+#7 6.737 update-alternatives: using /usr/bin/kswitch.mit to provide /usr/bin/kswitch (kswitch) in auto mode
+#7 6.737 update-alternatives: warning: skip creation of /usr/share/man/man1/kswitch.1.gz because associated file /usr/share/man/man1/kswitch.mit.1.gz (of link group kswitch) does not exist
+#7 6.738 update-alternatives: using /usr/bin/ksu.mit to provide /usr/bin/ksu (ksu) in auto mode
+#7 6.738 update-alternatives: warning: skip creation of /usr/share/man/man1/ksu.1.gz because associated file /usr/share/man/man1/ksu.mit.1.gz (of link group ksu) does not exist
+#7 6.740 update-alternatives: using /usr/bin/kpasswd.mit to provide /usr/bin/kpasswd (kpasswd) in auto mode
+#7 6.740 update-alternatives: warning: skip creation of /usr/share/man/man1/kpasswd.1.gz because associated file /usr/share/man/man1/kpasswd.mit.1.gz (of link group kpasswd) does not exist
+#7 6.741 update-alternatives: using /usr/bin/kdestroy.mit to provide /usr/bin/kdestroy (kdestroy) in auto mode
+#7 6.742 update-alternatives: warning: skip creation of /usr/share/man/man1/kdestroy.1.gz because associated file /usr/share/man/man1/kdestroy.mit.1.gz (of link group kdestroy) does not exist
+#7 6.743 update-alternatives: using /usr/bin/kadmin.mit to provide /usr/bin/kadmin (kadmin) in auto mode
+#7 6.743 update-alternatives: warning: skip creation of /usr/share/man/man1/kadmin.1.gz because associated file /usr/share/man/man1/kadmin.mit.1.gz (of link group kadmin) does not exist
+#7 6.744 update-alternatives: using /usr/bin/ktutil.mit to provide /usr/bin/ktutil (ktutil) in auto mode
+#7 6.745 update-alternatives: warning: skip creation of /usr/share/man/man1/ktutil.1.gz because associated file /usr/share/man/man1/ktutil.mit.1.gz (of link group ktutil) does not exist
+#7 6.746 Setting up libverto1t64:amd64 (0.3.1-1.2ubuntu4) 
+#7 6.749 Setting up libverto-libevent1t64:amd64 (0.3.1-1.2ubuntu4) 
+#7 6.750 Setting up krb5-kdc (1.22.1-2ubuntu4.3) 
+#7 6.818 invoke-rc.d: could not determine current runlevel
+#7 6.823 invoke-rc.d: policy-rc.d denied execution of start
+#7 6.929 Setting up krb5-admin-server (1.22.1-2ubuntu4.3) 
+#7 6.992 invoke-rc.d: could not determine current runlevel
+#7 6.997 invoke-rc.d: policy-rc.d denied execution of start
+#7 7.115 Processing triggers for libc-bin (2.43-2ubuntu2.7) 
+#7 DONE 7.3s
+#8 [3/6] COPY krb5.conf /etc/krb5.conf
+#8 DONE 0.0s
+#9 [4/6] COPY kdc.conf /etc/krb5kdc/kdc.conf
+#9 DONE 0.0s
+#10 [5/6] COPY kadm5.acl /etc/krb5kdc/kadm5.acl
+#10 DONE 0.0s
+#11 [6/6] RUN /usr/sbin/kdb5_util create -s -P adminpassword
+#11 0.146 Initializing database '/var/lib/krb5kdc/principal' for realm 'EXAMPLE.COM',
+#11 0.146 master key name 'K/M@EXAMPLE.COM'
+#11 DONE 0.2s
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 0.7s done
+#12 exporting manifest sha256:b0450fc7b2505adc8b35abeaa7c8d570bd31195f60a2a18badcc99a779a1fb85 done
+#12 exporting config sha256:458b5167d7931197da27d81c2e5e8b0d88d777df1063cb37826587b16013a5e4 done
+#12 exporting attestation manifest sha256:8b2416bbddd448b0162b891585c34b3e1bdb489cb0b3cf6f0e1febdea14725cb done
+#12 exporting manifest list sha256:d99a26417bd8eaf9d1ab82013713545fc7cf188bc845f2f39d85292474228e61 done
+#12 naming to docker.io/library/custom-kerberos-kdc:latest done
+#12 unpacking to docker.io/library/custom-kerberos-kdc:latest 0.1s done
+#12 DONE 0.9s
+a69b6631242b6b3cef75379c52be0e1881999373738f2565cb0b2e82288d4603
+No policy specified for admin/admin@EXAMPLE.COM; defaulting to no policy
+Authenticating as principal root/admin@EXAMPLE.COM with password
+Enter password for principal "admin/admin@EXAMPLE.COM": 
+Re-enter password for principal "admin/admin@EXAMPLE.COM": 
+Principal "admin/admin@EXAMPLE.COM" created
+No policy specified for user@EXAMPLE.COM; defaulting to no policy
+Authenticating as principal root/admin@EXAMPLE.COM with password
+Enter password for principal "user@EXAMPLE.COM": 
+Re-enter password for principal "user@EXAMPLE.COM": 
+Principal "user@EXAMPLE.COM" created
+No policy specified for HTTP/localhost@EXAMPLE.COM; defaulting to no policy
+Authenticating as principal root/admin@EXAMPLE.COM with password
+Principal "HTTP/localhost@EXAMPLE.COM" created
+Authenticating as principal root/admin@EXAMPLE.COM with password
+Entry for principal HTTP/localhost@EXAMPLE.COM with kvno 2, encryption type aes256-cts-hmac-sha1-96 added to keytab WRFILE:/etc/krb5kdc/flask.keytab
+Entry for principal HTTP/localhost@EXAMPLE.COM with kvno 2, encryption type aes128-cts-hmac-sha1-96 added to keytab WRFILE:/etc/krb5kdc/flask.keytab
+Obtaining a Kerberos ticket for user@EXAMPLE.COM
+Password for user@EXAMPLE.COM: 
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original
+configfile: pyproject.toml
+plugins: github-actions-annotate-failures-0.4.3, platformdirs-4.14.10, Faker-40.69.0, invenio-4.1.1, isort-4.0.0, pydocstyle-2.4.0, cov-7.1.0, flask-1.3.0, pycodestyle-2.5.0
+collected 23 items
+tests/test_cli.py .......                                                [ 30%]
+tests/test_info_endpoint.py 
+                                          [ 43%]
+tests/test_kerberos_auth.py 
+                                [100%]
+=============================== warnings summary ===============================
+tests/conftest.py:50
+    class AuthenticatedOnlyVisible(Generator):
+tests/conftest.py:66
+    class Administration(Generator):
+tests/test_info_endpoint.py::test_realm
+tests/test_kerberos_auth.py::test_kerberos_auth_403_no_user_in_db
+    self.init_app(app)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/flask_sqlalchemy/model.py:144: SAWarning: This declarative base already contains a class with the same class name and module name as sqlalchemy_continuum.model_builder.RecordMetadataVersion, and will be replaced in the string-lookup table
+    super().__init__(name, bases, d, **kwargs)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/flask_sqlalchemy/model.py:144: SAWarning: This declarative base already contains a class with the same class name and module name as sqlalchemy_continuum.model_builder.RDMRecordMetadataVersion, and will be replaced in the string-lookup table
+    super().__init__(name, bases, d, **kwargs)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/flask_sqlalchemy/model.py:144: SAWarning: This declarative base already contains a class with the same class name and module name as sqlalchemy_continuum.model_builder.RDMFileRecordMetadataVersion, and will be replaced in the string-lookup table
+    super().__init__(name, bases, d, **kwargs)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/flask_sqlalchemy/model.py:144: SAWarning: This declarative base already contains a class with the same class name and module name as sqlalchemy_continuum.model_builder.RDMMediaFileRecordMetadataVersion, and will be replaced in the string-lookup table
+    super().__init__(name, bases, d, **kwargs)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/flask_sqlalchemy/model.py:144: SAWarning: This declarative base already contains a class with the same class name and module name as sqlalchemy_continuum.model_builder.PageModelVersion, and will be replaced in the string-lookup table
+    super().__init__(name, bases, d, **kwargs)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/flask_sqlalchemy/model.py:144: SAWarning: This declarative base already contains a class with the same class name and module name as sqlalchemy_continuum.model_builder.PageListVersion, and will be replaced in the string-lookup table
+    super().__init__(name, bases, d, **kwargs)
+tests/test_info_endpoint.py::test_realm
+tests/test_kerberos_auth.py::test_kerberos_auth_403_no_user_in_db
+    warnings.warn(
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:835: SAWarning: On mapper Mapper[RecordMetadataVersion(records_metadata_version)], primary key column 'records_metadata_version.transaction_id' is being combined with distinct primary key column 'records_metadata_version.transaction_id' in attribute 'transaction_id'. Use explicit properties to give each column its own mapped attribute name. (This warning originated from the `configure_mappers()` process, which was invoked automatically in response to a user-initiated operation.)
+    location_obj = Location(name="pytest-location", uri=uri, default=True)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:835: SAWarning: relationship 'RecordMetadataVersion.transaction' will copy column transaction.id to column records_metadata_version.transaction_id, which conflicts with relationship(s): 'RecordMetadataVersion.transaction' (copies transaction.id to records_metadata_version.transaction_id). If this is not the intention, consider if these relationships should be linked with back_populates, or if viewonly=True should be applied to one or more if they are read-only. For the less common case that foreign key constraints are partially overlapping, the orm.foreign() annotation can be used to isolate the columns that should be written towards.   To silence this warning, add the parameter 'overlaps="transaction"' to the 'RecordMetadataVersion.transaction' relationship. (Background on this warning at: https://sqlalche.me/e/20/qzyx) (This warning originated from the `configure_mappers()` process, which was invoked automatically in response to a user-initiated operation.)
+    location_obj = Location(name="pytest-location", uri=uri, default=True)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:835: SAWarning: On mapper Mapper[RDMRecordMetadataVersion(rdm_records_metadata_version)], primary key column 'rdm_records_metadata_version.transaction_id' is being combined with distinct primary key column 'rdm_records_metadata_version.transaction_id' in attribute 'transaction_id'. Use explicit properties to give each column its own mapped attribute name. (This warning originated from the `configure_mappers()` process, which was invoked automatically in response to a user-initiated operation.)
+    location_obj = Location(name="pytest-location", uri=uri, default=True)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:835: SAWarning: relationship 'RDMRecordMetadataVersion.transaction' will copy column transaction.id to column rdm_records_metadata_version.transaction_id, which conflicts with relationship(s): 'RDMRecordMetadataVersion.transaction' (copies transaction.id to rdm_records_metadata_version.transaction_id). If this is not the intention, consider if these relationships should be linked with back_populates, or if viewonly=True should be applied to one or more if they are read-only. For the less common case that foreign key constraints are partially overlapping, the orm.foreign() annotation can be used to isolate the columns that should be written towards.   To silence this warning, add the parameter 'overlaps="transaction"' to the 'RDMRecordMetadataVersion.transaction' relationship. (Background on this warning at: https://sqlalche.me/e/20/qzyx) (This warning originated from the `configure_mappers()` process, which was invoked automatically in response to a user-initiated operation.)
+    location_obj = Location(name="pytest-location", uri=uri, default=True)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:835: SAWarning: On mapper Mapper[RDMFileRecordMetadataVersion(rdm_records_files_version)], primary key column 'rdm_records_files_version.transaction_id' is being combined with distinct primary key column 'rdm_records_files_version.transaction_id' in attribute 'transaction_id'. Use explicit properties to give each column its own mapped attribute name. (This warning originated from the `configure_mappers()` process, which was invoked automatically in response to a user-initiated operation.)
+    location_obj = Location(name="pytest-location", uri=uri, default=True)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:835: SAWarning: relationship 'RDMFileRecordMetadataVersion.transaction' will copy column transaction.id to column rdm_records_files_version.transaction_id, which conflicts with relationship(s): 'RDMFileRecordMetadataVersion.transaction' (copies transaction.id to rdm_records_files_version.transaction_id). If this is not the intention, consider if these relationships should be linked with back_populates, or if viewonly=True should be applied to one or more if they are read-only. For the less common case that foreign key constraints are partially overlapping, the orm.foreign() annotation can be used to isolate the columns that should be written towards.   To silence this warning, add the parameter 'overlaps="transaction"' to the 'RDMFileRecordMetadataVersion.transaction' relationship. (Background on this warning at: https://sqlalche.me/e/20/qzyx) (This warning originated from the `configure_mappers()` process, which was invoked automatically in response to a user-initiated operation.)
+    location_obj = Location(name="pytest-location", uri=uri, default=True)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:835: SAWarning: On mapper Mapper[RDMMediaFileRecordMetadataVersion(rdm_records_media_files_version)], primary key column 'rdm_records_media_files_version.transaction_id' is being combined with distinct primary key column 'rdm_records_media_files_version.transaction_id' in attribute 'transaction_id'. Use explicit properties to give each column its own mapped attribute name. (This warning originated from the `configure_mappers()` process, which was invoked automatically in response to a user-initiated operation.)
+    location_obj = Location(name="pytest-location", uri=uri, default=True)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:835: SAWarning: relationship 'RDMMediaFileRecordMetadataVersion.transaction' will copy column transaction.id to column rdm_records_media_files_version.transaction_id, which conflicts with relationship(s): 'RDMMediaFileRecordMetadataVersion.transaction' (copies transaction.id to rdm_records_media_files_version.transaction_id). If this is not the intention, consider if these relationships should be linked with back_populates, or if viewonly=True should be applied to one or more if they are read-only. For the less common case that foreign key constraints are partially overlapping, the orm.foreign() annotation can be used to isolate the columns that should be written towards.   To silence this warning, add the parameter 'overlaps="transaction"' to the 'RDMMediaFileRecordMetadataVersion.transaction' relationship. (Background on this warning at: https://sqlalche.me/e/20/qzyx) (This warning originated from the `configure_mappers()` process, which was invoked automatically in response to a user-initiated operation.)
+    location_obj = Location(name="pytest-location", uri=uri, default=True)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:835: SAWarning: On mapper Mapper[PageModelVersion(pages_page_version)], primary key column 'pages_page_version.transaction_id' is being combined with distinct primary key column 'pages_page_version.transaction_id' in attribute 'transaction_id'. Use explicit properties to give each column its own mapped attribute name. (This warning originated from the `configure_mappers()` process, which was invoked automatically in response to a user-initiated operation.)
+    location_obj = Location(name="pytest-location", uri=uri, default=True)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:835: SAWarning: relationship 'PageModelVersion.transaction' will copy column transaction.id to column pages_page_version.transaction_id, which conflicts with relationship(s): 'PageModelVersion.transaction' (copies transaction.id to pages_page_version.transaction_id). If this is not the intention, consider if these relationships should be linked with back_populates, or if viewonly=True should be applied to one or more if they are read-only. For the less common case that foreign key constraints are partially overlapping, the orm.foreign() annotation can be used to isolate the columns that should be written towards.   To silence this warning, add the parameter 'overlaps="transaction"' to the 'PageModelVersion.transaction' relationship. (Background on this warning at: https://sqlalche.me/e/20/qzyx) (This warning originated from the `configure_mappers()` process, which was invoked automatically in response to a user-initiated operation.)
+    location_obj = Location(name="pytest-location", uri=uri, default=True)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:835: SAWarning: On mapper Mapper[PageListVersion(pages_pagelist_version)], primary key column 'pages_pagelist_version.transaction_id' is being combined with distinct primary key column 'pages_pagelist_version.transaction_id' in attribute 'transaction_id'. Use explicit properties to give each column its own mapped attribute name. (This warning originated from the `configure_mappers()` process, which was invoked automatically in response to a user-initiated operation.)
+    location_obj = Location(name="pytest-location", uri=uri, default=True)
+tests/test_info_endpoint.py::test_realm
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-kerberos/original/.venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:835: SAWarning: relationship 'PageListVersion.transaction' will copy column transaction.id to column pages_pagelist_version.transaction_id, which conflicts with relationship(s): 'PageListVersion.transaction' (copies transaction.id to pages_pagelist_version.transaction_id). If this is not the intention, consider if these relationships should be linked with back_populates, or if viewonly=True should be applied to one or more if they are read-only. For the less common case that foreign key constraints are partially overlapping, the orm.foreign() annotation can be used to isolate the columns that should be written towards.   To silence this warning, add the parameter 'overlaps="transaction"' to the 'PageListVersion.transaction' relationship. (Background on this warning at: https://sqlalche.me/e/20/qzyx) (This warning originated from the `configure_mappers()` process, which was invoked automatically in response to a user-initiated operation.)
+    location_obj = Location(name="pytest-location", uri=uri, default=True)
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/oarepo-kerberos/original_junit.xml -
+======================= 23 passed, 24 warnings in 57.58s =======================
+Setting up local Kerberos KDC for tests
+#0 building with "default" instance using docker driver
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 781B done
+#1 DONE 0.0s
+#2 [internal] load metadata for docker.io/library/ubuntu:latest
+#2 DONE 0.1s
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+#4 [1/6] FROM docker.io/library/ubuntu:latest@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
+#4 resolve docker.io/library/ubuntu:latest@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd 0.0s done
+#4 DONE 0.0s
+#5 [internal] load build context
+#5 transferring context: 87B done
+#5 DONE 0.0s
+#6 [4/6] COPY kdc.conf /etc/krb5kdc/kdc.conf
+#6 CACHED
+#7 [5/6] COPY kadm5.acl /etc/krb5kdc/kadm5.acl
+#7 CACHED
+#8 [2/6] RUN apt-get update &&     apt-get install -y krb5-kdc krb5-admin-server &&     rm -rf /var/lib/apt/lists/*
+#8 CACHED
+#9 [3/6] COPY krb5.conf /etc/krb5.conf
+#9 CACHED
+#10 [6/6] RUN /usr/sbin/kdb5_util create -s -P adminpassword
+#10 CACHED
+#11 exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:b0450fc7b2505adc8b35abeaa7c8d570bd31195f60a2a18badcc99a779a1fb85 done
+#11 exporting config sha256:458b5167d7931197da27d81c2e5e8b0d88d777df1063cb37826587b16013a5e4 done
+#11 exporting attestation manifest sha256:cd5aba015f5ee5423119ae829fc98424fc478f2ca926849a551c8aac35faa646 done
+#11 exporting manifest list sha256:bfc456f7cb21d71017cd95b29f5ecfce88d00a02e86fdf96a01db038e33075b3 done
+#11 naming to docker.io/library/custom-kerberos-kdc:latest done
+#11 unpacking to docker.io/library/custom-kerberos-kdc:latest done
+#11 DONE 0.0s
+cdb9bdc92ea2e062350f00370ee137feb6c08a2334a63e3d81f23bd2b81562d9
+No policy specified for admin/admin@EXAMPLE.COM; defaulting to no policy
+Authenticating as principal root/admin@EXAMPLE.COM with password
+Enter password for principal "admin/admin@EXAMPLE.COM": 
+Re-enter password for principal "admin/admin@EXAMPLE.COM": 
+Principal "admin/admin@EXAMPLE.COM" created
+No policy specified for user@EXAMPLE.COM; defaulting to no policy
+Authenticating as principal root/admin@EXAMPLE.COM with password
+Enter password for principal "user@EXAMPLE.COM": 
+Re-enter password for principal "user@EXAMPLE.COM": 
+Principal "user@EXAMPLE.COM" created
+No policy specified for HTTP/localhost@EXAMPLE.COM; defaulting to no policy
+Authenticating as principal root/admin@EXAMPLE.COM with password
+Principal "HTTP/localhost@EXAMPLE.COM" created
+Authenticating as principal root/admin@EXAMPLE.COM with password
+Entry for principal HTTP/localhost@EXAMPLE.COM with kvno 2, encryption type aes256-cts-hmac-sha1-96 added to keytab WRFILE:/etc/krb5kdc/flask.keytab
+Entry for principal HTTP/localhost@EXAMPLE.COM with kvno 2, encryption type aes128-cts-hmac-sha1-96 added to keytab WRFILE:/etc/krb5kdc/flask.keytab
+Obtaining a Kerberos ticket for user@EXAMPLE.COM
+Password for user@EXAMPLE.COM: 
+🛑 Stopping services
+  ✓ Services stopped
+✨ ✓ All tests passed!

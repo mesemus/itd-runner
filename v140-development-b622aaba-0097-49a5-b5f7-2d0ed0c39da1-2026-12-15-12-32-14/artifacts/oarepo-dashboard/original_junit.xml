@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="14.734" timestamp="2026-12-15T12:41:54.600927+00:00" hostname="runnervm5g69j"><testcase classname="tests.test_alias_entry_point" name="test_overridable_bundle_project_init" time="8.462" /></testsuite></testsuites>

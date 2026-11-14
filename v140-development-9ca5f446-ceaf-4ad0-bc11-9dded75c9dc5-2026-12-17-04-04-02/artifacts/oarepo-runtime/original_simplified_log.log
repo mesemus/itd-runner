@@ -1,0 +1,143 @@
+🚀 Starting services
+  ✓ Services started
+Installing mock-module to the current environment
+warning: Skipping mock-module as it is not installed
+warning: No packages to uninstall
+Resolved 1 package in 1ms
+   Building mock-module @ file:///home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/mock-module
+      Built mock-module @ file:///home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/mock-module
+Prepared 1 package in 396ms
+Installed 1 package in 1ms
+ + mock-module==0.1.0 (from file:///home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/mock-module)
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original
+configfile: pyproject.toml
+testpaths: tests
+plugins: invenio-4.1.1, pycodestyle-2.5.0, cov-7.1.0, pydocstyle-2.4.0, Faker-40.69.0, github-actions-annotate-failures-0.4.3, flask-1.3.0, isort-4.0.0, platformdirs-4.14.10
+collected 536 items
+tests/service_components/test_component_data.py ....................     [  3%]
+tests/service_components/test_component_ordering.py ..........           [  5%]
+tests/service_components/test_deduplication.py ..........                [  7%]
+tests/service_components/test_propagate_dependencies.py ......           [  8%]
+tests/service_components/test_topo_graph.py .......                      [  9%]
+tests/test_action_query_filter.py ....                                   [ 10%]
+tests/test_api.py 
+           [ 18%]
+tests/test_arbitrary_relations.py 
+                      [ 22%]
+tests/test_auth_providers.py 
+                              [ 24%]
+tests/test_cli.py 
+                                                   [ 25%]
+tests/test_config.py 
+                                                   [ 25%]
+tests/test_datacite_signposting.py 
+                          [ 27%]
+tests/test_ext.py 
+                                         [ 30%]
+tests/test_facet_dates.py 
+                                              [ 30%]
+tests/test_facets.py 
+                               [ 34%]
+tests/test_fingerprint.py 
+                            [ 38%]
+tests/test_fixtures.py ..................................                [ 44%]
+tests/test_fixtures_drafts.py 
+                              [ 46%]
+tests/test_generators.py .......                                         [ 48%]
+tests/test_if_draft_generator.py 
+                               [ 49%]
+tests/test_indexers.py 
+                                                 [ 50%]
+tests/test_info_endpoints.py 
+                                          [ 50%]
+tests/test_internal_relation.py ........                                 [ 51%]
+tests/test_internal_relations.py ................                        [ 54%]
+tests/test_link_permissions.py 
+                                        [ 55%]
+tests/test_locale.py 
+                                                [ 55%]
+tests/test_login_user.py 
+                                          [ 57%]
+tests/test_luqum_transformer.py ........................................ [ 64%]
+              [ 75%]
+tests/test_mapping_systemfield.py ...                                    [ 76%]
+tests/test_pagination_endpoint_links.py 
+                              [ 76%]
+tests/test_permission_explainer.py 
+                  [ 80%]
+tests/test_pid_providers.py 
+                                       [ 81%]
+tests/test_publication_status_systemfield.py ..........                  [ 83%]
+tests/test_records_drafts.py 
+                                  [ 85%]
+tests/test_records_mapping.py 
+                                  [ 86%]
+tests/test_records_mapping_relations.py ....                             [ 87%]
+tests/test_response_handlers.py ....                                     [ 88%]
+tests/test_selectors.py ........                                         [ 89%]
+tests/test_service.py 
+                                                  [ 90%]
+tests/test_service_results.py ......................                     [ 94%]
+tests/test_services_records_mapping.py .....                             [ 95%]
+tests/test_services_records_mapping_relations.py .....                   [ 96%]
+tests/test_streaming_export.py ............                              [ 98%]
+tests/test_typing.py .                                                   [ 98%]
+tests/test_xml.py ........                                               [100%]
+=============================== warnings summary ===============================
+tests/service_components/test_topo_graph.py:51
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/service_components/test_topo_graph.py:51: PytestCollectionWarning: cannot collect test class 'TestService' because it has a __init__ constructor (from: tests/service_components/test_topo_graph.py)
+    class TestService(ComponentsOrderingMixin):
+tests/test_arbitrary_relations.py:29
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/test_arbitrary_relations.py:29: PytestCollectionWarning: cannot collect test class 'TestRecord' because it has a __init__ constructor (from: tests/test_arbitrary_relations.py)
+    class TestRecord(Record):
+venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218: RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead
+    super().__init__(**kwargs)
+venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72
+    warn(
+tests/test_internal_relation.py:21
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/test_internal_relation.py:21: PytestCollectionWarning: cannot collect test class 'TestRecord' because it has a __init__ constructor (from: tests/test_internal_relation.py)
+    class TestRecord(Record):
+tests/test_internal_relations.py:18
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/test_internal_relations.py:18: PytestCollectionWarning: cannot collect test class 'TestRecord' because it has a __init__ constructor (from: tests/test_internal_relations.py)
+    class TestRecord(Record):
+tests/test_locale.py:20
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/test_locale.py:20: PytestCollectionWarning: cannot collect test class 'TestSchema' because it has a __init__ constructor (from: tests/test_locale.py)
+    class TestSchema(ma.Schema):
+tests/test_pid_providers.py:17
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/test_pid_providers.py:17: PytestCollectionWarning: cannot collect test class 'TestUniversalPIDProvider' because it has a __init__ constructor (from: tests/test_pid_providers.py)
+    class TestUniversalPIDProvider(UniversalPIDMixin, RecordIdProviderV2):
+    self.init_app(app)
+    warnings.warn(
+tests/test_fixtures_drafts.py::test_reuploads_only_changed_files[changed-True]
+tests/test_fixtures_drafts.py::test_remote_file_is_only_initialized_and_kept_on_rerun
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py:714: SAWarning: Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+    return db.session.query(cls).filter_by(id=file_id).one_or_none()
+tests/test_locale.py::test_localized_date
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/test_locale.py:36: RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead
+    assert replace_ws(TestSchema(context={"locale": Locale("en")}).dump(input_data)) == {
+tests/test_locale.py::test_localized_date
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/test_locale.py:42: RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead
+    assert replace_ws(TestSchema(context={"locale": Locale("cs")}).dump(input_data)) == {
+tests/test_locale.py::test_localized_date_timezone
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/test_locale.py:52: RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead
+    assert replace_ws(TestSchema(context={"locale": Locale("en")}).dump(input_data)) == {
+tests/test_locale.py::test_localized_date_timezone
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/test_locale.py:58: RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead
+    assert replace_ws(TestSchema(context={"locale": Locale("en")}).dump(input_data)) == {
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/oarepo-runtime/original_junit.xml -
+================= 536 passed, 60 warnings in 204.95s (0:03:24) =================
+Installing mock-module to the current environment
+Uninstalled 1 package in 7ms
+ - mock-module==0.1.0 (from file:///home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/mock-module)
+Resolved 1 package in 1ms
+   Building mock-module @ file:///home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/mock-module
+      Built mock-module @ file:///home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/mock-module
+Prepared 1 package in 380ms
+Installed 1 package in 1ms
+ + mock-module==0.1.0 (from file:///home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-runtime/original/tests/mock-module)
+🛑 Stopping services
+  ✓ Services stopped
+✨ ✓ All tests passed!

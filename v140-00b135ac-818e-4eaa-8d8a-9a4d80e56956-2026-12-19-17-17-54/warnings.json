@@ -1,0 +1,14 @@
+{
+  "config_name": "v14.0-00b135ac-818e-4eaa-8d8a-9a4d80e56956",
+  "patch_mode": "Pinned baseline (patches rebased on pinned version, unpatched are pinned version)",
+  "test_mode": "Test patched first, retry unpatched on failure",
+  "test_scope": "All packages",
+  "installation_mode": "Editable installation (development mode)",
+  "started_at": "2026-12-19 17:15:32 UTC",
+  "python_version": "3.14",
+  "last_updated": "2026-12-19 17:17:55 UTC",
+  "total_unique_warnings": 0,
+  "total_packages_with_warnings": 0,
+  "total_warning_occurrences": 0,
+  "warnings": []
+}

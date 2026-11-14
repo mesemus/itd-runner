@@ -1,0 +1,48 @@
+🚀 Starting services
+  ✓ Services started
+time="2026-12-15T04:08:14Z" level=warning msg="/home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-antivirus/original/tests/docker/docker-compose.yaml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Image clamav/clamav:latest Pulling 
+ Image clamav/clamav:latest Pulled 
+ Network oarepo-antivirus_default Creating 
+ Network oarepo-antivirus_default Created 
+ Container clamav-server Creating 
+ Container clamav-server Created 
+ Container clamav-server Starting 
+ Container clamav-server Started 
+ Container clamav-server Waiting 
+ Container clamav-server Healthy 
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-antivirus/original
+configfile: pyproject.toml
+plugins: github-actions-annotate-failures-0.4.3, platformdirs-4.14.10, Faker-40.69.0, invenio-4.1.1, isort-4.0.0, pydocstyle-2.4.0, cov-7.1.0, flask-1.3.0, pycodestyle-2.5.0
+Generating LALR tables
+WARNING: 2 shift/reduce conflicts
+WARNING: 2 reduce/reduce conflicts
+WARNING: reduce/reduce conflict in state 24 resolved using rule (phrase_or_possibly_negative_term -> PHRASE)
+WARNING: rejected rule (phrase_or_term -> PHRASE) in state 24
+collected 23 items
+tests/services/files/processors/test_antivirus_wrapper.py ..             [  8%]
+tests/services/files/processors/test_processor.py ......                 [ 34%]
+tests/test_cli.py ..                                                     [ 43%]
+tests/test_ext.py ..                                                     [ 52%]
+tests/test_notifications.py ..                                           [ 60%]
+tests/test_tasks.py .........                                            [100%]
+=============================== warnings summary ===============================
+venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-antivirus/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218: RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead
+    super().__init__(**kwargs)
+venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72
+    warn(
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/oarepo-antivirus/original_junit.xml -
+======================== 23 passed, 2 warnings in 9.79s ========================
+time="2026-12-15T04:08:46Z" level=warning msg="/home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-antivirus/original/tests/docker/docker-compose.yaml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Container clamav-server Stopping 
+ Container clamav-server Stopped 
+ Container clamav-server Removing 
+ Container clamav-server Removed 
+ Network oarepo-antivirus_default Removing 
+ Network oarepo-antivirus_default Removed 
+🛑 Stopping services
+  ✓ Services stopped
+✨ ✓ All tests passed!

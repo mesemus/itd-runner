@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "e7ab59e",
+    "message": "fix: update babel configuration and add missing translations for Czech and English"
+  },
+  {
+    "hash": "9814563",
+    "message": "Remove .mo files from .gitignore"
+  },
+  {
+    "hash": "b8c0979",
+    "message": "[skip ci] Bump version to v1.0.1"
+  },
+  {
+    "hash": "af4f1b1",
+    "message": "fix: we need to pass whole file object into render previewer"
+  },
+  {
+    "hash": "379fcec",
+    "message": "fix: add sanitize-html dev into webpack"
+  },
+  {
+    "hash": "1b2ed76",
+    "message": "fix: lower range for python to 3.12"
+  },
+  {
+    "hash": "36b4c16",
+    "message": "Bump version from 0.1.0 to 1.0.0"
+  },
+  {
+    "hash": "14fcb55",
+    "message": "fix: use sanatize-html lib for html sanitization"
+  },
+  {
+    "hash": "bce6646",
+    "message": "feat: implement custom tooltip hover message box with subscription to molstar's hover func"
+  },
+  {
+    "hash": "76fd537",
+    "message": "fix: add current i18next context into the iframe without molstar previewer"
+  },
+  {
+    "hash": "e5ab9b5",
+    "message": "fix: add pytest oarepo"
+  },
+  {
+    "hash": "1a85887",
+    "message": "fix: remove test dep"
+  },
+  {
+    "hash": "8787625",
+    "message": "fix: nullify pluyginRef after clean-up and add isMounted checks"
+  },
+  {
+    "hash": "70d7838",
+    "message": "fix: lint"
+  },
+  {
+    "hash": "49d0cb6",
+    "message": "fix: assert also molstar viewer id inside divs"
+  },
+  {
+    "hash": "f8deab0",
+    "message": "fix: add CSP details about molstar lib into readme"
+  },
+  {
+    "hash": "4dff835",
+    "message": "fix: recompile translations and fix newline in message where newline should not be"
+  },
+  {
+    "hash": "6e56621",
+    "message": "fix: create alias for oarepo_previewer translations i18next"
+  },
+  {
+    "hash": "7966f7e",
+    "message": "fix: missing tests dep"
+  },
+  {
+    "hash": "f8bf32d",
+    "message": "fix: lint"
+  },
+  {
+    "hash": "2f0c8a0",
+    "message": "fix: lint for python"
+  },
+  {
+    "hash": "6ebdc6f",
+    "message": "feat: implemnt basic unit tests"
+  },
+  {
+    "hash": "4a54bef",
+    "message": "fiux: remove alias (unused)"
+  },
+  {
+    "hash": "cdf7898",
+    "message": "fix: localise setErrors in Mo* viewer and add translations"
+  },
+  {
+    "hash": "0f62766",
+    "message": "fix: comments out, fix of possibly leaking of some already partly-initialised WebGL/plugin context"
+  },
+  {
+    "hash": "398eee3",
+    "message": "style: lint"
+  },
+  {
+    "hash": "add812e",
+    "message": "fix: czech translation"
+  },
+  {
+    "hash": "61afc20",
+    "message": "fix: licence in i18next.js"
+  },
+  {
+    "hash": "e61bd18",
+    "message": "fix: linit max mol file size to preview"
+  },
+  {
+    "hash": "8b182a1",
+    "message": "fix: license header with run.sh script"
+  },
+  {
+    "hash": "cf19ae0",
+    "message": "fix: remove unused devdependency and fix the docstring and license header"
+  },
+  {
+    "hash": "64a9e09",
+    "message": "fix: no need to pass whole file object into jinja template"
+  },
+  {
+    "hash": "1169d1b",
+    "message": "fix: rename container"
+  },
+  {
+    "hash": "c428741",
+    "message": "fix: no need for hidden data div, we can drill the uri down using exisitng molstar-viewer div"
+  },
+  {
+    "hash": "fdebce0",
+    "message": "fix: use sui componets where needed instead of divs with ui styles (I left h3 as plain tag to match how it is defined in default.html in invenio_previewer)"
+  },
+  {
+    "hash": "26199f2",
+    "message": "fix: use SemanticUI React Message component"
+  },
+  {
+    "hash": "c90687c",
+    "message": "fix: use console.error for error output to console"
+  },
+  {
+    "hash": "e1317c3",
+    "message": "fix: rewrite the molstar ormat functions into a map with its helper functions"
+  },
+  {
+    "hash": "c4a1d44",
+    "message": "fix: remove unnecessary comment"
+  },
+  {
+    "hash": "8e93768",
+    "message": "fix: simplify else-if branches"
+  },
+  {
+    "hash": "c9a7001",
+    "message": "fix: unnecessary conditional"
+  },
+  {
+    "hash": "5af5ebe",
+    "message": "fix: add base url for URL constructor if uri is only relative path (happens with our oarepo-previewer)"
+  },
+  {
+    "hash": "2df3f3f",
+    "message": "fix: more robust parsing with URL().pathname"
+  },
+  {
+    "hash": "17fbc14",
+    "message": "feat: extend README by adding note how to use nrp-cmd automatic record creation and file uploading"
+  },
+  {
+    "hash": "201b227",
+    "message": "fix: move demo files and readme to the /examples folder"
+  },
+  {
+    "hash": "c67eebd",
+    "message": "fix: add translations for string in a html template"
+  },
+  {
+    "hash": "1bc5896",
+    "message": "fix: use more explicit name of the component ('Default' => 'PreviewerFallback')"
+  },
+  {
+    "hash": "5f08f5a",
+    "message": "fix: remove word 'skeleton' from docstring in mol.py as we have more-than-skeleton product now"
+  },
+  {
+    "hash": "add9b84",
+    "message": "fix: fix up of test"
+  },
+  {
+    "hash": "f958047",
+    "message": "fix: fix up the tests"
+  }
+]

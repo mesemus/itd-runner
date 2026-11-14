@@ -1,0 +1,86 @@
+🚀 Starting services
+  ✓ Services started
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-oidc-einfra/original
+configfile: pyproject.toml
+testpaths: tests
+plugins: github-actions-annotate-failures-0.4.3, platformdirs-4.14.10, Faker-40.69.0, invenio-4.1.1, isort-4.0.0, pydocstyle-2.4.0, cov-7.1.0, flask-1.3.0, pycodestyle-2.5.0
+collected 208 items
+tests/entitlements/test_audit_log.py ........                            [  3%]
+tests/entitlements/test_audit_log_disabled.py 
+                          [  4%]
+tests/entitlements/test_communities_apply_remove.py 
+               [  7%]
+tests/entitlements/test_global_roles_apply_remove.py 
+                [  9%]
+tests/entitlements/test_parsing.py 
+                           [ 14%]
+tests/entitlements/test_sorting.py 
+                            [ 19%]
+tests/entitlements/test_update_user_entitlements.py 
+        [ 25%]
+tests/test_cli.py 
+                                                      [ 25%]
+tests/test_dump_loader.py 
+                                      [ 30%]
+tests/test_dump_parsing/test_community_and_role_entitlements.py 
+ [ 34%]
+                                                                     [ 36%]
+tests/test_get_latest_perun_dump_path.py 
+                           [ 38%]
+tests/test_remote.py 
+ [ 62%]
+                                                [ 75%]
+tests/test_resources.py 
+                                         [ 78%]
+tests/test_tasks.py 
+                                             [ 82%]
+tests/test_token_exchange.py 
+              [ 97%]
+tests/test_update_from_perun_dump.py 
+                               [ 99%]
+tests/test_version.py .                                                  [100%]
+=============================== warnings summary ===============================
+venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-oidc-einfra/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218: RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead
+    super().__init__(**kwargs)
+    warnings.warn(
+    self.init_app(app)
+tests/test_tasks.py::test_synchronizes_user_metadata
+    known_user_ids = set(db.session.scalars(db.session.query(EInfraUserEntitlements.user_id)))
+tests/test_tasks.py::test_assigns_community_entitlements
+    known_user_ids = set(db.session.scalars(db.session.query(EInfraUserEntitlements.user_id)))
+tests/test_tasks.py::test_assigns_role_entitlements
+    known_user_ids = set(db.session.scalars(db.session.query(EInfraUserEntitlements.user_id)))
+tests/test_tasks.py::test_assigns_role_entitlements
+tests/test_tasks.py::test_assigns_both_community_and_role_entitlements
+tests/test_tasks.py::test_user_with_no_valid_entitlements_has_empty_entitlements
+tests/test_tasks.py::test_removes_entitlements_for_users_not_in_dump
+tests/test_tasks.py::test_removes_entitlements_for_users_not_in_dump
+tests/test_tasks.py::test_one_user_failure_does_not_prevent_syncing_other_users
+tests/test_tasks.py::test_one_user_failure_does_not_prevent_syncing_other_users
+tests/test_tasks.py::test_one_user_failure_does_not_prevent_syncing_other_users
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-oidc-einfra/original/tests/test_tasks.py:37: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+    user = db.session.query(User).get(user_id)
+tests/test_tasks.py::test_assigns_both_community_and_role_entitlements
+    known_user_ids = set(db.session.scalars(db.session.query(EInfraUserEntitlements.user_id)))
+tests/test_tasks.py::test_user_with_no_valid_entitlements_has_empty_entitlements
+    known_user_ids = set(db.session.scalars(db.session.query(EInfraUserEntitlements.user_id)))
+tests/test_tasks.py::test_removes_entitlements_for_users_not_in_dump
+    known_user_ids = set(db.session.scalars(db.session.query(EInfraUserEntitlements.user_id)))
+tests/test_tasks.py::test_one_user_failure_does_not_prevent_syncing_other_users
+    known_user_ids = set(db.session.scalars(db.session.query(EInfraUserEntitlements.user_id)))
+tests/test_tasks.py::test_does_not_create_users_without_matching_identity
+    known_user_ids = set(db.session.scalars(db.session.query(EInfraUserEntitlements.user_id)))
+tests/test_update_from_perun_dump.py::test_downloads_and_syncs_from_explicit_dump_path
+    known_user_ids = set(db.session.scalars(db.session.query(EInfraUserEntitlements.user_id)))
+tests/test_update_from_perun_dump.py::test_finds_and_downloads_latest_dump_when_no_path_given
+    known_user_ids = set(db.session.scalars(db.session.query(EInfraUserEntitlements.user_id)))
+tests/test_update_from_perun_dump.py::test_checksum_match_syncs
+    known_user_ids = set(db.session.scalars(db.session.query(EInfraUserEntitlements.user_id)))
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/oarepo-oidc-einfra/original_junit.xml -
+================= 208 passed, 67 warnings in 180.18s (0:03:00) =================
+🛑 Stopping services
+  ✓ Services stopped
+✨ ✓ All tests passed!

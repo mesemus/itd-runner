@@ -1,0 +1,100 @@
+🚀 Starting services...
+  ✓ Services started
+::warning file=workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py,line=1218::The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+::warning file=workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py,line=72::subject_nested is deprecated. Use subject_combined instead.
+::warning file=workdir/tests/oarepo-doi/original/oarepo_doi/settings/models.py,line=38::The 'EncryptedType' class will change implementation from 'LargeBinary' to 'String' in a future version. Use 'StringEncryptedType' to use the 'String' implementation.
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original
+configfile: pyproject.toml
+testpaths: tests
+plugins: github-actions-annotate-failures-0.4.3, platformdirs-4.14.10, Faker-40.69.0, invenio-4.1.1, isort-4.0.0, pydocstyle-2.4.0, cov-7.1.0, flask-1.3.0, pycodestyle-2.5.0
+collected 43 items
+::warning file=workdir/tests/oarepo-doi/original/oarepo_doi/settings/service.py,line=108::Link is deprecated and will be removed in v14.0. Use `ExternalLink` for third-party links and `EndpointLink` for InvenioRDM links.
+::warning file=workdir/tests/oarepo-doi/original/oarepo_doi/settings/service.py,line=112::Link is deprecated and will be removed in v14.0. Use `ExternalLink` for third-party links and `EndpointLink` for InvenioRDM links.
+::warning file=workdir/tests/oarepo-doi/original/oarepo_doi/settings/service.py,line=115::`pagination_links` is deprecated and will be removed in v14.0. Use `pagination_endpoint_links` instead.
+::warning file=workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/records/links.py,line=53::Link is deprecated and will be removed in v14.0. Use `ExternalLink` for third-party links and `EndpointLink` for InvenioRDM links.
+::warning file=workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/records/links.py,line=60::Link is deprecated and will be removed in v14.0. Use `ExternalLink` for third-party links and `EndpointLink` for InvenioRDM links.
+::warning file=workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/records/links.py,line=61::Link is deprecated and will be removed in v14.0. Use `ExternalLink` for third-party links and `EndpointLink` for InvenioRDM links.
+::warning file=workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py,line=134::The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+::warning file=workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py,line=55::Relying on context is deprecated, please look for different solutions!
+::warning file=workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/schema.py,line=57::The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+
+tests/settings/test_administration_views.py ...                          [  6%]
+tests/settings/test_api.py .                                             [  9%]
+tests/settings/test_components.py .....                                  [ 20%]
+tests/settings/test_models.py ..                                         [ 25%]
+tests/settings/test_proxies.py .                                         [ 27%]
+tests/settings/test_resource.py ...                                      [ 34%]
+tests/settings/test_results.py ..                                        [ 39%]
+tests/settings/test_service.py ..                                        [ 44%]
+tests/settings/test_views.py .                                           [ 46%]
+tests/test_alembic.py .::warning file=workdir/tests/oarepo-doi/original/oarepo_doi/alembic/settings_tables.py,line=31::The 'EncryptedType' class will change implementation from 'LargeBinary' to 'String' in a future version. Use 'StringEncryptedType' to use the 'String' implementation.
+                                                  [ 48%]
+tests/test_cli.py .....                                                  [ 60%]
+tests/test_ext.py ....                                                   [ 69%]
+tests/test_pids_service.py .....                                         [ 81%]
+tests/test_pids_tasks.py ....                                            [ 90%]
+tests/test_serializer.py ..                                              [ 95%]
+tests/test_utils.py .                                                    [ 97%]
+tests/test_version.py .                                                  [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218: RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+    super().__init__(**kwargs)
+
+.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72: DeprecationWarning: subject_nested is deprecated. Use subject_combined instead.
+    warn(
+
+oarepo_doi/settings/models.py:38
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/oarepo_doi/settings/models.py:38: DeprecationWarning: The 'EncryptedType' class will change implementation from 'LargeBinary' to 'String' in a future version. Use 'StringEncryptedType' to use the 'String' implementation.
+    password = db.Column(EncryptedType(type_in=db.Text, key=_secret_key), nullable=False)  # pyright: ignore[reportCallIssue]
+
+oarepo_doi/settings/service.py:108
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/oarepo_doi/settings/service.py:108: DeprecationWarning: Link is deprecated and will be removed in v14.0. Use `ExternalLink` for third-party links and `EndpointLink` for InvenioRDM links.
+    "self": CommunityDoiSettingsLink("{+api}/doi_settings/{id}"),
+
+oarepo_doi/settings/service.py:112
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/oarepo_doi/settings/service.py:112: DeprecationWarning: Link is deprecated and will be removed in v14.0. Use `ExternalLink` for third-party links and `EndpointLink` for InvenioRDM links.
+    "self": CommunityDoiSettingsLink("{+api}/doi_settings/{id}"),
+
+oarepo_doi/settings/service.py:115
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/oarepo_doi/settings/service.py:115: DeprecationWarning: `pagination_links` is deprecated and will be removed in v14.0. Use `pagination_endpoint_links` instead.
+    links_search = pagination_links("{+api}/doi_settings{?args*}")
+
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/records/links.py:53
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/records/links.py:53: DeprecationWarning: Link is deprecated and will be removed in v14.0. Use `ExternalLink` for third-party links and `EndpointLink` for InvenioRDM links.
+    "prev": Link(
+
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/records/links.py:60
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/records/links.py:60: DeprecationWarning: Link is deprecated and will be removed in v14.0. Use `ExternalLink` for third-party links and `EndpointLink` for InvenioRDM links.
+    "self": Link(tpl),
+
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/records/links.py:61
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/records/links.py:61: DeprecationWarning: Link is deprecated and will be removed in v14.0. Use `ExternalLink` for third-party links and `EndpointLink` for InvenioRDM links.
+    "next": Link(
+
+.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py:134
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py:134: RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+    super().__init__(**kwargs)
+
+.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py:55
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py:55: DeprecationWarning: Relying on context is deprecated, please look for different solutions!
+    warn(
+
+.venv/lib/python3.14/site-packages/flask_resources/parsers/schema.py:57
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/schema.py:57: RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+    super().__init__(**kwargs)
+
+tests/test_alembic.py::test_settings_tables_upgrade_creates_community_doi_settings_table
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-doi/original/oarepo_doi/alembic/settings_tables.py:31: DeprecationWarning: The 'EncryptedType' class will change implementation from 'LargeBinary' to 'String' in a future version. Use 'StringEncryptedType' to use the 'String' implementation.
+    sqlalchemy_utils.types.encrypted.encrypted_type.EncryptedType(),  # type: ignore[attr-defined]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/oarepo-doi/original_junit.xml -
+======================= 43 passed, 13 warnings in 0.27s ========================
+🛑 Stopping services...
+  ✓ Services stopped
+✨ ✓ All tests passed!
