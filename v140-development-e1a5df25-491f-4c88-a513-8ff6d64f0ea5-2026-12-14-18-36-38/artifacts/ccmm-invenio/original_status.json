@@ -1,0 +1,55 @@
+{
+  "dependencies": [],
+  "package": {
+    "github_entry": {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [],
+      "extras": [
+        "tests"
+      ],
+      "freeze": [],
+      "include": [
+        "ccmm-.*"
+      ],
+      "install": [
+        "./run.sh",
+        "venv"
+      ],
+      "org": "NRP-CZ",
+      "package_map": {},
+      "slow_packages": {},
+      "test": [
+        "./run.sh",
+        "test"
+      ]
+    },
+    "patched_reference": null,
+    "patches": [],
+    "reference": {
+      "actual_version": "2.6.5",
+      "base": null,
+      "branch": "v2.6.5",
+      "commit": "e5bc60dc06052f85a6d0ff328b75e48dd2d5f7e0",
+      "commits_from_version": [],
+      "org": "NRP-CZ",
+      "package": "ccmm-invenio",
+      "pr": null,
+      "pr_info": null,
+      "repo": "ccmm-invenio"
+    },
+    "unpatched_reference": {
+      "actual_version": "2.6.5",
+      "base": null,
+      "branch": null,
+      "commit": "e5bc60dc06052f85a6d0ff328b75e48dd2d5f7e0",
+      "commits_from_version": [],
+      "org": "NRP-CZ",
+      "package": "ccmm-invenio",
+      "pr": null,
+      "pr_info": null,
+      "repo": "ccmm-invenio"
+    }
+  },
+  "status": "success"
+}

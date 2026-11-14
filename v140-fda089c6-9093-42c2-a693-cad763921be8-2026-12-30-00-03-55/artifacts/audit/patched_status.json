@@ -1,0 +1,48 @@
+{
+  "dependencies": [],
+  "package": {
+    "github_entry": {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [],
+      "extras": [],
+      "freeze": [],
+      "include": [],
+      "install": [
+        "./run.sh",
+        "install"
+      ],
+      "org": "oarepo",
+      "package_map": {},
+      "slow_packages": {},
+      "test": []
+    },
+    "patched_reference": null,
+    "patches": [],
+    "reference": {
+      "actual_version": null,
+      "base": null,
+      "branch": "v14.0",
+      "commit": "ae865d49e7dc2f9211a956bdcfd6473f2b1016c0",
+      "commits_from_version": [
+        "e5e955daef1860e22d5fa7e6897d1406e214ac43",
+        "0bc70d6bb6a50127ccc162e7be9b104e337c879b",
+        "94a9dfb63fa1982cfac27daa4a3495138ecd0bee",
+        "01297b5c9b630fc03e398f991ee2711fc71778bf",
+        "56a84cb9b8a529320db0d397b512e092c762e5a4",
+        "d7c504fe674928d06909a1a68707d7e094ebdc53",
+        "8f3ac04e886edcb39751e7a5fcb412e62a45f325",
+        "01b73a062507feca208c0515c80de527b5842ef7",
+        "30dcd388f95e70f1dbf54d8f8953f9dd29020c58",
+        "ae865d49e7dc2f9211a956bdcfd6473f2b1016c0"
+      ],
+      "org": "oarepo",
+      "package": "oarepo-reference-repo",
+      "pr": null,
+      "pr_info": null,
+      "repo": "oarepo-reference-repo"
+    },
+    "unpatched_reference": null
+  },
+  "status": "failed"
+}

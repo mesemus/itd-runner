@@ -1,0 +1,562 @@
+ Image opensearchproject/opensearch:3.9.0 Pulling 
+ Image rabbitmq:3-management Pulling 
+ Image postgres:18 Pulling 
+ Image redis:7 Pulling 
+ 4f4fb700ef54 Already exists 0B
+ 4f4fb700ef54 Already exists 0B
+ Image redis:7 Pulled 
+ Image postgres:18 Pulled 
+ Image rabbitmq:3-management Pulled 
+ Image opensearchproject/opensearch:3.9.0 Pulled 
+ Network docker_services_cli_default Creating 
+ Network docker_services_cli_default Created 
+ Container docker_services_cli-opensearch-1 Creating 
+ Container docker_services_cli-postgresql-1 Creating 
+ Container docker_services_cli-rabbitmq-1 Creating 
+ Container docker_services_cli-redis-1 Creating 
+ Container docker_services_cli-redis-1 Created 
+ Container docker_services_cli-postgresql-1 Created 
+ Container docker_services_cli-rabbitmq-1 Created 
+ Container docker_services_cli-opensearch-1 Created 
+ Container docker_services_cli-redis-1 Starting 
+ Container docker_services_cli-postgresql-1 Starting 
+ Container docker_services_cli-opensearch-1 Starting 
+ Container docker_services_cli-rabbitmq-1 Starting 
+ Container docker_services_cli-rabbitmq-1 Started 
+ Container docker_services_cli-opensearch-1 Started 
+ Container docker_services_cli-redis-1 Started 
+ Container docker_services_cli-postgresql-1 Started 
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-stats/original
+configfile: pyproject.toml
+testpaths: tests, invenio_stats
+plugins: invenio-4.1.1, pycodestyle-2.5.0, cov-7.1.0, pydocstyle-2.4.0, platformdirs-4.16.0, github-actions-annotate-failures-0.4.3, flask-1.3.0, black-0.6.0, isort-4.0.0
+collected 197 items
+tests/conftest.py ...                                                    [  1%]
+tests/contrib/test_event_builders.py ......                              [  4%]
+tests/helpers.py ...                                                     [  6%]
+tests/test_aggregations.py 
+                                   [ 11%]
+tests/test_cli.py 
+                                                 [ 14%]
+tests/test_events.py 
+                                                [ 16%]
+tests/test_invenio_stats.py 
+                                       [ 19%]
+tests/test_prefixing.py 
+                                              [ 21%]
+tests/test_processors.py 
+                          [ 32%]
+tests/test_queries.py 
+                                           [ 36%]
+tests/test_receivers.py 
+                                             [ 38%]
+tests/test_tasks.py 
+                                                  [ 40%]
+tests/test_utils.py 
+                                                 [ 42%]
+tests/test_views.py ..::error file=workdir/tests/invenio-stats/original/tests/test_views.py,line=30::test_post_request%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F
+::error file=workdir/tests/invenio-stats/original/tests/test_views.py,line=70::test_unauthorized_request[unauthorized-403]%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-stats/original/tests/test_views.py,line=70::test_unauthorized_request[None-401]%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F                                               [ 45%]
+invenio_stats/__init__.py ...                                            [ 46%]
+invenio_stats/aggregations.py ...                                        [ 48%]
+invenio_stats/bookmark.py ...                                            [ 49%]
+invenio_stats/cli.py ...                                                 [ 51%]
+invenio_stats/config.py ...                                              [ 52%]
+invenio_stats/contrib/__init__.py ...                                    [ 54%]
+invenio_stats/contrib/aggregations/__init__.py ...                       [ 55%]
+invenio_stats/contrib/aggregations/aggr_file_download/__init__.py ...    [ 57%]
+invenio_stats/contrib/aggregations/aggr_file_download/os-v1/__init__.py . [ 57%]
+                                                                       [ 58%]
+invenio_stats/contrib/aggregations/aggr_file_download/os-v2/__init__.py . [ 59%]
+                                                                       [ 60%]
+invenio_stats/contrib/aggregations/aggr_file_download/v7/__init__.py ... [ 61%]
+                                                                         [ 61%]
+invenio_stats/contrib/aggregations/aggr_record_view/__init__.py ...      [ 63%]
+invenio_stats/contrib/aggregations/aggr_record_view/os-v1/__init__.py .. [ 64%]
+                                                                        [ 64%]
+invenio_stats/contrib/aggregations/aggr_record_view/os-v2/__init__.py .. [ 65%]
+                                                                        [ 66%]
+invenio_stats/contrib/aggregations/aggr_record_view/v7/__init__.py ...   [ 68%]
+invenio_stats/contrib/config.py ...                                      [ 69%]
+invenio_stats/contrib/event_builders.py ...                              [ 71%]
+invenio_stats/contrib/file_download/__init__.py ...                      [ 72%]
+invenio_stats/contrib/file_download/os-v1/__init__.py ...                [ 74%]
+invenio_stats/contrib/file_download/os-v2/__init__.py ...                [ 75%]
+invenio_stats/contrib/file_download/v7/__init__.py ...                   [ 77%]
+invenio_stats/contrib/record_view/__init__.py ...                        [ 78%]
+invenio_stats/contrib/record_view/os-v1/__init__.py ...                  [ 80%]
+invenio_stats/contrib/record_view/os-v2/__init__.py ...                  [ 81%]
+invenio_stats/contrib/record_view/v7/__init__.py ...                     [ 83%]
+invenio_stats/errors.py ...                                              [ 84%]
+invenio_stats/ext.py ...                                                 [ 86%]
+invenio_stats/processors.py ...                                          [ 87%]
+invenio_stats/proxies.py ...                                             [ 89%]
+invenio_stats/queries.py ...                                             [ 90%]
+invenio_stats/queues.py ...                                              [ 92%]
+invenio_stats/receivers.py ...                                           [ 93%]
+invenio_stats/tasks.py ...                                               [ 95%]
+invenio_stats/templates.py ...                                           [ 96%]
+invenio_stats/utils.py ...                                               [ 98%]
+invenio_stats/views.py ...                                               [100%]
+=================================== FAILURES ===================================
+______________________________ test_post_request _______________________________
+self = <invenio_stats.views.StatsQueryResource object at 0x7f25f52b4050>
+kwargs = {}
+data = {'mystat': {'params': {'bucket_id': 'B0000000000000000000000000000001', 'end_date': '2017-7-1', 'file_key': 'test.pdf', 'interval': 'day', ...}, 'stat': 'unknown-query'}}
+result = {}, query_name = 'mystat'
+config = {'params': {'bucket_id': 'B0000000000000000000000000000001', 'end_date': '2017-7-1', 'file_key': 'test.pdf', 'interval': 'day', ...}, 'stat': 'unknown-query'}
+stat = 'unknown-query'
+params = {'bucket_id': 'B0000000000000000000000000000001', 'end_date': '2017-7-1', 'file_key': 'test.pdf', 'interval': 'day', ...}
+    def post(self, **kwargs):
+        """Get statistics."""
+        data = request.get_json(force=False)
+        if data is None:
+            data = {}
+        result = {}
+        for query_name, config in data.items():
+            if (
+                config is None
+                or not isinstance(config, dict)
+                or (
+                    set(config.keys()) != {"stat", "params"}
+                    and set(config.keys()) != {"stat"}
+                )
+            ):
+                # 'config' has to be a dictionary with mandatory 'stat' key and
+                # optional 'params' key, and nothing else
+                raise InvalidRequestInputError(
+                    _(
+                        "Invalid Input. It should be of the form "
+                        '{ STATISTIC_NAME: { "stat": STAT_TYPE, '
+                        '"params": STAT_PARAMS }}'
+                    )
+                )
+            stat = config["stat"]
+            params = config.get("params", {})
+            try:
+>               query = current_stats.get_query(stat)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_stats/views.py:69: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <invenio_stats.ext._InvenioStatsState object at 0x7f25f178c1d0>
+query_name = 'unknown-query'
+    def get_query(self, query_name):
+        """Get the (cached) query object for the given name
+        Note: Because this method potentially shares references to the same query
+        objects multiple times, their internal states should not be modified after
+        construction
+        """
+        if query_name not in self._query_objects:
+>           query = self.queries[query_name]
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E           KeyError: 'unknown-query'
+invenio_stats/ext.py:61: KeyError
+During handling of the above exception, another exception occurred:
+app = <Flask 'invenio'>
+db = <SQLAlchemy postgresql+psycopg2://invenio:***@localhost:5432/invenio>
+client = <FlaskClient <Flask 'invenio'>>
+users = {'authorized': <pytest_invenio.user.UserFixtureBase object at 0x7f25f178d190>, 'unauthorized': <pytest_invenio.user.UserFixtureBase object at 0x7f25f17aaaf0>}
+queries_config = {'bucket-file-download-histogram': {'cls': <class 'invenio_stats.queries.DateHistogramQuery'>, 'params': {'copy_fields...ucket_id'}}, 'permission_factory': <function custom_permission_factory.<locals>.permission_factory at 0x7f25f5298e00>}}
+sample_histogram_query_data = {'mystat': {'params': {'bucket_id': 'B0000000000000000000000000000001', 'end_date': '2017-7-1', 'file_key': 'test.pdf', 'interval': 'day', ...}, 'stat': 'unknown-query'}}
+    def test_post_request(
+        app, db, client, users, queries_config, sample_histogram_query_data
+    ):
+        """Test post request to stats API."""
+        headers = [("Content-Type", "application/json"), ("Accept", "application/json")]
+        sample_histogram_query_data["mystat"]["stat"] = "test-query"
+        users["authorized"].login(client)
+        resp = client.post(
+            url_for("invenio_stats.stat_query"),
+            headers=headers,
+            data=json.dumps(sample_histogram_query_data),
+        )
+        resp_json = json.loads(resp.data.decode("utf-8"))
+        assert resp_json["mystat"]["value"] == 100
+        sample_histogram_query_data["mystat"]["stat"] = "unknown-query"
+>       resp = client.post(
+            url_for("invenio_stats.stat_query"),
+            headers=headers,
+            data=json.dumps(sample_histogram_query_data),
+        )
+tests/test_views.py:30: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/views.py:110: in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/invenio_rest/views.py:251: in dispatch_request
+    result = super(ContentNegotiatedMethodView, self).dispatch_request(
+venv/lib/python3.14/site-packages/flask/views.py:191: in dispatch_request
+    return current_app.ensure_sync(meth)(**kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_stats/views.py:71: in post
+    raise UnknownQueryError(stat)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+invenio_stats/errors.py:70: in __init__
+    self.description = _(
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f25f1653540>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f25f17b07d0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________ test_unauthorized_request[unauthorized-403] __________________
+app = <Flask 'invenio'>
+sample_histogram_query_data = {'mystat': {'params': {'bucket_id': 'B0000000000000000000000000000001', 'end_date': '2017-7-1', 'file_key': 'test.pdf', 'interval': 'day', ...}, 'stat': 'test-query'}}
+client = <FlaskClient <Flask 'invenio'>>
+users = {'authorized': <pytest_invenio.user.UserFixtureBase object at 0x7f25f7331de0>, 'unauthorized': <pytest_invenio.user.UserFixtureBase object at 0x7f25f4fb4260>}
+queries_config = {'bucket-file-download-histogram': {'cls': <class 'invenio_stats.queries.DateHistogramQuery'>, 'params': {'copy_fields...ucket_id'}}, 'permission_factory': <function custom_permission_factory.<locals>.permission_factory at 0x7f25f4fb7b60>}}
+custom_permission_factory = <function custom_permission_factory.<locals>.permission_factory at 0x7f25f4fb7b60>
+which_user = 'unauthorized', expected_code = 403
+    @pytest.mark.parametrize(
+        "which_user, expected_code",
+        [("authorized", 200), ("unauthorized", 403), (None, 401)],
+    )
+    def test_unauthorized_request(
+        app,
+        sample_histogram_query_data,
+        client,
+        users,
+        queries_config,
+        custom_permission_factory,
+        which_user,
+        expected_code,
+    ):
+        """Test rejecting unauthorized requests."""
+        def client_req(user):
+            if user:
+                user.login(client)
+            headers = [
+                ("Content-Type", "application/json"),
+                ("Accept", "application/json"),
+            ]
+            resp = client.post(
+                url_for("invenio_stats.stat_query"),
+                headers=headers,
+                data=json.dumps(sample_histogram_query_data),
+            )
+            return resp.status_code
+        sample_histogram_query_data["mystat"]["stat"] = "test-query"
+        user = users[which_user] if which_user else None
+>       assert client_req(user) == expected_code
+               ^^^^^^^^^^^^^^^^
+tests/test_views.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_views.py:61: in client_req
+    resp = client.post(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/views.py:110: in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/invenio_rest/views.py:251: in dispatch_request
+    result = super(ContentNegotiatedMethodView, self).dispatch_request(
+venv/lib/python3.14/site-packages/flask/views.py:191: in dispatch_request
+    return current_app.ensure_sync(meth)(**kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_stats/views.py:75: in post
+    message = _(
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f25f4f704b0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f25f17b07d0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_____________________ test_unauthorized_request[None-401] ______________________
+app = <Flask 'invenio'>
+sample_histogram_query_data = {'mystat': {'params': {'bucket_id': 'B0000000000000000000000000000001', 'end_date': '2017-7-1', 'file_key': 'test.pdf', 'interval': 'day', ...}, 'stat': 'test-query'}}
+client = <FlaskClient <Flask 'invenio'>>
+users = {'authorized': <pytest_invenio.user.UserFixtureBase object at 0x7f25f4fb5390>, 'unauthorized': <pytest_invenio.user.UserFixtureBase object at 0x7f25f4fb7120>}
+queries_config = {'bucket-file-download-histogram': {'cls': <class 'invenio_stats.queries.DateHistogramQuery'>, 'params': {'copy_fields...ucket_id'}}, 'permission_factory': <function custom_permission_factory.<locals>.permission_factory at 0x7f25f4fb71c0>}}
+custom_permission_factory = <function custom_permission_factory.<locals>.permission_factory at 0x7f25f4fb71c0>
+which_user = None, expected_code = 401
+    @pytest.mark.parametrize(
+        "which_user, expected_code",
+        [("authorized", 200), ("unauthorized", 403), (None, 401)],
+    )
+    def test_unauthorized_request(
+        app,
+        sample_histogram_query_data,
+        client,
+        users,
+        queries_config,
+        custom_permission_factory,
+        which_user,
+        expected_code,
+    ):
+        """Test rejecting unauthorized requests."""
+        def client_req(user):
+            if user:
+                user.login(client)
+            headers = [
+                ("Content-Type", "application/json"),
+                ("Accept", "application/json"),
+            ]
+            resp = client.post(
+                url_for("invenio_stats.stat_query"),
+                headers=headers,
+                data=json.dumps(sample_histogram_query_data),
+            )
+            return resp.status_code
+        sample_histogram_query_data["mystat"]["stat"] = "test-query"
+        user = users[which_user] if which_user else None
+>       assert client_req(user) == expected_code
+               ^^^^^^^^^^^^^^^^
+tests/test_views.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_views.py:61: in client_req
+    resp = client.post(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/views.py:110: in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/invenio_rest/views.py:251: in dispatch_request
+    result = super(ContentNegotiatedMethodView, self).dispatch_request(
+venv/lib/python3.14/site-packages/flask/views.py:191: in dispatch_request
+    return current_app.ensure_sync(meth)(**kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_stats/views.py:75: in post
+    message = _(
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f25f4f70eb0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f25f17b07d0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+=============================== warnings summary ===============================
+    self.init_app(app)
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/invenio-stats/original_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.11-final-0 _______________
+Name                                                                      Stmts   Miss  Cover   Missing
+invenio_stats/__init__.py                                                     4      0   100%
+invenio_stats/aggregations.py                                               131      2    98%   138, 280
+invenio_stats/bookmark.py                                                    53      5    91%   98-100, 124, 126, 128
+invenio_stats/cli.py                                                         88      0   100%
+invenio_stats/config.py                                                      16      0   100%
+invenio_stats/contrib/__init__.py                                             0      0   100%
+invenio_stats/contrib/aggregations/__init__.py                                0      0   100%
+invenio_stats/contrib/aggregations/aggr_file_download/__init__.py             0      0   100%
+invenio_stats/contrib/aggregations/aggr_file_download/os-v1/__init__.py       0      0   100%
+invenio_stats/contrib/aggregations/aggr_file_download/os-v2/__init__.py       0      0   100%
+invenio_stats/contrib/aggregations/aggr_file_download/v7/__init__.py          0      0   100%
+invenio_stats/contrib/aggregations/aggr_record_view/__init__.py               0      0   100%
+invenio_stats/contrib/aggregations/aggr_record_view/os-v1/__init__.py         0      0   100%
+invenio_stats/contrib/aggregations/aggr_record_view/os-v2/__init__.py         0      0   100%
+invenio_stats/contrib/aggregations/aggr_record_view/v7/__init__.py            0      0   100%
+invenio_stats/contrib/config.py                                               7      0   100%
+invenio_stats/contrib/event_builders.py                                      18      0   100%
+invenio_stats/contrib/file_download/__init__.py                               0      0   100%
+invenio_stats/contrib/file_download/os-v1/__init__.py                         0      0   100%
+invenio_stats/contrib/file_download/os-v2/__init__.py                         0      0   100%
+invenio_stats/contrib/file_download/v7/__init__.py                            0      0   100%
+invenio_stats/contrib/record_view/__init__.py                                 0      0   100%
+invenio_stats/contrib/record_view/os-v1/__init__.py                           0      0   100%
+invenio_stats/contrib/record_view/os-v2/__init__.py                           0      0   100%
+invenio_stats/contrib/record_view/v7/__init__.py                              0      0   100%
+invenio_stats/errors.py                                                      19      2    89%   56-57
+invenio_stats/ext.py                                                         91      7    92%   46-51, 73, 93, 111, 172
+invenio_stats/processors.py                                                  86      4    95%   99, 120, 189, 191
+invenio_stats/proxies.py                                                      3      0   100%
+invenio_stats/queries.py                                                    151     19    87%   36-39, 41, 46, 100, 111, 116, 134, 172, 241, 259, 277, 319-324
+invenio_stats/queues.py                                                       3      0   100%
+invenio_stats/receivers.py                                                   31      3    90%   31, 50-53
+invenio_stats/tasks.py                                                       24      0   100%
+invenio_stats/templates.py                                                   14      4    71%   26, 32-34
+invenio_stats/utils.py                                                       49      2    96%   33, 128
+invenio_stats/views.py                                                       41      9    78%   44, 58, 82-85, 90-94
+TOTAL                                                                       829     57    93%
+=========================== short test summary info ============================
+FAILED tests/test_views.py::test_post_request - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_views.py::test_unauthorized_request[unauthorized-403] - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_views.py::test_unauthorized_request[None-401] - AttributeError: 'MultidirDomain' object has no attribute 'split'
+================= 3 failed, 194 passed, 11 warnings in 31.18s ==================
+ Container docker_services_cli-redis-1 Stopping 
+ Container docker_services_cli-opensearch-1 Stopping 
+ Container docker_services_cli-rabbitmq-1 Stopping 
+ Container docker_services_cli-postgresql-1 Stopping 
+ Container docker_services_cli-redis-1 Stopped 
+ Container docker_services_cli-redis-1 Removing 
+ Container docker_services_cli-postgresql-1 Stopped 
+ Container docker_services_cli-postgresql-1 Removing 
+ Container docker_services_cli-redis-1 Removed 
+ Container docker_services_cli-opensearch-1 Stopped 
+ Container docker_services_cli-opensearch-1 Removing 
+ Container docker_services_cli-opensearch-1 Removed 
+ Container docker_services_cli-postgresql-1 Removed 
+ Container docker_services_cli-rabbitmq-1 Stopped 
+ Container docker_services_cli-rabbitmq-1 Removing 
+ Container docker_services_cli-rabbitmq-1 Removed 
+ Network docker_services_cli_default Removing 
+ Network docker_services_cli_default Removed 

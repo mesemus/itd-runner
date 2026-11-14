@@ -1,0 +1,8 @@
+{
+  "RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead.": 1,
+  "DeprecationWarning: The 'EncryptedType' class will change implementation from 'LargeBinary' to 'String' in a future version. Use 'StringEncryptedType' to use the 'String' implementation.": 2,
+  "DeprecationWarning: Link is deprecated and will be removed in v14.0. Use `ExternalLink` for third-party links and `EndpointLink` for InvenioRDM links.": 5,
+  "DeprecationWarning: `pagination_links` is deprecated and will be removed in v14.0. Use `pagination_endpoint_links` instead.": 1,
+  "RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.": 2,
+  "DeprecationWarning: Relying on context is deprecated, please look for different solutions!": 1
+}

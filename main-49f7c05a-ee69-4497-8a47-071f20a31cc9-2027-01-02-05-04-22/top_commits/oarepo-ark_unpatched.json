@@ -1,0 +1,18 @@
+[
+  {
+    "hash": "1da5e94",
+    "message": "Major version bump due to major bump in packages: oarepo (#3)"
+  },
+  {
+    "hash": "6214295",
+    "message": "Upgrade to oarepo 15"
+  },
+  {
+    "hash": "5da3d16",
+    "message": "Update pyproject.toml (#1)"
+  },
+  {
+    "hash": "b98d4b8",
+    "message": "ARK minting and resolution for InvenioRDM / OARepo"
+  }
+]

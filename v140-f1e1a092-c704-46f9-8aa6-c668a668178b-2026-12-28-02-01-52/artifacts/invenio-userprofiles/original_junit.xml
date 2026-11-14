@@ -1,0 +1,1766 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="22" failures="1" skipped="1" tests="79" time="10.449" timestamp="2026-12-28T02:09:55.692109+00:00" hostname="runnervmee2he"><testcase classname="tests.conftest" name="ISORT" time="0.017" /><testcase classname="tests.conftest" name="black" time="0.339" /><testcase classname="tests.conftest" name="PYDOCSTYLE" time="0.013" /><testcase classname="tests.helpers" name="ISORT" time="0.004" /><testcase classname="tests.helpers" name="black" time="0.172" /><testcase classname="tests.helpers" name="PYDOCSTYLE" time="0.004" /><testcase classname="tests.test_alembic_remove_table" name="ISORT" time="0.005" /><testcase classname="tests.test_alembic_remove_table" name="black" time="0.178" /><testcase classname="tests.test_alembic_remove_table" name="test_remove_table_moves_the_profiles" time="0.318"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_remove_table_moves_the_profiles&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133d447bb0&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133cbe8050&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133cd14ad0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_api" name="ISORT" time="0.005" /><testcase classname="tests.test_api" name="black" time="0.174" /><testcase classname="tests.test_api" name="test_logged_out_user_has_anonymous_profile" time="0.205"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_logged_out_user_has_anonymous_profile&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133d447a80&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133ca42210&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133ca2fed0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_api" name="test_get_current_userprofile" time="0.183"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_get_current_userprofile&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133d2779b0&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133cab4830&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133cae3890&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_forms" name="ISORT" time="0.004" /><testcase classname="tests.test_forms" name="black" time="0.187" /><testcase classname="tests.test_forms" name="test_register_form_factory_no_csrf" time="0.183"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_register_form_factory_no_csrf&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133cbc7df0&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c9206d0&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133cae0050&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_forms" name="test_register_form_factory_csrf" time="0.187"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">base_app = &lt;Flask 'conftest'&gt;
+
+    @pytest.fixture
+    def app_with_csrf(base_app):
+        """Flask application with CSRF security enabled."""
+        base_app.config.update(
+            WTF_CSRF_ENABLED=True,
+        )
+&gt;       return _init_userprofiles_app(base_app)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/conftest.py:153: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c998950&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133ca2c690&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_forms" name="test_force_disable_csrf_register_form" time="0.184"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">base_app = &lt;Flask 'conftest'&gt;
+
+    @pytest.fixture
+    def app_with_csrf(base_app):
+        """Flask application with CSRF security enabled."""
+        base_app.config.update(
+            WTF_CSRF_ENABLED=True,
+        )
+&gt;       return _init_userprofiles_app(base_app)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/conftest.py:153: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133ca4cec0&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133cae02d0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_forms" name="test_confirm_register_form_factory_no_csrf" time="0.184"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_confirm_register_form_factory_no_csrf&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133cab9f50&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c924f50&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133ca2fb10&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_forms" name="test_confirm_register_form_preferences_factory_no_csrf" time="0.186"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_confirm_register_form_preferences_factory_no_csrf&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133ca977a0&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c9f9b50&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133cb7ee90&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_forms" name="test_confirm_register_form_factory_csrf" time="0.185"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">base_app = &lt;Flask 'conftest'&gt;
+
+    @pytest.fixture
+    def app_with_csrf(base_app):
+        """Flask application with CSRF security enabled."""
+        base_app.config.update(
+            WTF_CSRF_ENABLED=True,
+        )
+&gt;       return _init_userprofiles_app(base_app)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/conftest.py:153: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c89db70&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133ca2f750&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_forms" name="test_force_disable_csrf_confirm_form" time="0.184"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">base_app = &lt;Flask 'conftest'&gt;
+
+    @pytest.fixture
+    def app_with_csrf(base_app):
+        """Flask application with CSRF security enabled."""
+        base_app.config.update(
+            WTF_CSRF_ENABLED=True,
+        )
+&gt;       return _init_userprofiles_app(base_app)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/conftest.py:153: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c888e30&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133caa4e10&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_invenio_userprofile" name="ISORT" time="0.006" /><testcase classname="tests.test_invenio_userprofile" name="black" time="0.175" /><testcase classname="tests.test_invenio_userprofile" name="test_version" time="0.001" /><testcase classname="tests.test_invenio_userprofile" name="test_init" time="0.073" /><testcase classname="tests.test_invenio_userprofile" name="test_alembic" time="0.000"><skipped type="pytest.skip" message="Caused by mergepoint">/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-userprofiles/original/tests/test_invenio_userprofile.py:55: Caused by mergepoint</skipped></testcase><testcase classname="tests.test_models" name="ISORT" time="0.005" /><testcase classname="tests.test_models" name="black" time="0.225" /><testcase classname="tests.test_models" name="test_userprofiles" time="0.191"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_userprofiles&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133ca901d0&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c8d1cd0&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133ca2c550&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_models" name="test_case_insensitive_username" time="0.194"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_case_insensitive_username&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133c99ad50&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c7ffb30&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133caa6710&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_models" name="test_case_preserving_username" time="0.227"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_case_preserving_username&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133cbb19c0&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c756f30&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133cb7efd0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_models" name="test_delete_cascade" time="0.186"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_delete_cascade&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133c8c64c0&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c8d17f0&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133cd2fd90&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_validators" name="ISORT" time="0.004" /><testcase classname="tests.test_validators" name="black" time="0.180" /><testcase classname="tests.test_validators" name="test_validate_username" time="0.183"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_validate_username&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133caf0370&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c97edb0&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133ca2e5d0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_views" name="ISORT" time="0.007" /><testcase classname="tests.test_views" name="black" time="0.244" /><testcase classname="tests.test_views" name="test_profile_in_registration" time="0.190"><failure message="AttributeError: 'MultidirDomain' object has no attribute 'split'">base_app = &lt;Flask 'conftest'&gt;
+
+    def test_profile_in_registration(base_app):
+        """Test accounts registration form."""
+        base_app.config.update(USERPROFILES_EXTEND_SECURITY_FORMS=True)
+        InvenioUserProfiles(base_app)
+        base_app.register_blueprint(create_blueprint(base_app))
+        with base_app.app_context():
+&gt;           finalize_app(base_app)
+
+tests/test_views.py:32: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133cb91a90&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133cd34e10&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</failure></testcase><testcase classname="tests.test_views" name="test_profile_view_not_accessible_without_login" time="0.186"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_profile_view_not_accessible_without_login&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133e9fcb90&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c9ccf50&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133cb7e5d0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_views" name="test_profile_view" time="0.185"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_profile_view&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133c63bbd0&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c7e5190&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133ca2d310&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_views" name="test_profile_name_exists" time="0.186"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_profile_name_exists&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133c6e3ed0&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c72b890&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133cae1a90&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_views" name="test_profile_case_change" time="0.189"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_profile_case_change&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133c6b7d90&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c728530&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133cae3b10&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_views" name="test_send_verification_form" time="0.184"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_send_verification_form&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133c77cec0&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c6111f0&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133cae34d0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_views" name="test_change_email" time="0.187"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_change_email&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133c667620&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c6734d0&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133cae1a90&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="tests.test_views" name="test_change_email_whitespace" time="0.187"><error message="failed on setup with &quot;AttributeError: 'MultidirDomain' object has no attribute 'split'&quot;">request = &lt;SubRequest '_monkeypatch_response_class' for &lt;Function test_change_email_whitespace&gt;&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f133c664bb0&gt;
+
+    @pytest.fixture(autouse=True)
+    def _monkeypatch_response_class(request, monkeypatch):
+        """Set custom response class before test suite and restore the original
+        after. Custom response has `json` property to easily test JSON responses::
+    
+            @app.route('/ping')
+            def ping():
+                return jsonify(ping='pong')
+    
+            def test_json(client):
+                res = client.get(url_for('ping'))
+                assert res.json == {'ping': 'pong'}
+    
+        """
+    
+        if "app" not in request.fixturenames:
+            return
+    
+&gt;       app = getfixturevalue(request, "app")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/pytest_flask/plugin.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/pytest_flask/pytest_compat.py:3: in getfixturevalue
+    return request.getfixturevalue(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:144: in app
+    return _init_userprofiles_app(base_app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/conftest.py:137: in _init_userprofiles_app
+    finalize_app(app_)
+invenio_userprofiles/ext.py:78: in finalize_app
+    init_menu(app)
+invenio_userprofiles/ext.py:101: in init_menu
+    current_menu.submenu("settings.profile").register(
+.venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f133c6f59d0&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f133ca2f9d0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</error></testcase><testcase classname="invenio_userprofiles.__init__" name="ISORT" time="0.007" /><testcase classname="invenio_userprofiles.__init__" name="black" time="0.173" /><testcase classname="invenio_userprofiles.__init__" name="PYDOCSTYLE" time="0.002" /><testcase classname="invenio_userprofiles.alembic.41157f1933d6_remove_table" name="ISORT" time="0.004" /><testcase classname="invenio_userprofiles.alembic.41157f1933d6_remove_table" name="black" time="0.187" /><testcase classname="invenio_userprofiles.alembic.41157f1933d6_remove_table" name="PYDOCSTYLE" time="0.004" /><testcase classname="invenio_userprofiles.alembic.71634726ec7e_create_userprofiles_branch" name="ISORT" time="0.004" /><testcase classname="invenio_userprofiles.alembic.71634726ec7e_create_userprofiles_branch" name="black" time="0.177" /><testcase classname="invenio_userprofiles.alembic.71634726ec7e_create_userprofiles_branch" name="PYDOCSTYLE" time="0.002" /><testcase classname="invenio_userprofiles.alembic.c25ef2c50ffa_create_userprofiles_tables" name="ISORT" time="0.004" /><testcase classname="invenio_userprofiles.alembic.c25ef2c50ffa_create_userprofiles_tables" name="black" time="0.176" /><testcase classname="invenio_userprofiles.alembic.c25ef2c50ffa_create_userprofiles_tables" name="PYDOCSTYLE" time="0.003" /><testcase classname="invenio_userprofiles.api" name="ISORT" time="0.004" /><testcase classname="invenio_userprofiles.api" name="black" time="0.172" /><testcase classname="invenio_userprofiles.api" name="PYDOCSTYLE" time="0.003" /><testcase classname="invenio_userprofiles.config" name="ISORT" time="0.002" /><testcase classname="invenio_userprofiles.config" name="black" time="0.172" /><testcase classname="invenio_userprofiles.config" name="PYDOCSTYLE" time="0.002" /><testcase classname="invenio_userprofiles.ext" name="ISORT" time="0.004" /><testcase classname="invenio_userprofiles.ext" name="black" time="0.188" /><testcase classname="invenio_userprofiles.ext" name="PYDOCSTYLE" time="0.008" /><testcase classname="invenio_userprofiles.forms" name="ISORT" time="0.007" /><testcase classname="invenio_userprofiles.forms" name="black" time="0.207" /><testcase classname="invenio_userprofiles.forms" name="PYDOCSTYLE" time="0.018" /><testcase classname="invenio_userprofiles.models" name="ISORT" time="0.003" /><testcase classname="invenio_userprofiles.models" name="black" time="0.182" /><testcase classname="invenio_userprofiles.models" name="PYDOCSTYLE" time="0.009" /><testcase classname="invenio_userprofiles.validators" name="ISORT" time="0.004" /><testcase classname="invenio_userprofiles.validators" name="black" time="0.175" /><testcase classname="invenio_userprofiles.validators" name="PYDOCSTYLE" time="0.003" /><testcase classname="invenio_userprofiles.views" name="ISORT" time="0.006" /><testcase classname="invenio_userprofiles.views" name="black" time="0.188" /><testcase classname="invenio_userprofiles.views" name="PYDOCSTYLE" time="0.007" /></testsuite></testsuites>

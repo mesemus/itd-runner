@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "a157638",
+    "message": "fix: use correct link class"
+  },
+  {
+    "hash": "958a555",
+    "message": "[skip ci] Bump version to v8.0.2"
+  },
+  {
+    "hash": "0a9e3f8",
+    "message": "fix: remove pytest from production package"
+  },
+  {
+    "hash": "5e91abe",
+    "message": "[skip ci] Bump version to v8.0.1"
+  },
+  {
+    "hash": "75d8e48",
+    "message": "docs: add community doi record desrciption"
+  },
+  {
+    "hash": "74827f6",
+    "message": "fix: lint"
+  },
+  {
+    "hash": "68bc793",
+    "message": "fix: test"
+  },
+  {
+    "hash": "165b6dc",
+    "message": "codecov: test api"
+  },
+  {
+    "hash": "1401508",
+    "message": "codecov: add tests"
+  },
+  {
+    "hash": "43502b7",
+    "message": "fix: tests"
+  },
+  {
+    "hash": "d241a6f",
+    "message": "fix: dont allow changing slug during update"
+  },
+  {
+    "hash": "d5b587a",
+    "message": "fix: dont look up the * community when update"
+  },
+  {
+    "hash": "d18ddef",
+    "message": "Major version bump due to major bump in packages: oarepo-runtime"
+  },
+  {
+    "hash": "971f014",
+    "message": "fix: lint"
+  },
+  {
+    "hash": "c8f1216",
+    "message": "fix: remove ui endpoint for doi-settings"
+  },
+  {
+    "hash": "d377d42",
+    "message": "[skip ci] Bump version to v7.2.0"
+  },
+  {
+    "hash": "99514b7",
+    "message": "chore: lint"
+  },
+  {
+    "hash": "b4d9e6b",
+    "message": "fix: add secret key migration for doi credentials"
+  },
+  {
+    "hash": "80f2a0c",
+    "message": "[skip ci] Bump version to v7.1.2"
+  },
+  {
+    "hash": "5df68a6",
+    "message": "fix: use iterator in cli update command"
+  },
+  {
+    "hash": "13a7210",
+    "message": "test: code coverage"
+  },
+  {
+    "hash": "d762078",
+    "message": "fix: lint"
+  },
+  {
+    "hash": "748ce5f",
+    "message": "test: cli test"
+  },
+  {
+    "hash": "0ff7368",
+    "message": "feat: cli command for bulk changes update to datacite"
+  },
+  {
+    "hash": "7a363b6",
+    "message": "[skip ci] Bump version to v7.1.1"
+  },
+  {
+    "hash": "71318e5",
+    "message": "docs: specify doi per community"
+  },
+  {
+    "hash": "11bc68a",
+    "message": "fix: lint"
+  },
+  {
+    "hash": "db2ade2",
+    "message": "fix: wrong link in contributing.md"
+  },
+  {
+    "hash": "88cc40d",
+    "message": "test: community uuid"
+  },
+  {
+    "hash": "f3c7316",
+    "message": "feat: add contributing.md file"
+  },
+  {
+    "hash": "c2cceee",
+    "message": "feat: merge documentation with content from nrp docs"
+  },
+  {
+    "hash": "4ebcd88",
+    "message": "feat: add datacite enabled note to the docu"
+  },
+  {
+    "hash": "4758b92",
+    "message": "feat: translations"
+  },
+  {
+    "hash": "2173c33",
+    "message": "feat: use datacite 4.5 schema"
+  },
+  {
+    "hash": "76f57ba",
+    "message": "documentation"
+  },
+  {
+    "hash": "d4eb5d8",
+    "message": "feat: lint and new oarepo-cli"
+  },
+  {
+    "hash": "0fb33b1",
+    "message": "test: code coverage"
+  },
+  {
+    "hash": "a3ccc0b",
+    "message": "test: doi settings"
+  },
+  {
+    "hash": "8ad027e",
+    "message": "test: register doi"
+  },
+  {
+    "hash": "115459f",
+    "message": "test: multiple models serializer"
+  },
+  {
+    "hash": "46a1f2e",
+    "message": "feat: allow extending DOI PID configuration defaults"
+  },
+  {
+    "hash": "c332612",
+    "message": "Merge pull request #52 from oarepo/fix/i-need-doi-default"
+  },
+  {
+    "hash": "a05ae20",
+    "message": "fix: no-i-need-doi default"
+  },
+  {
+    "hash": "847df23",
+    "message": "[skip ci] Bump version to v7.1.0"
+  },
+  {
+    "hash": "c7de542",
+    "message": "feat: update if doi already taken (#51)"
+  },
+  {
+    "hash": "0229520",
+    "message": "Major version bump due to major bump in packages: invenio-rdm-records (#50)"
+  },
+  {
+    "hash": "fa7a6d1",
+    "message": "[skip ci] Bump version to v6.0.1"
+  },
+  {
+    "hash": "aad3257",
+    "message": "Merge pull request #49 from oarepo/fix/thread-safe-datacite-record-context"
+  },
+  {
+    "hash": "6683558",
+    "message": "feat: add record context decorator"
+  },
+  {
+    "hash": "3011c46",
+    "message": "fix: make DataCite record context thread-safe"
+  }
+]

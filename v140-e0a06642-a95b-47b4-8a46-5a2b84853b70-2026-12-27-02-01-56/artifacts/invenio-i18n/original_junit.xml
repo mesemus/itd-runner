@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="8" skipped="1" tests="104" time="4.104" timestamp="2026-12-27T02:07:30.457648+00:00" hostname="runnervmee2he"><testcase classname="tests.conftest" name="ISORT" time="0.006" /><testcase classname="tests.conftest" name="black" time="0.204" /><testcase classname="tests.conftest" name="PYDOCSTYLE" time="0.003" /><testcase classname="tests.test_babel" name="ISORT" time="0.003" /><testcase classname="tests.test_babel" name="black" time="0.099" /><testcase classname="tests.test_babel" name="test_init" time="0.005" /><testcase classname="tests.test_babel" name="test_add_nonexisting_path" time="0.000" /><testcase classname="tests.test_babel" name="test_force_locale_no_app_ctx" time="0.000" /><testcase classname="tests.test_babel" name="test_force_locale" time="0.009" /><testcase classname="tests.test_invenio_i18n" name="ISORT" time="0.004" /><testcase classname="tests.test_invenio_i18n" name="black" time="0.112" /><testcase classname="tests.test_invenio_i18n" name="test_version" time="0.000" /><testcase classname="tests.test_invenio_i18n" name="test_init" time="0.007" /><testcase classname="tests.test_invenio_i18n" name="test_init_ext" time="0.004" /><testcase classname="tests.test_invenio_i18n" name="test_default_lang" time="0.006" /><testcase classname="tests.test_invenio_i18n" name="test_get_languages" time="0.011"><failure message="AttributeError: 'MultidirDomain' object has no attribute 'split'">app = &lt;Flask 'testapp'&gt;
+
+    def test_get_languages(app):
+        """Test default language."""
+        app.config.update(
+            I18N_LANGUAGES=[("en", lazy_gettext("engelsk")), ("de", lazy_gettext("tysk"))],
+            BABEL_DEFAULT_LOCALE="da",
+        )
+        i18n = InvenioI18N(app)
+        with app.app_context():
+&gt;           assert i18n.get_languages() == [
+                ("da", "dansk"),
+                ("en", "engelsk"),
+                ("de", "tysk"),
+            ]
+
+tests/test_invenio_i18n.py:72: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:63: in __eq__
+    return str(self) == other
+           ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f832cd64440&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f832cd3e140&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</failure></testcase><testcase classname="tests.test_invenio_i18n" name="test_json_provider_class" time="0.006"><failure message="AttributeError: 'MultidirDomain' object has no attribute 'split'">app = &lt;Flask 'testapp'&gt;
+
+    def test_json_provider_class(app):
+        """Test extension initalization."""
+        InvenioI18N(app)
+        assert app.json_provider_class().encode("test") == '"test"'
+&gt;       assert app.json_provider_class().encode(lazy_gettext("test")) == '"test"'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_invenio_i18n.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/json/encoder.py:202: in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/json/encoder.py:263: in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+invenio_i18n/ext.py:40: in default
+    return text_type(o)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f832cdbfd90&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f832cd3f460&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</failure></testcase><testcase classname="tests.test_invenio_i18n" name="test_timezone_selector" time="0.009" /><testcase classname="tests.test_invenio_i18n" name="test_locale_selector" time="0.006"><failure message="AttributeError: 'MultidirDomain' object has no attribute 'split'">app = &lt;Flask 'testapp'&gt;
+
+    def test_locale_selector(app):
+        """Test locale selector."""
+        app.config.update(
+            I18N_LANGUAGES=[("da", "Danish")],
+            I18N_TRANSLATIONS_PATHS=[join(dirname(__file__), "translations")],
+        )
+    
+        with app.test_request_context(headers=[("Accept-Language", "da")]):
+            InvenioI18N(app)
+            assert str(get_locale()) == "da"
+            assert format_number(10.1) == "10,1"
+&gt;           assert gettext("Translate") == "Oversætte"
+                   ^^^^^^^^^^^^^^^^^^^^
+
+tests/test_invenio_i18n.py:130: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f832cdbdf90&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f832cafd150&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</failure></testcase><testcase classname="tests.test_invenio_i18n" name="test_get_locales" time="0.006" /><testcase classname="tests.test_invenio_i18n" name="test_is_locale_available" time="0.007" /><testcase classname="tests.test_invenio_i18n" name="test_current_i18n" time="0.009" /><testcase classname="tests.test_invenio_i18n" name="test_jinja_templates" time="0.022"><failure message="AttributeError: 'MultidirDomain' object has no attribute 'split'">app = &lt;Flask 'testapp'&gt;
+
+    def test_jinja_templates(app):
+        """Test template rendering."""
+        InvenioI18N(app)
+    
+        assert app.jinja_env.filters["datetimeformat"]
+        assert app.jinja_env.filters["toutc"]
+        assert app.jinja_env.filters["tousertimezone"]
+    
+        dt = datetime(1987, 3, 5, 17, 12)
+        dt_tz = datetime(1987, 3, 5, 17, 12, tzinfo=timezone("CET"))
+    
+        with app.test_request_context():
+            assert (
+                render_template_string("{{dt|datetimeformat}}", dt=dt)
+                == "Mar 5, 1987, 5:12:00\u202fPM"
+            )
+            assert render_template_string("{{dt|toutc}}", dt=dt_tz) == "1987-03-05 16:12:00"
+            assert (
+                render_template_string("{{dt|tousertimezone}}", dt=dt_tz)
+                == "1987-03-05 16:12:00+00:00"
+            )
+&gt;           assert render_template_string('{{_("Translate")}}') == "Translate"
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_invenio_i18n.py:212: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/flask/templating.py:163: in render_template_string
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+.venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+&lt;template&gt;:1: in top-level template code
+    ???
+.venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in &lt;lambda&gt;
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f832cd39a70&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f832cafd8c0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</failure></testcase><testcase classname="tests.test_invenio_i18n" name="test_bundles" time="0.001" /><testcase classname="tests.test_invenio_i18n_selectors" name="ISORT" time="0.003" /><testcase classname="tests.test_invenio_i18n_selectors" name="black" time="0.108" /><testcase classname="tests.test_invenio_i18n_selectors" name="test_get_locale_querystring" time="0.007"><failure message="AttributeError: 'MultidirDomain' object has no attribute 'split'">app = &lt;Flask 'testapp'&gt;
+
+    def test_get_locale_querystring(app):
+        """Test getting locales from the querystring."""
+        app.config["I18N_LANGUAGES"] = [
+            ("da", "Danish"),
+            ("en", "English"),
+            ("es", "Spanish"),
+        ]
+        InvenioI18N(app)
+    
+        with app.test_request_context("/?ln=en"):
+            assert "en" == get_locale()
+&gt;           assert gettext("Language:") == "Language:"
+                   ^^^^^^^^^^^^^^^^^^^^
+
+tests/test_invenio_i18n_selectors.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f832cd3afd0&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f832cafe7a0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</failure></testcase><testcase classname="tests.test_invenio_i18n_selectors" name="test_get_locale_session" time="0.007" /><testcase classname="tests.test_invenio_i18n_selectors" name="test_get_locale_user_settings" time="0.006"><failure message="AttributeError: 'MultidirDomain' object has no attribute 'split'">app = &lt;Flask 'testapp'&gt;
+
+    def test_get_locale_user_settings(app):
+        """Test getting locales from the user settings."""
+        app.config["I18N_LANGUAGES"] = [
+            ("da", "Danish"),
+            ("en", "English"),
+            ("es", "Spanish"),
+        ]
+    
+        app.secret_key = "secret key"
+        login_manager = LoginManager()
+        login_manager.init_app(app)
+        login_manager.login_view = "login"
+        InvenioI18N(app)
+        with app.test_request_context():
+            login_user(FakeUser("da"))
+            assert "da" == get_locale()
+&gt;           assert gettext("Language:") == "Sprog:"
+                   ^^^^^^^^^^^^^^^^^^^^
+
+tests/test_invenio_i18n_selectors.py:92: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f832caeed50&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f832cafe8b0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</failure></testcase><testcase classname="tests.test_invenio_i18n_selectors" name="test_get_locale_headers" time="0.006"><failure message="AttributeError: 'MultidirDomain' object has no attribute 'split'">app = &lt;Flask 'testapp'&gt;
+
+    def test_get_locale_headers(app):
+        """Test getting locale from the headers of the request."""
+        app.config.update(
+            I18N_LANGUAGES=[
+                ("da", "Danish"),
+                ("en", "English"),
+                ("es", "Spanish"),
+            ],
+            I18N_TRANSLATIONS_PATHS=[join(dirname(__file__), "translations")],
+        )
+        InvenioI18N(app)
+    
+        with app.test_request_context(headers=[("Accept-Language", "da")]):
+            assert "da" == get_locale()
+&gt;           assert gettext("Translate") == "Oversætte"
+                   ^^^^^^^^^^^^^^^^^^^^
+
+tests/test_invenio_i18n_selectors.py:119: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f832cafead0&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f832cafe9c0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</failure></testcase><testcase classname="tests.test_invenio_i18n_selectors" name="test_get_locale_default" time="0.006" /><testcase classname="tests.test_invenio_i18n_selectors" name="test_get_locale_anonymous_user" time="0.006" /><testcase classname="tests.test_update_translation" name="ISORT" time="0.003" /><testcase classname="tests.test_update_translation" name="black" time="0.108" /><testcase classname="tests.test_update_translation" name="test_update_translation_removes_fuzzy_flag" time="0.002" /><testcase classname="tests.test_update_translation" name="test_update_translation_cli_integration" time="0.096" /><testcase classname="tests.test_update_translation" name="test_update_translation_bundle" time="0.080" /><testcase classname="tests.test_validation_utilities" name="ISORT" time="0.004" /><testcase classname="tests.test_validation_utilities" name="black" time="0.117" /><testcase classname="tests.test_validation_utilities" name="test_validation_workflow_example" time="0.108"><skipped type="pytest.skip" message="Validation report not created - invenio-i18n may not be available">/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/tests/test_validation_utilities.py:68: Validation report not created - invenio-i18n may not be available</skipped></testcase><testcase classname="tests.test_validation_utilities" name="test_validate_translations_command" time="0.003" /><testcase classname="tests.test_validation_utilities" name="test_validate_detects_fuzzy_when_short_word_changes" time="0.000" /><testcase classname="tests.test_validation_utilities" name="test_fuzzy_translation_multiple_entries" time="0.000" /><testcase classname="tests.test_validation_utilities" name="test_validate_detects_fuzzy_when_phrase_expands" time="0.000" /><testcase classname="tests.test_validation_utilities" name="test_fuzzy_mixed_with_untranslated" time="0.000" /><testcase classname="tests.test_validation_utilities" name="test_validate_detects_fuzzy_minor_text_change" time="0.000" /><testcase classname="tests.test_validation_utilities" name="test_validate_no_issues_when_no_fuzzy_flags" time="0.000" /><testcase classname="tests.test_validation_utilities" name="test_fuzzy_german_common_words" time="0.000" /><testcase classname="tests.test_views" name="ISORT" time="0.003" /><testcase classname="tests.test_views" name="black" time="0.105" /><testcase classname="tests.test_views" name="test_lang_view" time="0.012" /><testcase classname="tests.test_views" name="test_lang_view_redirect" time="0.009" /><testcase classname="invenio_i18n.__init__" name="ISORT" time="0.004" /><testcase classname="invenio_i18n.__init__" name="black" time="0.102" /><testcase classname="invenio_i18n.__init__" name="PYDOCSTYLE" time="0.003" /><testcase classname="invenio_i18n.__init__" name="invenio_i18n" time="0.012"><failure message="030 &gt;&gt;&gt; with app.test_request_context(headers=[('Accept-Language', 'en')]):&#10;031 ...     format_number(10.1) == '10.1'&#10;032 True&#10;033 &gt;&gt;&gt; with app.test_request_context(headers=[('Accept-Language', 'cs')]):&#10;034 ...     format_number(10.1) == '10,1'&#10;035 True&#10;036 &#10;037 as well as internationalization features:&#10;038 &gt;&gt;&gt; from flask_babel import gettext&#10;039 &gt;&gt;&gt; with app.test_request_context(headers=[('Accept-Language', 'en')]):&#10;UNEXPECTED EXCEPTION: AttributeError(&quot;'MultidirDomain' object has no attribute 'split'&quot;)&#10;Traceback (most recent call last):&#10;  File &quot;&lt;doctest invenio_i18n[12]&gt;&quot;, line 2, in &lt;module&gt;&#10;  File &quot;/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py&quot;, line 937, in gettext&#10;    return get_domain().gettext(string, **variables)&#10;           ~~~~~~~~~~^^&#10;  File &quot;/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py&quot;, line 931, in get_domain&#10;    ctx.babel_domain = get_babel().instance.domain_instance&#10;                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#10;  File &quot;/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py&quot;, line 296, in domain_instance&#10;    return get_babel().domain_instance&#10;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#10;  File &quot;/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/.venv/lib/python3.14/site-packages/werkzeug/utils.py&quot;, line 100, in __get__&#10;    value = self.fget(obj)  # type: ignore&#10;  File &quot;/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py&quot;, line 70, in domain_instance&#10;    return Domain(domain=self.default_domain)&#10;  File &quot;/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py&quot;, line 752, in __init__&#10;    self.domain: list[str] = domain.split(&quot;;&quot;)&#10;                             ^^^^^^^^^^^^&#10;AttributeError: 'MultidirDomain' object has no attribute 'split'&#10;/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/invenio_i18n/__init__.py:39: UnexpectedException">030 &gt;&gt;&gt; with app.test_request_context(headers=[('Accept-Language', 'en')]):
+031 ...     format_number(10.1) == '10.1'
+032 True
+033 &gt;&gt;&gt; with app.test_request_context(headers=[('Accept-Language', 'cs')]):
+034 ...     format_number(10.1) == '10,1'
+035 True
+036 
+037 as well as internationalization features:
+038 &gt;&gt;&gt; from flask_babel import gettext
+039 &gt;&gt;&gt; with app.test_request_context(headers=[('Accept-Language', 'en')]):
+UNEXPECTED EXCEPTION: AttributeError("'MultidirDomain' object has no attribute 'split'")
+Traceback (most recent call last):
+  File "&lt;doctest invenio_i18n[12]&gt;", line 2, in &lt;module&gt;
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 937, in gettext
+    return get_domain().gettext(string, **variables)
+           ~~~~~~~~~~^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 931, in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 296, in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/.venv/lib/python3.14/site-packages/werkzeug/utils.py", line 100, in __get__
+    value = self.fget(obj)  # type: ignore
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 70, in domain_instance
+    return Domain(domain=self.default_domain)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 752, in __init__
+    self.domain: list[str] = domain.split(";")
+                             ^^^^^^^^^^^^
+AttributeError: 'MultidirDomain' object has no attribute 'split'
+/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-i18n/original/invenio_i18n/__init__.py:39: UnexpectedException</failure></testcase><testcase classname="invenio_i18n.babel" name="ISORT" time="0.002" /><testcase classname="invenio_i18n.babel" name="black" time="0.104" /><testcase classname="invenio_i18n.babel" name="PYDOCSTYLE" time="0.003" /><testcase classname="invenio_i18n.cli" name="ISORT" time="0.004" /><testcase classname="invenio_i18n.cli" name="black" time="0.137" /><testcase classname="invenio_i18n.cli" name="PYDOCSTYLE" time="0.014" /><testcase classname="invenio_i18n.config" name="ISORT" time="0.001" /><testcase classname="invenio_i18n.config" name="black" time="0.100" /><testcase classname="invenio_i18n.config" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_i18n.ext" name="ISORT" time="0.003" /><testcase classname="invenio_i18n.ext" name="black" time="0.109" /><testcase classname="invenio_i18n.ext" name="PYDOCSTYLE" time="0.007" /><testcase classname="invenio_i18n.jinja2" name="ISORT" time="0.002" /><testcase classname="invenio_i18n.jinja2" name="black" time="0.103" /><testcase classname="invenio_i18n.jinja2" name="PYDOCSTYLE" time="0.003" /><testcase classname="invenio_i18n.proxies" name="ISORT" time="0.003" /><testcase classname="invenio_i18n.proxies" name="black" time="0.104" /><testcase classname="invenio_i18n.proxies" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_i18n.selectors" name="ISORT" time="0.003" /><testcase classname="invenio_i18n.selectors" name="black" time="0.104" /><testcase classname="invenio_i18n.selectors" name="PYDOCSTYLE" time="0.003" /><testcase classname="invenio_i18n.translation_utilities.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_i18n.translation_utilities.__init__" name="black" time="0.104" /><testcase classname="invenio_i18n.translation_utilities.__init__" name="PYDOCSTYLE" time="0.002" /><testcase classname="invenio_i18n.translation_utilities.collect" name="ISORT" time="0.003" /><testcase classname="invenio_i18n.translation_utilities.collect" name="black" time="0.109" /><testcase classname="invenio_i18n.translation_utilities.collect" name="PYDOCSTYLE" time="0.006" /><testcase classname="invenio_i18n.translation_utilities.convert" name="ISORT" time="0.003" /><testcase classname="invenio_i18n.translation_utilities.convert" name="black" time="0.101" /><testcase classname="invenio_i18n.translation_utilities.convert" name="PYDOCSTYLE" time="0.002" /><testcase classname="invenio_i18n.translation_utilities.discovery" name="ISORT" time="0.003" /><testcase classname="invenio_i18n.translation_utilities.discovery" name="black" time="0.110" /><testcase classname="invenio_i18n.translation_utilities.discovery" name="PYDOCSTYLE" time="0.007" /><testcase classname="invenio_i18n.translation_utilities.io" name="ISORT" time="0.002" /><testcase classname="invenio_i18n.translation_utilities.io" name="black" time="0.102" /><testcase classname="invenio_i18n.translation_utilities.io" name="PYDOCSTYLE" time="0.002" /><testcase classname="invenio_i18n.translation_utilities.validate" name="ISORT" time="0.003" /><testcase classname="invenio_i18n.translation_utilities.validate" name="black" time="0.121" /><testcase classname="invenio_i18n.translation_utilities.validate" name="PYDOCSTYLE" time="0.013" /><testcase classname="invenio_i18n.utils" name="ISORT" time="0.003" /><testcase classname="invenio_i18n.utils" name="black" time="0.142" /><testcase classname="invenio_i18n.utils" name="PYDOCSTYLE" time="0.015" /><testcase classname="invenio_i18n.views" name="ISORT" time="0.003" /><testcase classname="invenio_i18n.views" name="black" time="0.111" /><testcase classname="invenio_i18n.views" name="PYDOCSTYLE" time="0.006" /><testcase classname="invenio_i18n.webpack" name="ISORT" time="0.004" /><testcase classname="invenio_i18n.webpack" name="black" time="0.104" /><testcase classname="invenio_i18n.webpack" name="PYDOCSTYLE" time="0.001" /></testsuite></testsuites>

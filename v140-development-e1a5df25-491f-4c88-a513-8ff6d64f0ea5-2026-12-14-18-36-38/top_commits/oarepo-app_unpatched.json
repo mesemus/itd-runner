@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "064eda9",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "ae4dbb7",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "21ae59d",
+    "message": "switch to the new runner"
+  },
+  {
+    "hash": "6f29b29",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "ff0ff0d",
+    "message": "fix: default extras are list, not a comma separated string"
+  },
+  {
+    "hash": "bd4a221",
+    "message": "fix: use v-tags as in other repositories"
+  },
+  {
+    "hash": "8a992c1",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "62a8f98",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "ea658c2",
+    "message": "fix: corrected release branch"
+  },
+  {
+    "hash": "01ff664",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "f6bdc54",
+    "message": "fix: using correct ref name instead of the default branch"
+  },
+  {
+    "hash": "e6db041",
+    "message": "Merge pull request #102 from oarepo/temporary-14.2.7-4.rdm.14.0.6"
+  },
+  {
+    "hash": "34d5acb",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "6228863",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "7eb1f2b",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "06e69e8",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "cf34454",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "0f492dd",
+    "message": "Update ccmm-invenio dependency version range"
+  },
+  {
+    "hash": "c28e967",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "0671bd6",
+    "message": "bad runtime inside antivir"
+  },
+  {
+    "hash": "dcd4eb8",
+    "message": "feat: new ark and antivirus optional dependencies"
+  },
+  {
+    "hash": "e06c406",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "c198ad1",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "539e4e0",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "e7384a0",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "2f9303e",
+    "message": "Merge pull request #81 from oarepo/temporary-14.2.1rc4-5.rdm.14.0.0rc4"
+  },
+  {
+    "hash": "9d598f2",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "210e8a4",
+    "message": "Merge pull request #79 from oarepo/temporary-14.2.1rc4-4.rdm.14.0.0rc4"
+  },
+  {
+    "hash": "40a44f6",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "0eb5f29",
+    "message": "Merge pull request #78 from oarepo/temporary-14.2.1rc4-4.rdm.14.0.0rc4"
+  },
+  {
+    "hash": "fdd124b",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "783d543",
+    "message": "Merge pull request #77 from oarepo/temporary-14.2.1rc4-4.rdm.14.0.0rc4"
+  },
+  {
+    "hash": "d7318ed",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "88b2309",
+    "message": "Merge pull request #76 from oarepo/temporary-14.2.1rc4-4.rdm.14.0.0rc4"
+  },
+  {
+    "hash": "7efc13b",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "593edf8",
+    "message": "Merge pull request #75 from oarepo/temporary-14.2.1rc2-5.rdm.14.0.0rc2"
+  },
+  {
+    "hash": "6cd27ff",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "6cc5312",
+    "message": "Merge pull request #74 from oarepo/temporary-14.2.1rc2-5.rdm.14.0.0rc2"
+  },
+  {
+    "hash": "212eb9d",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "16c5080",
+    "message": "Merge pull request #73 from oarepo/removed-config"
+  },
+  {
+    "hash": "bf65fc4",
+    "message": "removed config"
+  },
+  {
+    "hash": "7dd2679",
+    "message": "Merge pull request #72 from oarepo/temporary-14.2.1rc2-5.rdm.14.0.0rc2"
+  },
+  {
+    "hash": "185288f",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "ac60911",
+    "message": "Merge pull request #71 from oarepo/oarepo-config"
+  },
+  {
+    "hash": "03aa33b",
+    "message": "including oarepo-config"
+  },
+  {
+    "hash": "9aa4f44",
+    "message": "Merge pull request #70 from oarepo/temporary-14.2.1rc2-5.rdm.14.0.0rc2"
+  },
+  {
+    "hash": "c79d3c4",
+    "message": "chore: update to InvenioRDM 14"
+  },
+  {
+    "hash": "e2e8d21",
+    "message": "Merge pull request #69 from oarepo/temporary-14.2.1rc2-5.rdm.14.0.0rc2"
+  },
+  {
+    "hash": "2adbf02",
+    "message": "temporarily disabling tests due to required changes to copier"
+  },
+  {
+    "hash": "1160668",
+    "message": "chore: update to InvenioRDM 14"
+  }
+]

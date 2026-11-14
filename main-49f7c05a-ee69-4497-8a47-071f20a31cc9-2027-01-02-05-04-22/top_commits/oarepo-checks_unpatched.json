@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "9405d84",
+    "message": "removed ty.toml and local deps"
+  },
+  {
+    "hash": "c45fbbb",
+    "message": "updated dependencies for oarepo 15"
+  },
+  {
+    "hash": "6d09b8c",
+    "message": "Bump version from 3.x to 4.0.0a1"
+  },
+  {
+    "hash": "90144a2",
+    "message": "lint"
+  },
+  {
+    "hash": "497f123",
+    "message": "Major version bump due to major bump in packages: oarepo-model, oarepo-rdm, oarepo-requests"
+  },
+  {
+    "hash": "7e8545e",
+    "message": "[skip ci] Bump version to v2.3.1"
+  },
+  {
+    "hash": "6ce3661",
+    "message": "fix: tests"
+  },
+  {
+    "hash": "48494df",
+    "message": "fix: address review comments"
+  },
+  {
+    "hash": "bd4de62",
+    "message": "docs: update documentation"
+  },
+  {
+    "hash": "80a76ce",
+    "message": "test: skip llm check"
+  },
+  {
+    "hash": "79675a9",
+    "message": "fix: dont run llm check if configuration is missing"
+  },
+  {
+    "hash": "f70b19e",
+    "message": "feat: change default llm model"
+  },
+  {
+    "hash": "ed1883c",
+    "message": "feat: update readme"
+  },
+  {
+    "hash": "c723498",
+    "message": "fix: remove problematic lazy strings"
+  },
+  {
+    "hash": "fd5331c",
+    "message": "fix: move length config setup to ext"
+  },
+  {
+    "hash": "259bd59",
+    "message": "feat: check llm input and output length"
+  },
+  {
+    "hash": "43f5965",
+    "message": "feat: translations"
+  },
+  {
+    "hash": "532a0e3",
+    "message": "feat: lint"
+  },
+  {
+    "hash": "210424e",
+    "message": "test: cli"
+  },
+  {
+    "hash": "b8cbb46",
+    "message": "test: ui"
+  },
+  {
+    "hash": "ebf6bde",
+    "message": "test: components"
+  },
+  {
+    "hash": "09a47a4",
+    "message": "test llm client"
+  },
+  {
+    "hash": "a3dd050",
+    "message": "fix: cli test and check for already existing config"
+  },
+  {
+    "hash": "1a1d458",
+    "message": "test: check tasks"
+  },
+  {
+    "hash": "15d3249",
+    "message": "test: utils"
+  },
+  {
+    "hash": "f9a1110",
+    "message": "feat: license headers"
+  },
+  {
+    "hash": "2c7cbb6",
+    "message": "feat: oarepo cli"
+  },
+  {
+    "hash": "f5ff28b",
+    "message": "fix: test components"
+  },
+  {
+    "hash": "7fb9a8c",
+    "message": "feat: show error messages in the edit form"
+  },
+  {
+    "hash": "2693528",
+    "message": "[skip ci] Bump version to v2.3.0"
+  },
+  {
+    "hash": "982b086",
+    "message": "config split (#11)"
+  },
+  {
+    "hash": "c5a7598",
+    "message": "[skip ci] Bump version to v2.2.1"
+  },
+  {
+    "hash": "cd0cd75",
+    "message": "fix: review communities were not used in checks (#10)"
+  },
+  {
+    "hash": "d0634b2",
+    "message": "[skip ci] Bump version to v2.2.0"
+  },
+  {
+    "hash": "df78665",
+    "message": "added logging (#9)"
+  },
+  {
+    "hash": "b453925",
+    "message": "[skip ci] Bump version to v2.1.1"
+  },
+  {
+    "hash": "e6b1d0f",
+    "message": "Merge pull request #7 from oarepo/fix-remove-obsolete-config"
+  },
+  {
+    "hash": "1765023",
+    "message": "fix: lint"
+  },
+  {
+    "hash": "5e71641",
+    "message": "fix: remove obsolete llm config"
+  },
+  {
+    "hash": "d36e657",
+    "message": "[skip ci] Bump version to v2.1.0"
+  },
+  {
+    "hash": "70d1d6e",
+    "message": "Making LLM work with PublishDraft request"
+  },
+  {
+    "hash": "98a782b",
+    "message": "Major version bump due to major bump in packages: invenio-rdm-records (#5)"
+  },
+  {
+    "hash": "4dd3675",
+    "message": "Merge pull request #4 from oarepo/default_cfg"
+  },
+  {
+    "hash": "51091c0",
+    "message": "fix: get token from enviroment"
+  },
+  {
+    "hash": "fbf2e81",
+    "message": "feat: add default config variables"
+  },
+  {
+    "hash": "ab017b8",
+    "message": "Merge pull request #3 from oarepo/change_version_system"
+  },
+  {
+    "hash": "03400c6",
+    "message": "fix: sort imports"
+  },
+  {
+    "hash": "fc40f1b",
+    "message": "fix: remove dynamic version"
+  },
+  {
+    "hash": "b12ab03",
+    "message": "fix: switch system of versions"
+  },
+  {
+    "hash": "2c7b868",
+    "message": "Merge pull request #2 from oarepo/feature/async-llm-check-on-community-submit"
+  }
+]

@@ -1,0 +1,1000 @@
+ Image opensearchproject/opensearch:2.19.7 Pulling 
+ Image postgres:18 Pulling 
+ Image redis:7 Pulling 
+ Image rabbitmq:3-management Pulling 
+ 4f4fb700ef54 Already exists 0B
+ 4f4fb700ef54 Already exists 0B
+ Image redis:7 Pulled 
+ Image rabbitmq:3-management Pulled 
+ Image postgres:18 Pulled 
+ Image opensearchproject/opensearch:2.19.7 Pulled 
+ Network docker_services_cli_default Creating 
+ Network docker_services_cli_default Created 
+ Container docker_services_cli-postgresql-1 Creating 
+ Container docker_services_cli-rabbitmq-1 Creating 
+ Container docker_services_cli-redis-1 Creating 
+ Container docker_services_cli-opensearch-1 Creating 
+ Container docker_services_cli-postgresql-1 Created 
+ Container docker_services_cli-redis-1 Created 
+ Container docker_services_cli-rabbitmq-1 Created 
+ Container docker_services_cli-opensearch-1 Created 
+ Container docker_services_cli-rabbitmq-1 Starting 
+ Container docker_services_cli-postgresql-1 Starting 
+ Container docker_services_cli-redis-1 Starting 
+ Container docker_services_cli-opensearch-1 Starting 
+ Container docker_services_cli-postgresql-1 Started 
+ Container docker_services_cli-opensearch-1 Started 
+ Container docker_services_cli-redis-1 Started 
+ Container docker_services_cli-rabbitmq-1 Started 
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original
+configfile: pyproject.toml
+testpaths: tests, invenio_jobs
+plugins: invenio-4.1.1, pycodestyle-2.5.0, cov-7.1.0, pydocstyle-2.4.0, platformdirs-4.16.0, github-actions-annotate-failures-0.4.3, flask-1.3.0, black-0.6.0, isort-4.0.0
+collected 191 items
+tests/conftest.py ...                                                    [  1%]
+tests/mock_module/__init__.py ...                                        [  3%]
+tests/mock_module/jobs.py ...                                            [  4%]
+tests/mock_module/tasks.py ...                                           [  6%]
+tests/resources/test_resources.py ..::error file=workdir/tests/invenio-jobs/original/tests/resources/test_resources.py,line=110::test_simple_flow%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'%0Awhen serializing dict item 'message'
+Fs...::error file=workdir/tests/invenio-jobs/original/tests/resources/test_resources.py,line=635::test_jobs_delete%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+Fs                              [ 10%]
+tests/test_alembic.py 
+                                                [ 12%]
+tests/test_cli.py 
+                                                   [ 14%]
+tests/test_deprecated.py ...                                             [ 16%]
+tests/test_invenio_jobs.py ....                                          [ 18%]
+tests/test_services_job_logs.py ..::error file=workdir/tests/invenio-jobs/original/tests/test_services_job_logs.py,line=40::test_job_logs_search_limits_to_max_docs%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F
+                                    [ 20%]
+tests/test_services_subtasks.py 
+::error file=workdir/tests/invenio-jobs/original/tests/test_services_subtasks.py,line=52::test_create_subtask_run_invalid_parent%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F.::error file=workdir/tests/invenio-jobs/original/tests/test_services_subtasks.py,line=96::test_start_processing_subtask_invalid_status%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F......::error file=workdir/tests/invenio-jobs/original/tests/test_services_subtasks.py,line=307::test_finalize_subtask_nonexistent_run%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F                            [ 27%]
+tests/test_utils.py ...                                                  [ 29%]
+invenio_jobs/__init__.py ...                                             [ 30%]
+invenio_jobs/administration/__init__.py ...                              [ 32%]
+invenio_jobs/administration/jobs.py ...                                  [ 34%]
+invenio_jobs/administration/runs.py ...                                  [ 35%]
+invenio_jobs/alembic/1753948224_add_subtasks_columns_to_jobs_run.py ...  [ 37%]
+invenio_jobs/alembic/1757597048_add_run_args_column_to_jobs_job_table.py . [ 37%]
+                                                                       [ 38%]
+invenio_jobs/alembic/1764848648_add_notification_emails_and_.py ...      [ 40%]
+invenio_jobs/alembic/1773910810_merge_invenio_jobs_heads.py ...          [ 41%]
+invenio_jobs/alembic/1f896f6990b8_update_jobs_module_table_names.py ...  [ 43%]
+invenio_jobs/alembic/356496a01197_create_invenio_jobs_tables.py ...      [ 45%]
+invenio_jobs/alembic/371f4cbcb73d_create_invenio_jobs_branch.py ...      [ 46%]
+invenio_jobs/alembic/9732b5f7609a_change_datetime_types.py ...           [ 48%]
+invenio_jobs/api.py ...                                                  [ 49%]
+invenio_jobs/cli.py ...                                                  [ 51%]
+invenio_jobs/config.py ...                                               [ 52%]
+invenio_jobs/errors.py ...                                               [ 54%]
+invenio_jobs/ext.py ...                                                  [ 56%]
+invenio_jobs/jobs.py ...                                                 [ 57%]
+invenio_jobs/logging/__init__.py ...                                     [ 59%]
+invenio_jobs/logging/celery_signals.py ...                               [ 60%]
+invenio_jobs/logging/index_templates/__init__.py ...                     [ 62%]
+invenio_jobs/logging/index_templates/os-v1/__init__.py ...               [ 63%]
+invenio_jobs/logging/index_templates/os-v2/__init__.py ...               [ 65%]
+invenio_jobs/logging/jobs.py ...                                         [ 67%]
+invenio_jobs/logging/tasks.py ...                                        [ 68%]
+invenio_jobs/models.py ...                                               [ 70%]
+invenio_jobs/proxies.py ...                                              [ 71%]
+invenio_jobs/registry.py ...                                             [ 73%]
+invenio_jobs/resources/__init__.py ...                                   [ 74%]
+invenio_jobs/resources/config.py ...                                     [ 76%]
+invenio_jobs/resources/resources.py ...                                  [ 78%]
+invenio_jobs/services/__init__.py ...                                    [ 79%]
+invenio_jobs/services/config.py ...                                      [ 81%]
+invenio_jobs/services/errors.py ...                                      [ 82%]
+invenio_jobs/services/links.py ...                                       [ 84%]
+invenio_jobs/services/permissions.py ...                                 [ 85%]
+invenio_jobs/services/results.py ...                                     [ 87%]
+invenio_jobs/services/scheduler.py ...                                   [ 89%]
+invenio_jobs/services/schema.py ...                                      [ 90%]
+invenio_jobs/services/services.py ...                                    [ 92%]
+invenio_jobs/services/ui_schema.py ...                                   [ 93%]
+invenio_jobs/tasks.py ...                                                [ 95%]
+invenio_jobs/utils.py ...                                                [ 96%]
+invenio_jobs/views.py ...                                                [ 98%]
+invenio_jobs/webpack.py ...                                              [100%]
+=================================== FAILURES ===================================
+_______________________________ test_simple_flow _______________________________
+self = <Flask 'invenio'>
+    def full_dispatch_request(self) -> Response:
+        """Dispatches the request and on top of that performs request
+        pre and postprocessing as well as HTTP exception catching and
+        error handling
+        .. versionadded:: 0.7
+        """
+        self._got_first_request = True
+        try:
+            request_started.send(self, _async_wrapper=self.ensure_sync)
+            rv = self.preprocess_request()
+            if rv is None:
+>               rv = self.dispatch_request()
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/resources.py:61: in view
+    return view_meth()
+           ^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/content_negotiation.py:112: in inner_content_negotiation
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:86: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:47: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/responses.py:35: in inner
+    res = f(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^
+invenio_jobs/resources/resources.py:184: in create
+    item = self.service.create(
+invenio_jobs/logging/jobs.py:79: in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_jobs/services/services.py:267: in create
+    valid_data, errors = self.schema.load(
+venv/lib/python3.14/site-packages/invenio_records_resources/services/records/schema.py:92: in load
+    valid_data = self.schema(**schema_args).load(data)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/marshmallow/schema.py:792: in load
+    return self._do_load(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <RunSchema(many=False)>
+data = {'args': {'job_arg_schema': 'PredefinedArgsSchema', 'since': '2025-05-20T00:00:00+aa:bb'}, 'queue': 'celery', 'title': 'Manually triggered run'}
+    def _do_load(
+        self,
+        data: (
+            typing.Mapping[str, typing.Any]
+            | typing.Iterable[typing.Mapping[str, typing.Any]]
+        ),
+        *,
+        many: bool | None = None,
+        partial: bool | types.StrSequenceOrSet | None = None,
+        unknown: str | None = None,
+        postprocess: bool = True,
+    ):
+        """Deserialize `data`, returning the deserialized result
+        This method is private API
+        :param data: The data to deserialize
+        :param many: Whether to deserialize `data` as a collection. If `None`, the
+            value for `self.many` is used
+        :param partial: Whether to validate required fields. If its
+            value is an iterable, only fields listed in that iterable will be
+            ignored will be allowed missing. If `True`, all fields will be allowed missing
+            If `None`, the value for `self.partial` is used
+        :param unknown: Whether to exclude, include, or raise an error for unknown
+            fields in the data. Use `EXCLUDE`, `INCLUDE` or `RAISE`
+            If `None`, the value for `self.unknown` is used
+        :param postprocess: Whether to run post_load methods
+        :return: Deserialized data
+        """
+        error_store = ErrorStore()
+        errors: dict[str, list[str]] = {}
+        many = self.many if many is None else bool(many)
+        unknown = (
+            self.unknown
+            if unknown is None
+            else validate_unknown_parameter_value(unknown)
+        )
+        if partial is None:
+            partial = self.partial
+        # Run preprocessors
+        if self._hooks[PRE_LOAD]:
+            try:
+                processed_data = self._invoke_load_processors(
+                    PRE_LOAD, data, many=many, original_data=data, partial=partial
+                )
+            except ValidationError as err:
+                errors = err.normalized_messages()
+                result: list | dict | None = None
+        else:
+            processed_data = data
+        if not errors:
+            # Deserialize data
+            result = self._deserialize(
+                processed_data,
+                error_store=error_store,
+                many=many,
+                partial=partial,
+                unknown=unknown,
+            )
+            # Run field-level validation
+            self._invoke_field_validators(
+                error_store=error_store, data=result, many=many
+            )
+            # Run schema-level validation
+            if self._hooks[VALIDATES_SCHEMA]:
+                field_errors = bool(error_store.errors)
+                self._invoke_schema_validators(
+                    error_store=error_store,
+                    pass_many=True,
+                    data=result,
+                    original_data=data,
+                    many=many,
+                    partial=partial,
+                    field_errors=field_errors,
+                )
+                self._invoke_schema_validators(
+                    error_store=error_store,
+                    pass_many=False,
+                    data=result,
+                    original_data=data,
+                    many=many,
+                    partial=partial,
+                    field_errors=field_errors,
+                )
+            errors = error_store.errors
+            # Run post processors
+            if not errors and postprocess and self._hooks[POST_LOAD]:
+                try:
+                    result = self._invoke_load_processors(
+                        POST_LOAD,
+                        result,
+                        many=many,
+                        original_data=data,
+                        partial=partial,
+                    )
+                except ValidationError as err:
+                    errors = err.normalized_messages()
+        if errors:
+            exc = ValidationError(errors, data=data, valid_data=result)
+            self.handle_error(exc, data, many=many, partial=partial)
+>           raise exc
+E           marshmallow.exceptions.ValidationError: {'args': {'since': ['Not a valid datetime.']}}
+venv/lib/python3.14/site-packages/marshmallow/schema.py:999: ValidationError
+During handling of the above exception, another exception occurred:
+mock_apply_async = <MagicMock name='apply_async' id='139983979705888'>
+app = <Flask 'invenio'>
+db = <SQLAlchemy postgresql+psycopg2://invenio:***@localhost:5432/invenio>
+client = <FlaskClient <Flask 'invenio'>>
+user = <pytest_invenio.user.UserFixtureBase object at 0x7f508de0aba0>
+    @patch.object(execute_run, "apply_async")
+    def test_simple_flow(mock_apply_async, app, db, client, user):
+        """Test simple flow."""
+        client = user.login(client)
+        job_payload = {
+            "title": "Test job",
+            "task": "update_expired_embargos",
+            "description": "Test description",
+            "active": False,
+            "default_queue": "low",
+            "schedule": {"type": "interval", "hours": 4},
+        }
+        # Create a job
+        res = client.post("/jobs", json=job_payload)
+        assert res.status_code == 201
+        job_id = res.json["id"]
+        expected_job = {
+            "id": job_id,
+            "title": "Test job",
+            "description": "Test description",
+            "active": False,
+            "task": "update_expired_embargos",
+            "default_queue": "low",
+            "default_args": '{"since": null}',
+            "run_args": None,
+            "schedule": {"type": "interval", "hours": 4},
+            "created": res.json["created"],
+            "updated": res.json["updated"],
+            "links": {
+                "self": f"https://127.0.0.1:5000/api/jobs/{job_id}",
+                "runs": f"https://127.0.0.1:5000/api/jobs/{job_id}/runs",
+                "self_admin_html": f"https://127.0.0.1:5000/administration/jobs/{job_id}",
+            },
+            "notification_emails": None,
+            "notification_statuses": None,
+        }
+        assert res.json == expected_job
+        # Activate the job (i.e. update)
+        job_payload["args"] = {}
+        job_payload["custom_args"] = "{}"
+        res = client.put(
+            f"/jobs/{job_id}",
+            json={**job_payload, "active": True},
+        )
+        assert res.status_code == 200
+        expected_job["active"] = True
+        expected_job["updated"] = res.json["updated"]
+        expected_job["run_args"] = {}
+        assert res.json == expected_job
+        list_repr = deepcopy(expected_job)
+        list_repr.update(
+            {
+                "last_run": {
+                    "title": "Manual run",
+                    "total_subtasks": 0,
+                    "completed_subtasks": 0,
+                    "failed_subtasks": 0,
+                    "errored_entries": 0,
+                    "total_entries": 0,
+                },
+                "last_runs": {
+                    "cancelled": {},
+                    "cancelling": {},
+                    "failed": {},
+                    "partial_success": {},
+                    "queued": {},
+                    "running": {},
+                    "success": {},
+                    "warning": {},
+                },
+            }
+        )
+        # List jobs
+        res = client.get("/jobs")
+        assert res.status_code == 200
+        assert res.json["hits"]["total"] == 1
+        assert res.json["hits"]["hits"][0] == list_repr
+        # Get job
+        res = client.get(f"/jobs/{job_id}")
+        assert res.status_code == 200
+        assert res.json == expected_job
+        # Create/trigger a run with invalid `since` to test correct failure
+        invalid_since_arg = "2025-05-20T00:00:00+aa:bb"  # slightly invalid ISO timestamp
+>       res = client.post(
+            f"/jobs/{job_id}/runs",
+            json={
+                "title": "Manually triggered run",
+                "args": {
+                    "since": invalid_since_arg,
+                    "job_arg_schema": "PredefinedArgsSchema",
+                },
+                "queue": "celery",
+            },
+        )
+tests/resources/test_resources.py:110: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:809: in handle_user_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/errors.py:37: in error_handler
+    return mapped_exc.get_response()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/exceptions.py:167: in get_response
+    return Response(self.get_body(environ, scope), self.code, headers)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/errors.py:93: in get_body
+    return json.dumps(body, cls=JSONEncoder)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/json/__init__.py:242: in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/json/encoder.py:202: in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/json/encoder.py:263: in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/serializers/json.py:37: in default
+    return _default(obj)
+           ^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/json/provider.py:119: in _default
+    return str(o.__html__())
+               ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:75: in __html__
+    return str(self)
+           ^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f508db8e750>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f508ee24830>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+E       when serializing dict item 'message'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+------------------------------ Captured log setup ------------------------------
+  self.init_app(app)
+WARNING  invenio:ext.py:286 JSONSCHEMAS_HOST is set to localhost
+----------------------------- Captured stderr call -----------------------------
+[2026-12-27 02:05:21,363] DEBUG in errors: A resource error handler caught the following exception:
+Traceback (most recent call last):
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/flask_resources/resources.py", line 61, in view
+    return view_meth()
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/flask_resources/content_negotiation.py", line 112, in inner_content_negotiation
+    return f(*args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py", line 86, in inner
+    return f(self, *args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py", line 47, in inner
+    return f(self, *args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/flask_resources/responses.py", line 35, in inner
+    res = f(*args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/invenio_jobs/resources/resources.py", line 184, in create
+    item = self.service.create(
+        g.identity,
+        job_id=resource_requestctx.view_args["job_id"],
+        data=resource_requestctx.data or {},
+    )
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/invenio_jobs/logging/jobs.py", line 79, in wrapper
+    return func(*args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/invenio_db/uow.py", line 247, in inner
+    res = f(self, *args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/invenio_jobs/services/services.py", line 267, in create
+    valid_data, errors = self.schema.load(
+                         ~~~~~~~~~~~~~~~~^
+        data,
+        ^^^^^
+        context={"identity": identity, "job": job},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        raise_errors=True,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/records/schema.py", line 92, in load
+    valid_data = self.schema(**schema_args).load(data)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/marshmallow/schema.py", line 792, in load
+    return self._do_load(
+           ~~~~~~~~~~~~~^
+        data, many=many, partial=partial, unknown=unknown, postprocess=True
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/marshmallow/schema.py", line 999, in _do_load
+    raise exc
+marshmallow.exceptions.ValidationError: {'args': {'since': ['Not a valid datetime.']}}
+------------------------------ Captured log call -------------------------------
+DEBUG    invenio:errors.py:34 A resource error handler caught the following exception:
+Traceback (most recent call last):
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/flask_resources/resources.py", line 61, in view
+    return view_meth()
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/flask_resources/content_negotiation.py", line 112, in inner_content_negotiation
+    return f(*args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py", line 86, in inner
+    return f(self, *args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py", line 47, in inner
+    return f(self, *args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/flask_resources/responses.py", line 35, in inner
+    res = f(*args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/invenio_jobs/resources/resources.py", line 184, in create
+    item = self.service.create(
+        g.identity,
+        job_id=resource_requestctx.view_args["job_id"],
+        data=resource_requestctx.data or {},
+    )
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/invenio_jobs/logging/jobs.py", line 79, in wrapper
+    return func(*args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/invenio_db/uow.py", line 247, in inner
+    res = f(self, *args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/invenio_jobs/services/services.py", line 267, in create
+    valid_data, errors = self.schema.load(
+                         ~~~~~~~~~~~~~~~~^
+        data,
+        ^^^^^
+        context={"identity": identity, "job": job},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        raise_errors=True,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/records/schema.py", line 92, in load
+    valid_data = self.schema(**schema_args).load(data)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/marshmallow/schema.py", line 792, in load
+    return self._do_load(
+           ~~~~~~~~~~~~~^
+        data, many=many, partial=partial, unknown=unknown, postprocess=True
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-jobs/original/.venv/lib/python3.14/site-packages/marshmallow/schema.py", line 999, in _do_load
+    raise exc
+marshmallow.exceptions.ValidationError: {'args': {'since': ['Not a valid datetime.']}}
+_______________________________ test_jobs_delete _______________________________
+db = <SQLAlchemy postgresql+psycopg2://invenio:***@localhost:5432/invenio>
+client = <FlaskClient <Flask 'invenio'>>
+jobs = namespace(interval=<invenio_jobs.services.results.JobItem object at 0x7f5089eff4d0>, crontab=<invenio_jobs.services.results.JobItem object at 0x7f5089ed0870>, simple=<invenio_jobs.services.results.JobItem object at 0x7f5089c9d3d0>)
+    def test_jobs_delete(db, client, jobs):
+        """Test job deletion."""
+        res = client.delete(f"/jobs/{jobs.simple.id}")
+        assert res.status_code == 204
+        # Shouldn't be able to get again
+>       res = client.get(f"/jobs/{jobs.simple.id}")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/resources/test_resources.py:635: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/resources.py:61: in view
+    return view_meth()
+           ^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/content_negotiation.py:112: in inner_content_negotiation
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:47: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/responses.py:35: in inner
+    res = f(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^
+invenio_jobs/resources/resources.py:111: in read
+    item = self.service.read(
+invenio_jobs/services/services.py:151: in read
+    job = get_job(id_)
+          ^^^^^^^^^^^^
+invenio_jobs/services/services.py:69: in get_job
+    raise JobNotFoundError(job_id)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_jobs/services/errors.py:25: in __init__
+    super().__init__(description=_("Job with ID %(id)s does not exist.", id=id))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f5089ecadb0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f508ee24830>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+___________________ test_job_logs_search_limits_to_max_docs ____________________
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f5089ed1090>
+anon_identity = <AnonymousIdentity id="1" auth_type="None" provides={Need(method='system_role', value='any_user')}>
+app = <Flask 'invenio'>
+_make_hit = <function _make_hit.<locals>._make_hit at 0x7f508a317cc0>
+FakeSearch = <class 'conftest.FakeSearch.<locals>.FakeSearch'>
+    @pytest.mark.usefixtures("app")
+    def test_job_logs_search_limits_to_max_docs(
+        monkeypatch, anon_identity, app, _make_hit, FakeSearch
+    ):
+        """Service returns only the most recent max_docs hits with a warning."""
+        service = current_jobs_logs_service
+        original_max = app.config.get("JOBS_LOGS_MAX_RESULTS")
+        original_batch = app.config.get("JOBS_LOGS_BATCH_SIZE")
+        app.config["JOBS_LOGS_MAX_RESULTS"] = 5
+        app.config["JOBS_LOGS_BATCH_SIZE"] = 5
+        created_searches = []
+        hits = [_make_hit(idx) for idx in range(8, 0, -1)]
+        def fake_search(self, *args, **kwargs):
+            search = FakeSearch(hits)
+            created_searches.append(search)
+            return search
+        monkeypatch.setattr(service.__class__, "_search", fake_search)
+        payload = None
+        try:
+            with app.app_context():
+                result = service.search(anon_identity, {"q": "test"})
+>               payload = result.to_dict()
+                          ^^^^^^^^^^^^^^^^
+tests/test_services_job_logs.py:40: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+invenio_jobs/services/results.py:182: in to_dict
+    "message": _(
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f5089b19f70>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f5089aa0910>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+---------------------------- Captured stderr setup -----------------------------
+[2026-12-27 02:05:26,719] WARNING in ext: JSONSCHEMAS_HOST is set to localhost
+------------------------------ Captured log setup ------------------------------
+WARNING  invenio:ext.py:286 JSONSCHEMAS_HOST is set to localhost
+____________________ test_create_subtask_run_invalid_parent ____________________
+app = <Flask 'invenio'>
+db = <SQLAlchemy postgresql+psycopg2://invenio:***@localhost:5432/invenio>
+anon_identity = <AnonymousIdentity id="2" auth_type="None" provides={Need(method='system_role', value='any_user')}>
+jobs = namespace(interval=<invenio_jobs.services.results.JobItem object at 0x7f508dea4550>, crontab=<invenio_jobs.services.results.JobItem object at 0x7f5089b24910>, simple=<invenio_jobs.services.results.JobItem object at 0x7f508dea4910>)
+    def test_create_subtask_run_invalid_parent(app, db, anon_identity, jobs):
+        """Test creating subtask with invalid parent run ID."""
+        invalid_run_id = str(uuid.uuid4())
+        with pytest.raises(RunNotFoundError):
+>           current_runs_service.create_subtask_run(
+                anon_identity, parent_run_id=invalid_run_id, job_id=jobs.simple.id
+            )
+tests/test_services_subtasks.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_jobs/services/services.py:329: in create_subtask_run
+    parent_run = get_run(run_id=parent_run_id, job_id=job_id)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_jobs/services/services.py:80: in get_run
+    raise RunNotFoundError(run_id, job_id=job_id)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_jobs/services/errors.py:33: in __init__
+    description = _("Run with ID %(id)s does not exist.", id=id)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f508a130d70>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f5089bd6ad0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________ test_start_processing_subtask_invalid_status _________________
+app = <Flask 'invenio'>
+db = <SQLAlchemy postgresql+psycopg2://invenio:***@localhost:5432/invenio>
+anon_identity = <AnonymousIdentity id="4" auth_type="None" provides={Need(method='system_role', value='any_user')}>
+jobs = namespace(interval=<invenio_jobs.services.results.JobItem object at 0x7f508dea4730>, crontab=<invenio_jobs.services.results.JobItem object at 0x7f5089b27750>, simple=<invenio_jobs.services.results.JobItem object at 0x7f508dea42d0>)
+    def test_start_processing_subtask_invalid_status(app, db, anon_identity, jobs):
+        """Test starting processing of subtask with invalid status."""
+        # Create parent and subtask
+        parent_run = current_runs_service.create(
+            anon_identity, jobs.simple.id, {"title": "Parent run"}
+        )
+        subtask_run = current_runs_service.create_subtask_run(
+            anon_identity, parent_run_id=parent_run.id, job_id=jobs.simple.id
+        )
+        # Manually change status to something other than QUEUED
+        run_model = db.session.get(Run, subtask_run.id)
+        run_model.status = RunStatusEnum.RUNNING
+        db.session.commit()
+        # Attempting to start processing should fail
+        with pytest.raises(RunStatusChangeError):
+>           current_runs_service.start_processing_subtask(
+                anon_identity, run_id=subtask_run.id, job_id=jobs.simple.id
+            )
+tests/test_services_subtasks.py:96: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_jobs/services/services.py:359: in start_processing_subtask
+    raise RunStatusChangeError(run, RunStatusEnum.RUNNING)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_jobs/services/errors.py:51: in __init__
+    description=_(
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f508a16a2d0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f5089bd6ad0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+----------------------------- Captured stderr call -----------------------------
+[2026-12-27 02:05:29,921] DEBUG in services: Run created
+[2026-12-27 02:05:29,927] INFO in tasks: Updating run 3d879ffb-50ba-49a0-b909-fe52083a354b with status RunStatusEnum.QUEUED and active subtasks: False
+[2026-12-27 02:05:29,934] DEBUG in tasks: Executing run 3d879ffb-50ba-49a0-b909-fe52083a354b with task mock_module.tasks.mock_task and args None
+[2026-12-27 02:05:29,940] ERROR in tasks: Run 3d879ffb-50ba-49a0-b909-fe52083a354b encountered an unexpected error: mock_task() got an unexpected keyword argument 'since'
+[2026-12-27 02:05:29,942] INFO in tasks: Updating run 3d879ffb-50ba-49a0-b909-fe52083a354b with status RunStatusEnum.RUNNING and active subtasks: False
+------------------------------ Captured log call -------------------------------
+DEBUG    invenio:services.py:293 Run created
+INFO     invenio:tasks.py:35 Updating run 3d879ffb-50ba-49a0-b909-fe52083a354b with status RunStatusEnum.QUEUED and active subtasks: False
+DEBUG    invenio:tasks.py:77 Executing run 3d879ffb-50ba-49a0-b909-fe52083a354b with task mock_module.tasks.mock_task and args None
+ERROR    invenio:tasks.py:132 Run 3d879ffb-50ba-49a0-b909-fe52083a354b encountered an unexpected error: mock_task() got an unexpected keyword argument 'since'
+INFO     invenio:tasks.py:35 Updating run 3d879ffb-50ba-49a0-b909-fe52083a354b with status RunStatusEnum.RUNNING and active subtasks: False
+____________________ test_finalize_subtask_nonexistent_run _____________________
+app = <Flask 'invenio'>
+db = <SQLAlchemy postgresql+psycopg2://invenio:***@localhost:5432/invenio>
+anon_identity = <AnonymousIdentity id="11" auth_type="None" provides={Need(method='system_role', value='any_user')}>
+jobs = namespace(interval=<invenio_jobs.services.results.JobItem object at 0x7f508989bb10>, crontab=<invenio_jobs.services.results.JobItem object at 0x7f508989b4d0>, simple=<invenio_jobs.services.results.JobItem object at 0x7f508989bed0>)
+    def test_finalize_subtask_nonexistent_run(app, db, anon_identity, jobs):
+        """Test finalizing a non-existent subtask."""
+        invalid_run_id = str(uuid.uuid4())
+        with pytest.raises(RunNotFoundError):
+>           current_runs_service.finalize_subtask(
+                anon_identity, run_id=invalid_run_id, job_id=jobs.simple.id, success=True
+            )
+tests/test_services_subtasks.py:307: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_jobs/services/services.py:383: in finalize_subtask
+    run = get_run(run_id=run_id, job_id=job_id)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_jobs/services/services.py:80: in get_run
+    raise RunNotFoundError(run_id, job_id=job_id)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_jobs/services/errors.py:33: in __init__
+    description = _("Run with ID %(id)s does not exist.", id=id)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f508a16e630>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f5089bd6ad0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+=============================== warnings summary ===============================
+tests/test_alembic.py::test_alembic
+tests/test_cli.py::test_jobs_cli
+tests/test_services_job_logs.py::test_job_logs_search_limits_to_max_docs
+tests/test_services_subtasks.py::test_create_subtask_run
+    self.init_app(app)
+tests/test_alembic.py::test_alembic
+    util.warn_deprecated(
+tests/test_alembic.py::test_alembic
+    current_date = datetime.utcnow()
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/invenio-jobs/original_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.11-final-0 _______________
+Name                                                                       Stmts   Miss  Cover   Missing
+invenio_jobs/__init__.py                                                       3      0   100%
+invenio_jobs/administration/__init__.py                                        0      0   100%
+invenio_jobs/administration/jobs.py                                           87     24    72%   104, 108-114, 118-123, 132-137, 211-214, 229-250
+invenio_jobs/administration/runs.py                                           46     25    46%   34-49, 53-60, 64-65, 69-70
+invenio_jobs/alembic/1f896f6990b8_update_jobs_module_table_names.py           20      5    75%   36-41
+invenio_jobs/alembic/371f4cbcb73d_create_invenio_jobs_branch.py               10      1    90%   23
+invenio_jobs/alembic/9732b5f7609a_change_datetime_types.py                    17      0   100%
+invenio_jobs/alembic/356496a01197_create_invenio_jobs_tables.py               17      2    88%   105-106
+invenio_jobs/alembic/1753948224_add_subtasks_columns_to_jobs_run.py           31      0   100%
+invenio_jobs/alembic/1757597048_add_run_args_column_to_jobs_job_table.py      12      0   100%
+invenio_jobs/alembic/1764848648_add_notification_emails_and_.py               12      0   100%
+invenio_jobs/alembic/1773910810_merge_invenio_jobs_heads.py                   10      0   100%
+invenio_jobs/api.py                                                            4      0   100%
+invenio_jobs/cli.py                                                          230     50    78%   42, 58-59, 74-75, 86-87, 94-95, 102-104, 184-185, 204-207, 217, 228-231, 261-264, 269-283, 329-330, 341-346, 363-365, 396, 417-423
+invenio_jobs/config.py                                                        32      0   100%
+invenio_jobs/errors.py                                                        11      3    73%   16-18
+invenio_jobs/ext.py                                                           57      1    98%   102
+invenio_jobs/jobs.py                                                          33      7    79%   61-63, 85, 98, 104-112
+invenio_jobs/logging/__init__.py                                               0      0   100%
+invenio_jobs/logging/celery_signals.py                                        22      8    64%   18-21, 34-41, 50
+invenio_jobs/logging/index_templates/__init__.py                               0      0   100%
+invenio_jobs/logging/index_templates/os-v1/__init__.py                         0      0   100%
+invenio_jobs/logging/index_templates/os-v2/__init__.py                         0      0   100%
+invenio_jobs/logging/jobs.py                                                  64      5    92%   95, 116-118, 122-123
+invenio_jobs/logging/tasks.py                                                  8      2    75%   15-16
+invenio_jobs/models.py                                                       145     17    88%   80, 88-96, 105-107, 205-206, 254-256
+invenio_jobs/proxies.py                                                       12      0   100%
+invenio_jobs/registry.py                                                      26      5    81%   19, 28-31
+invenio_jobs/resources/__init__.py                                             3      0   100%
+invenio_jobs/resources/config.py                                              57      0   100%
+invenio_jobs/resources/resources.py                                          126     26    79%   44-49, 54-59, 171-177, 189, 195-200, 206-213, 219-225, 233-239, 245-251, 276-283
+invenio_jobs/services/__init__.py                                              4      0   100%
+invenio_jobs/services/config.py                                               79      0   100%
+invenio_jobs/services/errors.py                                               22      6    73%   16-17, 34-40, 64
+invenio_jobs/services/links.py                                                22      0   100%
+invenio_jobs/services/permissions.py                                          25      0   100%
+invenio_jobs/services/results.py                                             100     21    79%   49-50, 79, 88-91, 105-119, 144-145, 163, 165-166
+invenio_jobs/services/scheduler.py                                            55     31    44%   27-28, 33-35, 55, 62, 66-67, 71-90, 95-102, 109-115
+invenio_jobs/services/schema.py                                              188     15    92%   50-55, 131, 214, 216, 226-227, 239, 252, 380, 415-416
+invenio_jobs/services/services.py                                            254     48    81%   50, 58-62, 89-91, 193-195, 199-234, 317, 426, 446, 487-501, 506-512, 517-527, 569, 580, 586-587
+invenio_jobs/services/ui_schema.py                                            19      0   100%
+invenio_jobs/tasks.py                                                         71     27    62%   26, 42-45, 50, 81, 85-102, 104-125, 130, 135, 150-156
+invenio_jobs/utils.py                                                         53     35    34%   19-30, 35-46, 54, 74-179
+invenio_jobs/views.py                                                         14      0   100%
+invenio_jobs/webpack.py                                                        2      0   100%
+TOTAL                                                                       2003    364    82%
+=========================== short test summary info ============================
+FAILED tests/resources/test_resources.py::test_simple_flow - AttributeError: 'MultidirDomain' object has no attribute 'split'
+when serializing dict item 'message'
+FAILED tests/resources/test_resources.py::test_jobs_delete - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_services_job_logs.py::test_job_logs_search_limits_to_max_docs - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_services_subtasks.py::test_create_subtask_run_invalid_parent - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_services_subtasks.py::test_start_processing_subtask_invalid_status - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_services_subtasks.py::test_finalize_subtask_nonexistent_run - AttributeError: 'MultidirDomain' object has no attribute 'split'
+============ 6 failed, 183 passed, 2 skipped, 6 warnings in 23.89s =============
+ Container docker_services_cli-redis-1 Stopping 
+ Container docker_services_cli-rabbitmq-1 Stopping 
+ Container docker_services_cli-opensearch-1 Stopping 
+ Container docker_services_cli-postgresql-1 Stopping 
+ Container docker_services_cli-redis-1 Stopped 
+ Container docker_services_cli-redis-1 Removing 
+ Container docker_services_cli-redis-1 Removed 
+ Container docker_services_cli-postgresql-1 Stopped 
+ Container docker_services_cli-postgresql-1 Removing 
+ Container docker_services_cli-postgresql-1 Removed 
+ Container docker_services_cli-opensearch-1 Stopped 
+ Container docker_services_cli-opensearch-1 Removing 
+ Container docker_services_cli-opensearch-1 Removed 
+ Container docker_services_cli-rabbitmq-1 Stopped 
+ Container docker_services_cli-rabbitmq-1 Removing 
+ Container docker_services_cli-rabbitmq-1 Removed 
+ Network docker_services_cli_default Removing 
+ Network docker_services_cli_default Removed 

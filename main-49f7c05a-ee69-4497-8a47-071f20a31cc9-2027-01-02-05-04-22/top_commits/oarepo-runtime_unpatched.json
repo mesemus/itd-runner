@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "543419e",
+    "message": "fix: setuptools were pinned for pkg_resources, this pin has been removed as there are vulnerabilities it it"
+  },
+  {
+    "hash": "2b1aa09",
+    "message": "[skip ci] Bump version to v9.0.0a3"
+  },
+  {
+    "hash": "e20d099",
+    "message": "fix: removed pkg_resources"
+  },
+  {
+    "hash": "f57abcc",
+    "message": "[skip ci] Bump version to v9.0.0a2"
+  },
+  {
+    "hash": "d9c11a5",
+    "message": "fix: extra fields dropped in post process"
+  },
+  {
+    "hash": "892ac2c",
+    "message": "dependencies update and test change reflecting upstream"
+  },
+  {
+    "hash": "be3f71a",
+    "message": "Bump version from 8.0.0 to 9.0.0a1"
+  },
+  {
+    "hash": "528443b",
+    "message": "Major version bump due to major bump in packages: pytest-oarepo"
+  },
+  {
+    "hash": "0674cbe",
+    "message": "fix: remove comment"
+  },
+  {
+    "hash": "1e8f432",
+    "message": "[skip ci] Bump version to v7.13.1"
+  },
+  {
+    "hash": "71bc4c6",
+    "message": "fix: preserve profiles in JSON linksets"
+  },
+  {
+    "hash": "40a14e1",
+    "message": "lint"
+  },
+  {
+    "hash": "ee3af70",
+    "message": "fix: Signpost constructor refuses mime with profiles, need to be split"
+  },
+  {
+    "hash": "3426ec8",
+    "message": "[skip ci] Bump version to v7.13.0"
+  },
+  {
+    "hash": "f8c4a88",
+    "message": "feat: conditional export"
+  },
+  {
+    "hash": "20db1aa",
+    "message": "feat: import resolver"
+  },
+  {
+    "hash": "032ade6",
+    "message": "Ability to mark export as streaming (not to be cached, read once)"
+  },
+  {
+    "hash": "0ea907b",
+    "message": "[skip ci] Bump version to v7.12.1"
+  },
+  {
+    "hash": "cff1fd4",
+    "message": "feat: better support for xml protocols"
+  },
+  {
+    "hash": "aef356d",
+    "message": "[skip ci] Bump version to v7.12.0"
+  },
+  {
+    "hash": "c4273bf",
+    "message": "feat: support for loading jsonl as a fixture"
+  },
+  {
+    "hash": "43754a5",
+    "message": "[skip ci] Bump version to v7.11.0"
+  },
+  {
+    "hash": "7289b63",
+    "message": "chore: datetime -> dt"
+  },
+  {
+    "hash": "5b489ec",
+    "message": "fix: setting indexer max items"
+  },
+  {
+    "hash": "fa8fcf5",
+    "message": "[skip ci] Bump version to v7.10.1"
+  },
+  {
+    "hash": "112ae8e",
+    "message": "fix: fixture interface"
+  },
+  {
+    "hash": "cd9a794",
+    "message": "[skip ci] Bump version to v7.10.0"
+  },
+  {
+    "hash": "4b9d695",
+    "message": "test coverage"
+  },
+  {
+    "hash": "906771b",
+    "message": "feat: adding fixture record to community"
+  },
+  {
+    "hash": "0c17c1b",
+    "message": "fix(review): fetch transfer does not gunzip data"
+  },
+  {
+    "hash": "653a5dd",
+    "message": "thread safe handling of pids"
+  },
+  {
+    "hash": "3068f4a",
+    "message": "Support for loading model record fixtures"
+  },
+  {
+    "hash": "d4f9a22",
+    "message": "[skip ci] Bump version to v7.9.2"
+  },
+  {
+    "hash": "1cc139f",
+    "message": "fix: typing of record_from_result try 2"
+  },
+  {
+    "hash": "739b2a3",
+    "message": "chore: formatting"
+  },
+  {
+    "hash": "c845f66",
+    "message": "[skip ci] Bump version to v7.9.1"
+  },
+  {
+    "hash": "1a9702e",
+    "message": "Revert \"`record_from_result` allows generic record type return value\""
+  },
+  {
+    "hash": "440f6cf",
+    "message": "docs: fix links"
+  },
+  {
+    "hash": "8569df4",
+    "message": "feat: update readme"
+  },
+  {
+    "hash": "1e1edab",
+    "message": "chore: lint"
+  },
+  {
+    "hash": "5b58ed3",
+    "message": "feat: resolve todo comments"
+  },
+  {
+    "hash": "31a19aa",
+    "message": "chore: license headers"
+  },
+  {
+    "hash": "48c0357",
+    "message": "feat: remove unused multilingual methods"
+  },
+  {
+    "hash": "aa12388",
+    "message": "docs: explain relation handling"
+  },
+  {
+    "hash": "7255798",
+    "message": "fix: lint"
+  },
+  {
+    "hash": "1504add",
+    "message": "fix: dont remove rest of the keys from relation"
+  },
+  {
+    "hash": "ec48ed6",
+    "message": "[skip ci] Bump version to v7.8.0"
+  },
+  {
+    "hash": "1bae250",
+    "message": "`record_from_result` allows generic record type return value"
+  },
+  {
+    "hash": "dae82b3",
+    "message": "[skip ci] Bump version to v7.7.1"
+  },
+  {
+    "hash": "bbf46df",
+    "message": "lint"
+  }
+]

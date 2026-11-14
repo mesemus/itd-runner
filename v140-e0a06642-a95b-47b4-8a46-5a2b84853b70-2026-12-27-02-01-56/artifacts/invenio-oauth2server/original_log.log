@@ -1,0 +1,1884 @@
+extracting messages from invenio_oauth2server/__init__.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/admin.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/cli.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/config.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/decorators.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/errors.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/ext.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/forms.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/models.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/provider.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/proxies.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/scopes.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/utils.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/validators.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/alembic/12a88921ada2_create_oauth2server_tables.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/alembic/3d7f57a61d67_change_expires_at_type.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/alembic/4e57407b8e4a_add_on_delete_cascade.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/alembic/aa546f2a8d2f_create_oauth2server_branch.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/invenio_oauth2server/authorize.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/invenio_oauth2server/base.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/invenio_oauth2server/errors.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/invenio_oauth2server/settings/_macros.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/invenio_oauth2server/settings/base.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/invenio_oauth2server/settings/client_new.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/invenio_oauth2server/settings/helpers.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/invenio_oauth2server/settings/index.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/invenio_oauth2server/settings/token_new.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/invenio_oauth2server/settings/token_permission_view.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/invenio_oauth2server/settings/token_view.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/authorize.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/base.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/errors.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/_macros.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/base.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_new.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/helpers.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/index.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_new.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_permission_view.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_view.html (encoding="utf-8")
+extracting messages from invenio_oauth2server/theme/semantic/form_styling.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/views/__init__.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/views/server.py (encoding="utf-8")
+extracting messages from invenio_oauth2server/views/settings.py (encoding="utf-8")
+writing PO template file to /dev/null
+ Image postgres:18 Pulling 
+ 95e67d9a68c4 Pulling fs layer 0B
+ cbdfa47d949d Pulling fs layer 0B
+ df96906c2f7d Pulling fs layer 0B
+ b6c4ca832db2 Pulling fs layer 0B
+ 387ca713888d Pulling fs layer 0B
+ 873803346d99 Pulling fs layer 0B
+ 88fd012a6f18 Pulling fs layer 0B
+ 1722ddc50835 Pulling fs layer 0B
+ 9c1f5d46005a Pulling fs layer 0B
+ 88d96af4dbb1 Pulling fs layer 0B
+ a71e8e796aa0 Pulling fs layer 0B
+ ada86e5bad4b Pulling fs layer 0B
+ cbdfa47d949d Downloading 1.049MB
+ 387ca713888d Download complete 0B
+ 88fd012a6f18 Download complete 0B
+ a71e8e796aa0 Downloading 2.097MB
+ cbdfa47d949d Download complete 0B
+ b6c4ca832db2 Download complete 0B
+ df96906c2f7d Download complete 0B
+ 95e67d9a68c4 Downloading 13.63MB
+ 9c1f5d46005a Download complete 0B
+ 88d96af4dbb1 Download complete 0B
+ 1722ddc50835 Download complete 0B
+ a71e8e796aa0 Download complete 0B
+ ada86e5bad4b Downloading 25.17MB
+ 95e67d9a68c4 Download complete 0B
+ 873803346d99 Download complete 0B
+ 95e67d9a68c4 Extracting 1B
+ ada86e5bad4b Downloading 44.04MB
+ 95e67d9a68c4 Extracting 1B
+ 6bfeadd4b680 Download complete 0B
+ 2421cef28c0d Download complete 0B
+ ada86e5bad4b Downloading 67.11MB
+ 95e67d9a68c4 Extracting 1B
+ ada86e5bad4b Downloading 93.32MB
+ 95e67d9a68c4 Extracting 1B
+ ada86e5bad4b Downloading 121.4MB
+ 95e67d9a68c4 Extracting 1B
+ ada86e5bad4b Downloading 121.4MB
+ 95e67d9a68c4 Extracting 1B
+ ada86e5bad4b Downloading 121.4MB
+ 95e67d9a68c4 Extracting 1B
+ ada86e5bad4b Downloading 121.4MB
+ ada86e5bad4b Download complete 0B
+ 95e67d9a68c4 Pull complete 0B
+ 88d96af4dbb1 Pull complete 0B
+ a71e8e796aa0 Pull complete 0B
+ 88fd012a6f18 Pull complete 0B
+ cbdfa47d949d Extracting 1B
+ cbdfa47d949d Pull complete 0B
+ 387ca713888d Pull complete 0B
+ 9c1f5d46005a Pull complete 0B
+ 873803346d99 Pull complete 0B
+ ada86e5bad4b Extracting 1B
+ ada86e5bad4b Extracting 1B
+ ada86e5bad4b Extracting 1B
+ ada86e5bad4b Extracting 1B
+ ada86e5bad4b Extracting 1B
+ ada86e5bad4b Extracting 1B
+ ada86e5bad4b Extracting 1B
+ ada86e5bad4b Extracting 1B
+ ada86e5bad4b Extracting 1B
+ ada86e5bad4b Extracting 1B
+ ada86e5bad4b Extracting 1B
+ ada86e5bad4b Extracting 2B
+ ada86e5bad4b Extracting 2B
+ ada86e5bad4b Extracting 2B
+ b6c4ca832db2 Pull complete 0B
+ df96906c2f7d Pull complete 0B
+ 1722ddc50835 Pull complete 0B
+ ada86e5bad4b Pull complete 0B
+ Image postgres:18 Pulled 
+ Network docker_services_cli_default Creating 
+ Network docker_services_cli_default Created 
+ Container docker_services_cli-postgresql-1 Creating 
+ Container docker_services_cli-postgresql-1 Created 
+ Container docker_services_cli-postgresql-1 Starting 
+ Container docker_services_cli-postgresql-1 Started 
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original
+configfile: pyproject.toml
+testpaths: tests, invenio_oauth2server
+plugins: isort-4.0.0, invenio-4.1.1, black-0.6.0, cov-7.1.0, platformdirs-4.16.0, pycodestyle-2.5.0, github-actions-annotate-failures-0.4.3, pydocstyle-2.4.0, flask-1.3.0
+collected 155 items
+::warning file=workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/flask_admin/contrib/__init__.py,line=2::pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+::warning file=workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/flask_admin/contrib/__init__.py,line=2::Deprecated call to `pkg_resources.declare_namespace('flask_admin.contrib')`.%0AImplementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+::warning file=workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/pkg_resources/__init__.py,line=2560::Deprecated call to `pkg_resources.declare_namespace('flask_admin')`.%0AImplementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+
+tests/conftest.py ...                                                    [  1%]
+tests/helpers.py ...                                                     [  3%]
+tests/test_admin.py ..::error file=workdir/tests/invenio-oauth2server/original/tests/test_admin.py,line=70::test_admin%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::warning file=workdir/tests/invenio-oauth2server/original/invenio_oauth2server/ext.py,line=327::You are overriding the default OAuthlib "URL encoded" set of valid characters. Make sure that the characters defined in oauthlib.common.urlencoded are indeed limitting your needs.
+                                                  [  5%]
+tests/test_alembic.py ...::warning file=workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/alembic/config.py,line=572::No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+::warning file=workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/alembic/ddl/postgresql.py,line=193::autoincrement and existing_autoincrement only make sense for MySQL
+::warning file=workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/invenio_accounts/alembic/9848d0149abd_create_accounts_tables.py,line=100::The from_engine() method on Inspector is deprecated and will be removed in a future release.  Please use the sqlalchemy.inspect() function on an Engine or Connection in order to acquire an Inspector. (deprecated since: 1.4)
+::warning file=workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/invenio_accounts/alembic/9848d0149abd_create_accounts_tables.py,line=100::The from_engine() method on Inspector is deprecated and will be removed in a future release.  Please use the sqlalchemy.inspect() function on an Engine or Connection in order to acquire an Inspector. (deprecated since: 1.4)
+                                                [  7%]
+tests/test_cli.py ...                                                    [  9%]
+tests/test_decorators.py ...........::warning file=workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/jwt/api_jwt.py,line=149::The HMAC key is 9 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+::warning file=workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/jwt/api_jwt.py,line=370::The HMAC key is 9 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+                                     [ 16%]
+tests/test_invenio_oauth2server.py ......                                [ 20%]
+tests/test_models.py ...::warning file=workdir/tests/invenio-oauth2server/original/invenio_oauth2server/ext.py,line=327::You are overriding the default OAuthlib "URL encoded" set of valid characters. Make sure that the characters defined in oauthlib.common.urlencoded are indeed limitting your needs.
+::warning file=workdir/tests/invenio-oauth2server/original/tests/test_models.py,line=29::Object of type <Client> not in session, add operation along 'User.oauth2clients' will not proceed
+.::warning file=workdir/tests/invenio-oauth2server/original/tests/conftest.py,line=266::Object of type <Client> not in session, add operation along 'User.oauth2clients' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+::warning file=workdir/tests/invenio-oauth2server/original/tests/test_models.py,line=75::Object of type <Token> not in session, add operation along 'User.oauth2tokens' will not proceed
+......                                          [ 27%]
+tests/test_provider.py ...::error file=workdir/tests/invenio-oauth2server/original/tests/test_provider.py,line=60::test_invalid_authorize_requests%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-oauth2server/original/tests/test_provider.py,line=183::test_refresh_flow%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-oauth2server/original/tests/test_provider.py,line=354::test_implicit_flow%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F.::error file=workdir/tests/invenio-oauth2server/original/tests/test_provider.py,line=502::test_auth_flow_denied%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F.............::warning file=workdir/tests/invenio-oauth2server/original/invenio_oauth2server/ext.py,line=327::You are overriding the default OAuthlib "URL encoded" set of valid characters. Make sure that the characters defined in oauthlib.common.urlencoded are indeed limitting your needs.
+::error file=workdir/tests/invenio-oauth2server/original/tests/test_provider.py,line=631::test_settings_index%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::warning file=workdir/tests/invenio-oauth2server/original/invenio_oauth2server/ext.py,line=327::You are overriding the default OAuthlib "URL encoded" set of valid characters. Make sure that the characters defined in oauthlib.common.urlencoded are indeed limitting your needs.
+.::error file=workdir/tests/invenio-oauth2server/original/tests/test_provider.py,line=753::test_expired_refresh_flow%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-oauth2server/original/tests/test_provider.py,line=856::test_not_allowed_public_refresh_flow%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F..                       [ 44%]
+tests/test_server.py ...                                                 [ 46%]
+tests/test_settings.py ..::error file=workdir/tests/invenio-oauth2server/original/tests/test_settings.py,line=28::test_personal_token_management%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-oauth2server/original/tests/test_settings.py,line=95::test_authorized_app_revocation%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::warning file=workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/flask_security/datastore.py,line=208::get_user method is deprecated, user get_user_by_email/get_user_by_id
+::warning file=workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/flask_security/datastore.py,line=220::Object of type <Client> not in session, add operation along 'User.oauth2clients' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+::error file=workdir/tests/invenio-oauth2server/original/tests/test_settings.py,line=127::test_client_management%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F                                             [ 49%]
+tests/test_utils.py ...                                                  [ 51%]
+tests/test_validators.py .........                                       [ 57%]
+invenio_oauth2server/__init__.py ...                                     [ 59%]
+invenio_oauth2server/admin.py ...                                        [ 61%]
+invenio_oauth2server/alembic/12a88921ada2_create_oauth2server_tables.py . [ 61%]
+..                                                                       [ 63%]
+invenio_oauth2server/alembic/3d7f57a61d67_change_expires_at_type.py ...  [ 65%]
+invenio_oauth2server/alembic/4e57407b8e4a_add_on_delete_cascade.py ...   [ 67%]
+invenio_oauth2server/alembic/aa546f2a8d2f_create_oauth2server_branch.py . [ 67%]
+..                                                                       [ 69%]
+invenio_oauth2server/cli.py ...                                          [ 70%]
+invenio_oauth2server/config.py ...                                       [ 72%]
+invenio_oauth2server/decorators.py ...                                   [ 74%]
+invenio_oauth2server/errors.py ...                                       [ 76%]
+invenio_oauth2server/ext.py ...                                          [ 78%]
+invenio_oauth2server/forms.py ...                                        [ 80%]
+invenio_oauth2server/models.py ...                                       [ 82%]
+invenio_oauth2server/provider.py ...                                     [ 84%]
+invenio_oauth2server/proxies.py ...                                      [ 86%]
+invenio_oauth2server/scopes.py ...                                       [ 88%]
+invenio_oauth2server/theme/semantic/form_styling.py ...                  [ 90%]
+invenio_oauth2server/utils.py ...                                        [ 92%]
+invenio_oauth2server/validators.py ...                                   [ 94%]
+invenio_oauth2server/views/__init__.py ...                               [ 96%]
+invenio_oauth2server/views/server.py ...                                 [ 98%]
+invenio_oauth2server/views/settings.py ...                               [100%]
+
+=================================== FAILURES ===================================
+__________________________________ test_admin __________________________________
+
+models_fixture = <Flask 'testapp'>
+
+    def test_admin(models_fixture):
+        """Test flask-admin interface."""
+        app = models_fixture
+        InvenioOAuth2Server(app)
+    
+        assert isinstance(oauth2server_tokens_adminview, dict)
+        assert isinstance(oauth2server_clients_adminview, dict)
+    
+        assert "view_class" in oauth2server_tokens_adminview
+        assert "view_class" in oauth2server_clients_adminview
+    
+        admin = Admin(app, name="Test")
+    
+        clients_view = oauth2server_clients_adminview.pop("view_class")
+        clients_model, clients_session = oauth2server_clients_adminview.pop("args")
+        clients_kwargs = oauth2server_clients_adminview.pop("kwargs")
+        tokens_view = oauth2server_tokens_adminview.pop("view_class")
+        tokens_model, tokens_session = oauth2server_tokens_adminview.pop("args")
+        tokens_kwargs = oauth2server_tokens_adminview.pop("kwargs")
+        admin.add_view(clients_view(clients_model, db.session, **clients_kwargs))
+        admin.add_view(tokens_view(tokens_model, db.session, **tokens_kwargs))
+    
+        menu_items = {str(item.name): item for item in admin.menu()}
+        assert "User Management" in menu_items
+        assert menu_items["User Management"].is_category()
+    
+        submenu_items = {
+            str(item.name): item for item in menu_items["User Management"].get_children()
+        }
+        assert "OAuth Applications" in submenu_items
+        assert "OAuth Application Tokens" in submenu_items
+    
+        with app.test_request_context():
+            token_request_url = url_for("token.index_view")
+            client_request_url = url_for("client.index_view")
+            client_view_url = url_for(
+                "invenio_oauth2server_settings.client_view", client_id="client_test_u1c1"
+            )
+            client_reset_url = url_for(
+                "invenio_oauth2server_settings.client_reset", client_id="client_test_u1c1"
+            )
+            token_view_url = url_for(
+                "invenio_oauth2server_settings.token_view", token_id="1"
+            )
+            token_revoke_url = url_for(
+                "invenio_oauth2server_settings.token_revoke", token_id="1"
+            )
+    
+        with app.app_context():
+            with app.test_client() as client:
+                res = client.get(token_request_url, follow_redirects=True)
+                assert res.status_code == 200
+                res = client.get(client_request_url, follow_redirects=True)
+                assert res.status_code == 200
+>               res = client.get(client_view_url, follow_redirects=True)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_admin.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1154: in open
+    response = self.resolve_redirect(response, buffered=buffered)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1060: in resolve_redirect
+    return self.open(builder, buffered=buffered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/middleware/dispatcher.py:81: in __call__
+    return app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_security/decorators.py:172: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_accounts/views/settings.py:25: in login
+    return base_login(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_security/decorators.py:172: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_security/views.py:72: in login
+    return _security.render_template(
+.venv/lib/python3.14/site-packages/flask_security/core.py:559: in render_template
+    return render_template(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+.venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+.venv/lib/python3.14/site-packages/invenio_accounts/templates/invenio_accounts/login_user.html:8: in top-level template code
+    {% from "invenio_accounts/_macros.html" import render_field, form_errors %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_accounts/templates/invenio_accounts/base_cover.html:5: in top-level template code
+    {%- extends config.ACCOUNTS_BASE_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_accounts/templates/invenio_accounts/base.html:11: in top-level template code
+    {%- block page_body %}{%- endblock page_body %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_accounts/templates/invenio_accounts/base_cover.html:8: in block 'page_body'
+    {%- block panel %}{%- endblock panel %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_accounts/templates/invenio_accounts/login_user.html:14: in block 'panel'
+    {%- block form_header %}
+.venv/lib/python3.14/site-packages/invenio_accounts/templates/invenio_accounts/login_user.html:15: in block 'form_header'
+    <h3 class="text-center panel-free-title">{{_('Log in to account') }}</h3>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6d21d9450>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc6d29c6650>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_______________________ test_invalid_authorize_requests ________________________
+
+provider_fixture = <Flask 'testapp'>
+
+    def test_invalid_authorize_requests(provider_fixture):
+        app = provider_fixture
+        # First login on provider site
+        with app.test_request_context():
+            redirect_uri = url_for("oauth2test.authorized", _external=True)
+    
+            with app.test_client() as client:
+                login(client)
+    
+                for client_id in ["dev", "confidential"]:
+                    scope = "test:scope"
+                    response_type = "code"
+    
+                    error_url = url_for("invenio_oauth2server.errors")
+    
+                    # Valid request authorize request
+>                   r = client.get(
+                        url_for("invenio_oauth2server.authorize"),
+                        data={
+                            "redirect_uri": redirect_uri,
+                            "scope": scope,
+                            "response_type": response_type,
+                            "client_id": client_id,
+                        },
+                    )
+
+tests/test_provider.py:60: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/middleware/dispatcher.py:81: in __call__
+    return app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_login/utils.py:290: in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/server.py:41: in decorated
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_oauthlib/provider/oauth2.py:454: in decorated
+    rv = f(*args, **kwargs)
+         ^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/server.py:75: in authorize
+    return render_template(
+.venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+.venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_oauth2server/templates/invenio_oauth2server/authorize.html:9: in top-level template code
+    {%- import "invenio_oauth2server/settings/helpers.html" as helpers with context %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/base.html:11: in top-level template code
+    {%- block page_body %}{%- endblock page_body %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/authorize.html:15: in block 'page_body'
+    {{ helpers.panel_start(_('Authorize application'), icon='fa fa-shield fa-fw') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6ccfae5d0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc6ccf48770>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+______________________________ test_refresh_flow _______________________________
+
+provider_fixture = <Flask 'testapp'>
+
+    def test_refresh_flow(provider_fixture):
+        app = provider_fixture
+        with app.test_request_context():
+            base_url = "https://{0}".format(app.config["SERVER_NAME"])
+            redirect_uri = url_for("oauth2test.authorized", _external=True)
+    
+            with app.test_client() as client:
+                # First login on provider site
+                login(client)
+    
+                data = dict(
+                    redirect_uri=redirect_uri,
+                    scope="test:scope",
+                    response_type="code",
+                    client_id="confidential",
+                    state="mystate",
+                )
+    
+>               r = client.get(url_for("invenio_oauth2server.authorize", **data))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_provider.py:183: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/middleware/dispatcher.py:81: in __call__
+    return app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_login/utils.py:290: in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/server.py:41: in decorated
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_oauthlib/provider/oauth2.py:454: in decorated
+    rv = f(*args, **kwargs)
+         ^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/server.py:75: in authorize
+    return render_template(
+.venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+.venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_oauth2server/templates/invenio_oauth2server/authorize.html:9: in top-level template code
+    {%- import "invenio_oauth2server/settings/helpers.html" as helpers with context %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/base.html:11: in top-level template code
+    {%- block page_body %}{%- endblock page_body %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/authorize.html:15: in block 'page_body'
+    {{ helpers.panel_start(_('Authorize application'), icon='fa fa-shield fa-fw') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6d12091f0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc6d17463f0>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+______________________________ test_implicit_flow ______________________________
+
+provider_fixture = <Flask 'testapp'>
+
+    def test_implicit_flow(provider_fixture):
+        app = provider_fixture
+        with app.test_request_context():
+            redirect_uri = url_for("oauth2test.authorized", _external=True)
+    
+            with app.test_client() as client:
+                # First login on provider site
+                login(client)
+    
+                for client_id in ["dev", "confidential"]:
+                    data = dict(
+                        redirect_uri=redirect_uri,
+                        response_type="token",  # For implicit grant type
+                        client_id=client_id,
+                        scope="test:scope",
+                        state="teststate",
+                    )
+    
+                    # Authorize page
+>                   r = client.get(
+                        url_for("invenio_oauth2server.authorize", **data),
+                        follow_redirects=True,
+                    )
+
+tests/test_provider.py:354: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/middleware/dispatcher.py:81: in __call__
+    return app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_login/utils.py:290: in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/server.py:41: in decorated
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_oauthlib/provider/oauth2.py:454: in decorated
+    rv = f(*args, **kwargs)
+         ^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/server.py:75: in authorize
+    return render_template(
+.venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+.venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_oauth2server/templates/invenio_oauth2server/authorize.html:9: in top-level template code
+    {%- import "invenio_oauth2server/settings/helpers.html" as helpers with context %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/base.html:11: in top-level template code
+    {%- block page_body %}{%- endblock page_body %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/authorize.html:15: in block 'page_body'
+    {{ helpers.panel_start(_('Authorize application'), icon='fa fa-shield fa-fw') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6d1547e90>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc6d1c3c510>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+____________________________ test_auth_flow_denied _____________________________
+
+provider_fixture = <Flask 'testapp'>
+
+    def test_auth_flow_denied(provider_fixture):
+        app = provider_fixture
+        with app.test_request_context():
+            redirect_uri = url_for("oauth2test.authorized", _external=True)
+            with app.test_client() as client:
+                # First login on provider site
+                login(client)
+    
+                r = client.get(url_for("oauth2test.login"))
+                assert r.status_code == 302
+                next_url, data = parse_redirect(r.location)
+    
+                # Authorize page
+>               r = client.get(next_url, query_string=data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_provider.py:502: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/middleware/dispatcher.py:81: in __call__
+    return app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_login/utils.py:290: in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/server.py:41: in decorated
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_oauthlib/provider/oauth2.py:454: in decorated
+    rv = f(*args, **kwargs)
+         ^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/server.py:75: in authorize
+    return render_template(
+.venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+.venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_oauth2server/templates/invenio_oauth2server/authorize.html:9: in top-level template code
+    {%- import "invenio_oauth2server/settings/helpers.html" as helpers with context %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/base.html:11: in top-level template code
+    {%- block page_body %}{%- endblock page_body %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/authorize.html:15: in block 'page_body'
+    {{ helpers.panel_start(_('Authorize application'), icon='fa fa-shield fa-fw') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6ccc3b8f0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc6ccbc1940>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_____________________________ test_settings_index ______________________________
+
+provider_fixture = <Flask 'testapp'>
+
+    def test_settings_index(provider_fixture):
+        app = provider_fixture
+        with app.test_request_context():
+            with app.test_client() as client:
+                # Create a remote account (linked account)
+>               client.get(
+                    url_for("invenio_oauth2server_settings.index"),
+                    follow_redirects=True,
+                )
+
+tests/test_provider.py:631: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1154: in open
+    response = self.resolve_redirect(response, buffered=buffered)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1060: in resolve_redirect
+    return self.open(builder, buffered=buffered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/middleware/dispatcher.py:81: in __call__
+    return app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_security/decorators.py:172: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_accounts/views/settings.py:25: in login
+    return base_login(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_security/decorators.py:172: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_security/views.py:72: in login
+    return _security.render_template(
+.venv/lib/python3.14/site-packages/flask_security/core.py:559: in render_template
+    return render_template(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+.venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+.venv/lib/python3.14/site-packages/invenio_accounts/templates/invenio_accounts/login_user.html:8: in top-level template code
+    {% from "invenio_accounts/_macros.html" import render_field, form_errors %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_accounts/templates/invenio_accounts/base_cover.html:5: in top-level template code
+    {%- extends config.ACCOUNTS_BASE_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_accounts/templates/invenio_accounts/base.html:11: in top-level template code
+    {%- block page_body %}{%- endblock page_body %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_accounts/templates/invenio_accounts/base_cover.html:8: in block 'page_body'
+    {%- block panel %}{%- endblock panel %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_accounts/templates/invenio_accounts/login_user.html:14: in block 'panel'
+    {%- block form_header %}
+.venv/lib/python3.14/site-packages/invenio_accounts/templates/invenio_accounts/login_user.html:15: in block 'form_header'
+    <h3 class="text-center panel-free-title">{{_('Log in to account') }}</h3>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6cc7c1910>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc6cc9ff5c0>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+__________________________ test_expired_refresh_flow ___________________________
+
+provider_fixture = <Flask 'testapp'>
+
+    def test_expired_refresh_flow(provider_fixture):
+        """Test refresh flow with an expired token."""
+        app = provider_fixture
+        # First login on provider site
+        with app.test_request_context():
+            with app.test_client() as client:
+                login(client)
+    
+                data = dict(
+                    redirect_uri=url_for("oauth2test.authorized", _external=True),
+                    scope="test:scope",
+                    response_type="code",
+                    client_id="confidential",
+                    state="mystate",
+                )
+    
+>               r = client.get(url_for("invenio_oauth2server.authorize", **data))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_provider.py:753: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/middleware/dispatcher.py:81: in __call__
+    return app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_login/utils.py:290: in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/server.py:41: in decorated
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_oauthlib/provider/oauth2.py:454: in decorated
+    rv = f(*args, **kwargs)
+         ^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/server.py:75: in authorize
+    return render_template(
+.venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+.venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_oauth2server/templates/invenio_oauth2server/authorize.html:9: in top-level template code
+    {%- import "invenio_oauth2server/settings/helpers.html" as helpers with context %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/base.html:11: in top-level template code
+    {%- block page_body %}{%- endblock page_body %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/authorize.html:15: in block 'page_body'
+    {{ helpers.panel_start(_('Authorize application'), icon='fa fa-shield fa-fw') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6ccbad730>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc6cc8069e0>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_____________________ test_not_allowed_public_refresh_flow _____________________
+
+provider_fixture = <Flask 'testapp'>
+
+    def test_not_allowed_public_refresh_flow(provider_fixture):
+        """Public token should not allow refreshing."""
+        app = provider_fixture
+        # First login on provider site
+        with app.test_request_context():
+            with app.test_client() as client:
+                login(client)
+    
+                data = dict(
+                    redirect_uri=url_for("oauth2test.authorized", _external=True),
+                    scope="test:scope",
+                    response_type="code",
+                    client_id="dev",
+                    state="mystate",
+                )
+    
+>               r = client.get(url_for("invenio_oauth2server.authorize", **data))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_provider.py:856: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/middleware/dispatcher.py:81: in __call__
+    return app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_login/utils.py:290: in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/server.py:41: in decorated
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_oauthlib/provider/oauth2.py:454: in decorated
+    rv = f(*args, **kwargs)
+         ^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/server.py:75: in authorize
+    return render_template(
+.venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+.venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_oauth2server/templates/invenio_oauth2server/authorize.html:9: in top-level template code
+    {%- import "invenio_oauth2server/settings/helpers.html" as helpers with context %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/base.html:11: in top-level template code
+    {%- block page_body %}{%- endblock page_body %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/authorize.html:15: in block 'page_body'
+    {{ helpers.panel_start(_('Authorize application'), icon='fa fa-shield fa-fw') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6cc647590>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc6cc806650>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+________________________ test_personal_token_management ________________________
+
+settings_fixture = <Flask 'testapp'>
+
+    def test_personal_token_management(settings_fixture):
+        """Test managing personal tokens through the views."""
+        app = settings_fixture
+        with app.test_request_context():
+            with app.test_client() as client:
+                login(client)
+    
+                # Non-existing token should return 404
+                resp = client.get(
+                    url_for("invenio_oauth2server_settings.token_view", token_id=1000)
+                )
+                resp.status_code == 404
+    
+                # Get the new token form
+>               resp = client.get(url_for("invenio_oauth2server_settings.token_new"))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_settings.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/middleware/dispatcher.py:81: in __call__
+    return app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_login/utils.py:290: in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/settings.py:200: in token_new
+    return render_template(
+.venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+.venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_oauth2server/templates/invenio_oauth2server/settings/token_new.html:10: in top-level template code
+    {%- from "invenio_oauth2server/settings/_macros.html" import render_field with context %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:9: in top-level template code
+    {%- import "invenio_oauth2server/settings/helpers.html" as helpers with context %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/settings/base.html:5: in top-level template code
+    {%- extends "invenio_oauth2server/base.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/base.html:11: in top-level template code
+    {%- block page_body %}{%- endblock page_body %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/settings/base.html:8: in block 'page_body'
+    {%- block settings_content %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/settings/token_new.html:13: in block 'settings_content'
+    {{ helpers.panel_start(
+.venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6ccc5b290>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc6d1c3ce90>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+________________________ test_authorized_app_revocation ________________________
+
+developer_app_fixture = <Flask 'testapp'>
+
+    def test_authorized_app_revocation(developer_app_fixture):
+        """Test managing authorized application tokens through the views."""
+        app = developer_app_fixture
+        with app.test_request_context():
+            with app.test_client() as client:
+                login(client)
+    
+                # Check that there is a single token for the authorized application
+                assert Token.query.count() == 1
+    
+                # Check that the authorized application is visible on index view
+>               resp = client.get(url_for("invenio_oauth2server_settings.index"))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_settings.py:95: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/middleware/dispatcher.py:81: in __call__
+    return app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_login/utils.py:290: in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/settings.py:118: in index
+    return render_template(
+.venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+.venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:9: in top-level template code
+    {%- import "invenio_oauth2server/settings/helpers.html" as helpers with context %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/settings/base.html:5: in top-level template code
+    {%- extends "invenio_oauth2server/base.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/base.html:11: in top-level template code
+    {%- block page_body %}{%- endblock page_body %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/settings/base.html:8: in block 'page_body'
+    {%- block settings_content %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:12: in block 'settings_content'
+    {{helpers.panel_start(
+.venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6d1462390>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc6cc2a2ea0>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+____________________________ test_client_management ____________________________
+
+settings_fixture = <Flask 'testapp'>
+
+    def test_client_management(settings_fixture):
+        """Test managing clients through the views."""
+        app = settings_fixture
+        with app.test_request_context():
+            with app.test_client() as client:
+                login(client)
+    
+                # Non-existing client should return 404
+                resp = client.get(
+                    url_for("invenio_oauth2server_settings.client_view", client_id=1000)
+                )
+                assert resp.status_code == 404
+    
+                # Create a new client
+>               resp = client.post(
+                    url_for("invenio_oauth2server_settings.client_new"),
+                    data=dict(
+                        name="Test_Client",
+                        description="Test description for Test_Client.",
+                        website="http://inveniosoftware.org/",
+                        redirect_uris=url_for(
+                            "invenio_oauth2server_settings.index", _external=True
+                        ),
+                        is_confditential=1,
+                    ),
+                    follow_redirects=True,
+                )
+
+tests/test_settings.py:127: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1154: in open
+    response = self.resolve_redirect(response, buffered=buffered)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1060: in resolve_redirect
+    return self.open(builder, buffered=buffered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/middleware/dispatcher.py:81: in __call__
+    return app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_login/utils.py:290: in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/settings.py:47: in decorated
+    return f(client, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/views/settings.py:161: in client_view
+    return render_template(
+.venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+.venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:10: in top-level template code
+    {%- from "invenio_oauth2server/settings/_macros.html" import render_field with context %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:9: in top-level template code
+    {%- import "invenio_oauth2server/settings/helpers.html" as helpers with context %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/settings/base.html:5: in top-level template code
+    {%- extends "invenio_oauth2server/base.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/base.html:11: in top-level template code
+    {%- block page_body %}{%- endblock page_body %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/settings/base.html:8: in block 'page_body'
+    {%- block settings_content %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:13: in block 'settings_content'
+    {{ helpers.panel_start(_('Application / %(client_name)s',
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6cd1b3b30>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc6cc6b6060>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/flask_admin/contrib/__init__.py:2
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/flask_admin/contrib/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+    __import__('pkg_resources').declare_namespace(__name__)
+
+.venv/lib/python3.14/site-packages/flask_admin/contrib/__init__.py:2
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/flask_admin/contrib/__init__.py:2: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('flask_admin.contrib')`.
+  Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+    __import__('pkg_resources').declare_namespace(__name__)
+
+.venv/lib/python3.14/site-packages/pkg_resources/__init__.py:2560
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/pkg_resources/__init__.py:2560: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('flask_admin')`.
+  Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+    declare_namespace(parent)
+
+tests/test_admin.py::test_admin
+tests/test_models.py::test_empty_redirect_uri_and_scope
+tests/test_provider.py::test_oauthlib_monkeypatch
+tests/test_provider.py::test_settings_index
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original/invenio_oauth2server/ext.py:327: RuntimeWarning: You are overriding the default OAuthlib "URL encoded" set of valid characters. Make sure that the characters defined in oauthlib.common.urlencoded are indeed limitting your needs.
+    warnings.warn(
+
+tests/test_alembic.py::test_alembic
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/alembic/config.py:572: DeprecationWarning: No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+    util.warn_deprecated(
+
+tests/test_alembic.py::test_alembic
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/alembic/ddl/postgresql.py:193: UserWarning: autoincrement and existing_autoincrement only make sense for MySQL
+    super().alter_column(
+
+tests/test_alembic.py::test_alembic
+tests/test_alembic.py::test_alembic
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/invenio_accounts/alembic/9848d0149abd_create_accounts_tables.py:100: SADeprecationWarning: The from_engine() method on Inspector is deprecated and will be removed in a future release.  Please use the sqlalchemy.inspect() function on an Engine or Connection in order to acquire an Inspector. (deprecated since: 1.4)
+    insp = Inspector.from_engine(ctx.connection.engine)
+
+tests/test_decorators.py::test_jwt_client
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/jwt/api_jwt.py:149: InsecureKeyLengthWarning: The HMAC key is 9 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+    return self._jws.encode(
+
+tests/test_decorators.py::test_jwt_client
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/jwt/api_jwt.py:370: InsecureKeyLengthWarning: The HMAC key is 9 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+    decoded = self.decode_complete(
+
+tests/test_models.py::test_empty_redirect_uri_and_scope
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original/tests/test_models.py:29: SAWarning: Object of type <Client> not in session, add operation along 'User.oauth2clients' will not proceed
+    with db.session.begin_nested():
+
+tests/test_models.py::test_token_scopes
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original/tests/conftest.py:266: SAWarning: Object of type <Client> not in session, add operation along 'User.oauth2clients' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+    app.test_user = lambda: db.session.get(User, test_user_id)
+
+tests/test_models.py::test_token_scopes
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original/tests/test_models.py:75: SAWarning: Object of type <Token> not in session, add operation along 'User.oauth2tokens' will not proceed
+    with db.session.begin_nested():
+
+tests/test_settings.py::test_authorized_app_revocation
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/flask_security/datastore.py:208: DeprecationWarning: get_user method is deprecated, user get_user_by_email/get_user_by_id
+    warnings.warn(
+
+tests/test_settings.py::test_authorized_app_revocation
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oauth2server/original/.venv/lib/python3.14/site-packages/flask_security/datastore.py:220: SAWarning: Object of type <Client> not in session, add operation along 'User.oauth2clients' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+    rv = self.user_model.query.filter(query).first()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/invenio-oauth2server/original_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.11-final-0 _______________
+
+Name                                                                      Stmts   Miss  Cover   Missing
+-------------------------------------------------------------------------------------------------------
+invenio_oauth2server/__init__.py                                              5      0   100%
+invenio_oauth2server/admin.py                                                23      0   100%
+invenio_oauth2server/alembic/3d7f57a61d67_change_expires_at_type.py          10      0   100%
+invenio_oauth2server/alembic/4e57407b8e4a_add_on_delete_cascade.py           25      0   100%
+invenio_oauth2server/alembic/12a88921ada2_create_oauth2server_tables.py      19      0   100%
+invenio_oauth2server/alembic/aa546f2a8d2f_create_oauth2server_branch.py       8      0   100%
+invenio_oauth2server/cli.py                                                  56      6    89%   34, 76, 88-92
+invenio_oauth2server/config.py                                               24      0   100%
+invenio_oauth2server/decorators.py                                           33      0   100%
+invenio_oauth2server/errors.py                                               38      2    95%   36, 54
+invenio_oauth2server/ext.py                                                 131     10    92%   43-45, 101-102, 187, 189, 228, 231, 338-340
+invenio_oauth2server/forms.py                                                58     20    66%   29-59, 92-95, 98
+invenio_oauth2server/models.py                                              169     14    92%   49, 53, 57, 61, 66, 70, 75, 201-203, 251-252, 274-277
+invenio_oauth2server/provider.py                                             58      4    93%   55, 118, 148-150
+invenio_oauth2server/proxies.py                                               4      0   100%
+invenio_oauth2server/scopes.py                                                4      0   100%
+invenio_oauth2server/theme/semantic/form_styling.py                          20     14    30%   16, 20-37, 42
+invenio_oauth2server/utils.py                                                30      1    97%   63
+invenio_oauth2server/validators.py                                           26      1    96%   33
+invenio_oauth2server/views/__init__.py                                        3      0   100%
+invenio_oauth2server/views/server.py                                         69     17    75%   46-49, 67, 79-80, 95, 114-121, 151-155
+invenio_oauth2server/views/settings.py                                      117     38    68%   37, 65, 77, 140, 152-154, 158-159, 173-176, 190-195, 198, 211-230, 248-250, 263-264
+-------------------------------------------------------------------------------------------------------
+TOTAL                                                                       930    127    86%
+=========================== short test summary info ============================
+FAILED tests/test_admin.py::test_admin - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_provider.py::test_invalid_authorize_requests - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_provider.py::test_refresh_flow - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_provider.py::test_implicit_flow - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_provider.py::test_auth_flow_denied - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_provider.py::test_settings_index - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_provider.py::test_expired_refresh_flow - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_provider.py::test_not_allowed_public_refresh_flow - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_settings.py::test_personal_token_management - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_settings.py::test_authorized_app_revocation - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_settings.py::test_client_management - AttributeError: 'MultidirDomain' object has no attribute 'split'
+================= 11 failed, 144 passed, 18 warnings in 19.23s =================
+ Container docker_services_cli-postgresql-1 Stopping 
+ Container docker_services_cli-postgresql-1 Stopped 
+ Container docker_services_cli-postgresql-1 Removing 
+ Container docker_services_cli-postgresql-1 Removed 
+ Network docker_services_cli_default Removing 
+ Network docker_services_cli_default Removed 

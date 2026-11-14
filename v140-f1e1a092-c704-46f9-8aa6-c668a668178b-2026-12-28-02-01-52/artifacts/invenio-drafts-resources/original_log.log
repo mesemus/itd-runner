@@ -1,0 +1,2269 @@
+extracting messages from invenio_drafts_resources/__init__.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/auditlog/__init__.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/auditlog/actions.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/auditlog/context.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/records/__init__.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/records/api.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/records/models.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/records/systemfields/__init__.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/records/systemfields/parent.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/records/systemfields/versions.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/resources/__init__.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/resources/records/__init__.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/resources/records/args.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/resources/records/config.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/resources/records/errors.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/resources/records/resource.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/__init__.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/__init__.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/config.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/permissions.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/schema.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/search_params.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/service.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/tasks.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/uow.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/components/__init__.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/components/base.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/components/files.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/components/media_files.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/components/metadata.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/components/pid.py (encoding="utf-8")
+extracting messages from invenio_drafts_resources/services/records/components/relations.py (encoding="utf-8")
+writing PO template file to /dev/null
+ Image postgres:18 Pulling 
+ Image opensearchproject/opensearch:3.9.0 Pulling 
+ 9d1f594c66dc Pulling fs layer 0B
+ fe7bbed45059 Pulling fs layer 0B
+ 46f4de2e4236 Pulling fs layer 0B
+ b14c48cb507d Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 0189f02e683f Pulling fs layer 0B
+ e5604524ac8c Pulling fs layer 0B
+ a71e8e796aa0 Pulling fs layer 0B
+ 88d96af4dbb1 Pulling fs layer 0B
+ 873803346d99 Pulling fs layer 0B
+ 9c1f5d46005a Pulling fs layer 0B
+ b6c4ca832db2 Pulling fs layer 0B
+ 95e67d9a68c4 Pulling fs layer 0B
+ ada86e5bad4b Pulling fs layer 0B
+ 88fd012a6f18 Pulling fs layer 0B
+ 387ca713888d Pulling fs layer 0B
+ cbdfa47d949d Pulling fs layer 0B
+ 1722ddc50835 Pulling fs layer 0B
+ df96906c2f7d Pulling fs layer 0B
+ 4f4fb700ef54 Already exists 0B
+ e5604524ac8c Download complete 0B
+ 46f4de2e4236 Downloading 15.73MB
+ 9d1f594c66dc Downloading 2.046kB
+ fe7bbed45059 Downloading 1.56kB
+ cbdfa47d949d Downloading 8.208MB
+ 9d1f594c66dc Download complete 0B
+ df96906c2f7d Download complete 0B
+ fe7bbed45059 Download complete 0B
+ 46f4de2e4236 Downloading 30.41MB
+ b14c48cb507d Downloading 14.68MB
+ cbdfa47d949d Download complete 0B
+ 0189f02e683f Download complete 0B
+ 1722ddc50835 Download complete 0B
+ a71e8e796aa0 Downloading 6.443MB
+ 873803346d99 Download complete 0B
+ 387ca713888d Download complete 0B
+ 88d96af4dbb1 Download complete 0B
+ 9c1f5d46005a Download complete 0B
+ b6c4ca832db2 Download complete 0B
+ ada86e5bad4b Downloading 8.389MB
+ 88fd012a6f18 Download complete 0B
+ 95e67d9a68c4 Downloading 9.437MB
+ 46f4de2e4236 Downloading 48.23MB
+ b14c48cb507d Downloading 31.46MB
+ a71e8e796aa0 Download complete 0B
+ ada86e5bad4b Downloading 27.26MB
+ 95e67d9a68c4 Downloading 27.26MB
+ 46f4de2e4236 Downloading 69.21MB
+ b14c48cb507d Downloading 53.48MB
+ ada86e5bad4b Downloading 47.19MB
+ 95e67d9a68c4 Downloading 29.93MB
+ 2421cef28c0d Downloading 50.29kB
+ 6bfeadd4b680 Downloading 6.357MB
+ 46f4de2e4236 Downloading 89.13MB
+ b14c48cb507d Downloading 54.57MB
+ 6bfeadd4b680 Downloading 6.357MB
+ ada86e5bad4b Downloading 56.62MB
+ 95e67d9a68c4 Downloading 29.93MB
+ 2421cef28c0d Downloading 50.29kB
+ 95e67d9a68c4 Downloading 29.93MB
+ 2421cef28c0d Downloading 50.29kB
+ 6bfeadd4b680 Downloading 6.357MB
+ ada86e5bad4b Downloading 56.62MB
+ 46f4de2e4236 Downloading 89.13MB
+ b14c48cb507d Downloading 54.57MB
+ 46f4de2e4236 Downloading 112.2MB
+ b14c48cb507d Downloading 54.57MB
+ ada86e5bad4b Downloading 79.69MB
+ 95e67d9a68c4 Downloading 29.93MB
+ 2421cef28c0d Downloading 50.29kB
+ b14c48cb507d Download complete 0B
+ 46f4de2e4236 Downloading 140.5MB
+ 6bfeadd4b680 Download complete 0B
+ ada86e5bad4b Downloading 101.7MB
+ 95e67d9a68c4 Download complete 0B
+ 2421cef28c0d Download complete 0B
+ b14c48cb507d Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ 46f4de2e4236 Downloading 152MB
+ ada86e5bad4b Downloading 114.3MB
+ b14c48cb507d Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ 46f4de2e4236 Downloading 170.9MB
+ ada86e5bad4b Downloading 121.4MB
+ b14c48cb507d Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ ada86e5bad4b Downloading 121.4MB
+ 46f4de2e4236 Downloading 196.1MB
+ b14c48cb507d Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ 46f4de2e4236 Downloading 222.3MB
+ ada86e5bad4b Downloading 121.4MB
+ b14c48cb507d Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ ada86e5bad4b Downloading 121.4MB
+ 46f4de2e4236 Downloading 252.7MB
+ b14c48cb507d Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ ada86e5bad4b Downloading 121.4MB
+ 46f4de2e4236 Downloading 281MB
+ b14c48cb507d Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ ada86e5bad4b Downloading 121.4MB
+ 46f4de2e4236 Downloading 311.4MB
+ b14c48cb507d Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ 46f4de2e4236 Downloading 335.5MB
+ ada86e5bad4b Download complete 0B
+ b14c48cb507d Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ 46f4de2e4236 Downloading 367MB
+ b14c48cb507d Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ 46f4de2e4236 Downloading 394.3MB
+ b14c48cb507d Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ 46f4de2e4236 Downloading 418.4MB
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 418.4MB
+ b14c48cb507d Extracting 2B
+ 95e67d9a68c4 Pull complete 0B
+ 46f4de2e4236 Downloading 432MB
+ 88d96af4dbb1 Pull complete 0B
+ b14c48cb507d Extracting 2B
+ a71e8e796aa0 Extracting 1B
+ 46f4de2e4236 Downloading 461.4MB
+ b14c48cb507d Extracting 2B
+ a71e8e796aa0 Extracting 1B
+ 46f4de2e4236 Downloading 490.7MB
+ b14c48cb507d Extracting 2B
+ 88fd012a6f18 Pull complete 0B
+ a71e8e796aa0 Pull complete 0B
+ 46f4de2e4236 Downloading 521.1MB
+ cbdfa47d949d Extracting 1B
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 549.5MB
+ cbdfa47d949d Extracting 1B
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 578.8MB
+ cbdfa47d949d Pull complete 0B
+ 873803346d99 Extracting 1B
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 609.2MB
+ 873803346d99 Pull complete 0B
+ b14c48cb507d Extracting 2B
+ 387ca713888d Pull complete 0B
+ 9c1f5d46005a Pull complete 0B
+ ada86e5bad4b Extracting 1B
+ 46f4de2e4236 Downloading 639.6MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 672.1MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 3B
+ 46f4de2e4236 Downloading 703.6MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 3B
+ 46f4de2e4236 Downloading 734MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 3B
+ 46f4de2e4236 Downloading 763.4MB
+ ada86e5bad4b Extracting 1B
+ 0189f02e683f Extracting 1B
+ b14c48cb507d Pull complete 0B
+ 46f4de2e4236 Downloading 791.7MB
+ ada86e5bad4b Extracting 1B
+ 46f4de2e4236 Downloading 824.2MB
+ ada86e5bad4b Extracting 1B
+ fe7bbed45059 Pull complete 0B
+ 0189f02e683f Pull complete 0B
+ 46f4de2e4236 Downloading 857.7MB
+ ada86e5bad4b Extracting 1B
+ 46f4de2e4236 Downloading 890.2MB
+ ada86e5bad4b Extracting 1B
+ 46f4de2e4236 Downloading 924.8MB
+ ada86e5bad4b Extracting 1B
+ 46f4de2e4236 Downloading 958.4MB
+ ada86e5bad4b Extracting 2B
+ 46f4de2e4236 Downloading 992MB
+ ada86e5bad4b Extracting 2B
+ 46f4de2e4236 Downloading 1.024GB
+ ada86e5bad4b Extracting 2B
+ 46f4de2e4236 Downloading 1.057GB
+ ada86e5bad4b Extracting 2B
+ 46f4de2e4236 Downloading 1.089GB
+ ada86e5bad4b Extracting 2B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 2B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 2B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 2B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 2B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 2B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 3B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 3B
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Pull complete 0B
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ b6c4ca832db2 Pull complete 0B
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 1722ddc50835 Extracting 1B
+ 46f4de2e4236 Downloading 1.1GB
+ 1722ddc50835 Extracting 1B
+ 46f4de2e4236 Downloading 1.1GB
+ 1722ddc50835 Extracting 1B
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 1722ddc50835 Pull complete 0B
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ df96906c2f7d Pull complete 0B
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ Image postgres:18 Pulled 
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Download complete 0B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 6B
+ 4f4fb700ef54 Extracting 1B
+ 46f4de2e4236 Pull complete 0B
+ 4f4fb700ef54 Pull complete 0B
+ e5604524ac8c Pull complete 0B
+ 9d1f594c66dc Pull complete 0B
+ Image opensearchproject/opensearch:3.9.0 Pulled 
+ Network docker_services_cli_default Creating 
+ Network docker_services_cli_default Created 
+ Container docker_services_cli-opensearch-1 Creating 
+ Container docker_services_cli-postgresql-1 Creating 
+ Container docker_services_cli-opensearch-1 Created 
+ Container docker_services_cli-postgresql-1 Created 
+ Container docker_services_cli-postgresql-1 Starting 
+ Container docker_services_cli-opensearch-1 Starting 
+ Container docker_services_cli-opensearch-1 Started 
+ Container docker_services_cli-postgresql-1 Started 
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original
+configfile: pyproject.toml
+testpaths: tests, invenio_drafts_resources
+plugins: invenio-4.1.1, pycodestyle-2.5.0, cov-7.1.0, pydocstyle-2.4.0, platformdirs-4.16.0, github-actions-annotate-failures-0.4.3, flask-1.3.0, black-0.6.0, isort-4.0.0
+collected 264 items
+
+tests/conftest.py ...                                                    [  1%]
+tests/mock_module/__init__.py ...                                        [  2%]
+tests/mock_module/api.py ...                                             [  3%]
+tests/mock_module/jsonschemas/__init__.py ...                            [  4%]
+tests/mock_module/mappings/__init__.py ...                               [  5%]
+tests/mock_module/mappings/os-v1/__init__.py ...                         [  6%]
+tests/mock_module/mappings/os-v1/draftsresources/__init__.py ...         [  7%]
+tests/mock_module/mappings/os-v2/__init__.py ...                         [  9%]
+tests/mock_module/mappings/os-v2/draftsresources/__init__.py ...         [ 10%]
+tests/mock_module/mappings/v7/__init__.py ...                            [ 11%]
+tests/mock_module/mappings/v7/draftsresources/__init__.py ...            [ 12%]
+tests/mock_module/models.py ...                                          [ 13%]
+tests/mock_module/permissions.py ...                                     [ 14%]
+tests/mock_module/resource.py ...                                        [ 15%]
+tests/mock_module/schemas.py ...                                         [ 17%]
+tests/mock_module/service.py ...                                         [ 18%]
+tests/records/conftest.py ...                                            [ 19%]
+tests/records/test_api.py ......................                         [ 27%]
+tests/resources/conftest.py ...                                          [ 28%]
+tests/resources/test_files_resource.py ...::warning file=workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+..::error file=workdir/tests/invenio-drafts-resources/original/tests/resources/test_files_resource.py,line=201::test_import_files_metadata_only%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-drafts-resources/original/tests/resources/test_files_resource.py,line=218::test_import_files_no_version%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'%0Awhen serializing dict item 'message'
+F                           [ 31%]
+tests/resources/test_record_resource.py ...::warning file=workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+..::error file=workdir/tests/invenio-drafts-resources/original/tests/resources/test_record_resource.py,line=86::test_delete_draft%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'%0Awhen serializing dict item 'message'
+F::error file=workdir/tests/invenio-drafts-resources/original/tests/resources/test_record_resource.py,line=116::test_publish_draft%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'%0Awhen serializing dict item 'message'
+F...::error file=workdir/tests/invenio-drafts-resources/original/tests/resources/test_record_resource.py,line=240::test_redirect_to_latest_version%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F                      [ 35%]
+tests/resources/test_resource_links.py ...::warning file=workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+...                            [ 37%]
+tests/services/__init__.py ...                                           [ 39%]
+tests/services/conftest.py ...                                           [ 40%]
+tests/services/test_record_service.py ...::warning file=workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+............                    [ 45%]
+tests/services/test_record_service_files.py ...::warning file=workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+.......::error file=workdir/tests/invenio-drafts-resources/original/tests/services/test_record_service_files.py,line=332::test_new_version_with_media_files%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F.::error file=workdir/tests/invenio-drafts-resources/original/tests/services/test_record_service_files.py,line=386::test_new_version_with_media_files_delete%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F.::error file=workdir/tests/invenio-drafts-resources/original/tests/services/test_record_service_files.py,line=429::test_import_files_disabled%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F...::error file=workdir/tests/invenio-drafts-resources/original/tests/services/test_record_service_files.py,line=518::test_publish_with_fetch_files%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-drafts-resources/original/tests/services/test_record_service_files.py,line=527::test_missing_files%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-drafts-resources/original/tests/services/test_record_service_files.py,line=547::test_disable_files_error%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-drafts-resources/original/tests/services/test_record_service_files.py,line=562::test_fail_to_publish_draft_with_no_files%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F.::error file=workdir/tests/invenio-drafts-resources/original/tests/services/test_record_service_files.py,line=601::test_manage_files_permissions%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F.::warning file=workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py,line=714::Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+::error file=workdir/tests/invenio-drafts-resources/original/tests/services/test_record_service_files.py,line=703::test_enable_files_after_publish%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F   [ 55%]
+tests/services/test_record_service_search.py ...::warning file=workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+.                        [ 57%]
+tests/services/test_record_service_tasks.py ...::warning file=workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+                          [ 58%]
+tests/services/test_records_uow.py ...::warning file=workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+.                                  [ 59%]
+tests/services/test_services.py ...::warning file=workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+.                                     [ 61%]
+tests/services/utils.py ...                                              [ 62%]
+tests/test_alembic.py ...::warning file=workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/alembic/config.py,line=572::No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+::warning file=workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_oauthclient/alembic/bff1f190b9bd_add_timestamp_oauthclient.py,line=22::datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+::warning file=workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/alembic/ddl/postgresql.py,line=193::autoincrement and existing_autoincrement only make sense for MySQL
+                                                [ 63%]
+invenio_drafts_resources/__init__.py ...                                 [ 64%]
+invenio_drafts_resources/auditlog/__init__.py ...                        [ 65%]
+invenio_drafts_resources/auditlog/actions.py ...                         [ 67%]
+invenio_drafts_resources/auditlog/context.py ...                         [ 68%]
+invenio_drafts_resources/records/__init__.py ...                         [ 69%]
+invenio_drafts_resources/records/api.py ...                              [ 70%]
+invenio_drafts_resources/records/models.py ...                           [ 71%]
+invenio_drafts_resources/records/systemfields/__init__.py ...            [ 72%]
+invenio_drafts_resources/records/systemfields/parent.py ...              [ 73%]
+invenio_drafts_resources/records/systemfields/versions.py ...            [ 75%]
+invenio_drafts_resources/resources/__init__.py ...                       [ 76%]
+invenio_drafts_resources/resources/records/__init__.py ...               [ 77%]
+invenio_drafts_resources/resources/records/args.py ...                   [ 78%]
+invenio_drafts_resources/resources/records/config.py ...                 [ 79%]
+invenio_drafts_resources/resources/records/errors.py ...                 [ 80%]
+invenio_drafts_resources/resources/records/resource.py ...               [ 81%]
+invenio_drafts_resources/services/__init__.py ...                        [ 82%]
+invenio_drafts_resources/services/records/__init__.py ...                [ 84%]
+invenio_drafts_resources/services/records/components/__init__.py ...     [ 85%]
+invenio_drafts_resources/services/records/components/base.py ...         [ 86%]
+invenio_drafts_resources/services/records/components/files.py ...        [ 87%]
+invenio_drafts_resources/services/records/components/media_files.py ...  [ 88%]
+invenio_drafts_resources/services/records/components/metadata.py ...     [ 89%]
+invenio_drafts_resources/services/records/components/pid.py ...          [ 90%]
+invenio_drafts_resources/services/records/components/relations.py ...    [ 92%]
+invenio_drafts_resources/services/records/config.py ...                  [ 93%]
+invenio_drafts_resources/services/records/permissions.py ...             [ 94%]
+invenio_drafts_resources/services/records/schema.py ...                  [ 95%]
+invenio_drafts_resources/services/records/search_params.py ...           [ 96%]
+invenio_drafts_resources/services/records/service.py ...                 [ 97%]
+invenio_drafts_resources/services/records/tasks.py ...                   [ 98%]
+invenio_drafts_resources/services/records/uow.py ...                     [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_import_files_metadata_only ________________________
+
+client = <FlaskClient <Flask 'invenio'>>
+search_clear = <OpenSearch([{'host': 'localhost', 'port': 9200}])>
+location = pytest-location
+headers = {'accept': 'application/json', 'content-type': 'application/json'}
+
+    def test_import_files_metadata_only(client, search_clear, location, headers):
+        """Test import files from previous version."""
+        h = headers
+    
+        res = client.post(
+            "/mocks",
+            headers=h,
+            json={"metadata": {"title": "Test"}, "files": {"enabled": False}},
+        )
+        assert res.status_code == 201
+        id_ = res.json["id"]
+    
+        # Publish
+        res = client.post(f"/mocks/{id_}/draft/actions/publish", headers=h)
+        assert res.status_code == 202
+    
+        # New version
+        res = client.post(f"/mocks/{id_}/versions", headers=h)
+        assert res.status_code == 201
+        new_id = res.json["id"]
+    
+        # Check new version files
+        res = client.get(f"/mocks/{new_id}/draft/files", headers=h)
+        assert res.status_code == 200
+        assert "entries" not in res.json
+    
+        # Import files from previous version
+>       res = client.post(f"/mocks/{new_id}/draft/actions/files-import", headers=h)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/resources/test_files_resource.py:201: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/resources.py:61: in view
+    return view_meth()
+           ^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:47: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/content_negotiation.py:112: in inner_content_negotiation
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/responses.py:35: in inner
+    res = f(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/resources/records/resource.py:177: in import_files
+    files = self.service.import_files(
+.venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/services/records/service.py:571: in import_files
+    self.run_components(
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/base/service.py:67: in run_components
+    getattr(component, action)(*args, **kwargs)
+invenio_drafts_resources/services/records/components/base.py:286: in import_files
+    _("Files support must be enabled."),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f445e862330>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f445e27c550>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________________ test_import_files_no_version _________________________
+
+self = <Flask 'invenio'>
+
+    def full_dispatch_request(self) -> Response:
+        """Dispatches the request and on top of that performs request
+        pre and postprocessing as well as HTTP exception catching and
+        error handling.
+    
+        .. versionadded:: 0.7
+        """
+        self._got_first_request = True
+    
+        try:
+            request_started.send(self, _async_wrapper=self.ensure_sync)
+            rv = self.preprocess_request()
+            if rv is None:
+>               rv = self.dispatch_request()
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/flask/app.py:917: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/resources.py:61: in view
+    return view_meth()
+           ^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:47: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/content_negotiation.py:112: in inner_content_negotiation
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/responses.py:35: in inner
+    res = f(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/resources/records/resource.py:177: in import_files
+    files = self.service.import_files(
+.venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/services/records/service.py:567: in import_files
+    record = self.record_cls.get_record(draft.versions.latest_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_records/api.py:379: in get_record
+    obj = query.one()
+          ^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/sqlalchemy/orm/query.py:2815: in one
+    return self._iter().one()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/sqlalchemy/engine/result.py:1867: in one
+    return self._only_one_row(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <sqlalchemy.engine.result.ScalarResult object at 0x7f445dc6adf0>
+raise_for_second_row = True, raise_for_none = True, scalar = False
+
+    def _only_one_row(
+        self,
+        raise_for_second_row: bool,
+        raise_for_none: bool,
+        scalar: bool,
+    ) -> Optional[_R]:
+        onerow = self._fetchone_impl
+    
+        row: Optional[_InterimRowType[Any]] = onerow(hard_close=True)
+        if row is None:
+            if raise_for_none:
+>               raise exc.NoResultFound(
+                    "No row was found when one was required"
+                )
+E               sqlalchemy.exc.NoResultFound: No row was found when one was required
+
+.venv/lib/python3.14/site-packages/sqlalchemy/engine/result.py:799: NoResultFound
+
+During handling of the above exception, another exception occurred:
+
+client = <FlaskClient <Flask 'invenio'>>
+search_clear = <OpenSearch([{'host': 'localhost', 'port': 9200}])>
+location = pytest-location
+headers = {'accept': 'application/json', 'content-type': 'application/json'}
+
+    def test_import_files_no_version(client, search_clear, location, headers):
+        """Test import files from previous version."""
+        h = headers
+    
+        res = client.post(
+            "/mocks",
+            headers=h,
+            json={"metadata": {"title": "Test"}, "files": {"enabled": True}},
+        )
+        assert res.status_code == 201
+        id_ = res.json["id"]
+    
+        # Cannot import files from a non-existing previous version
+>       res = client.post(f"/mocks/{id_}/draft/actions/files-import", headers=h)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/resources/test_files_resource.py:218: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:809: in handle_user_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/errors.py:37: in error_handler
+    return mapped_exc.get_response()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/exceptions.py:167: in get_response
+    return Response(self.get_body(environ, scope), self.code, headers)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/errors.py:93: in get_body
+    return json.dumps(body, cls=JSONEncoder)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/json/__init__.py:242: in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/json/encoder.py:202: in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/json/encoder.py:263: in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/serializers/json.py:37: in default
+    return _default(obj)
+           ^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/json/provider.py:119: in _default
+    return str(o.__html__())
+               ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:75: in __html__
+    return str(self)
+           ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f445d9b5ad0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f445e27c550>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+E       when serializing dict item 'message'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+______________________________ test_delete_draft _______________________________
+
+cls = <class 'invenio_pidstore.models.PersistentIdentifier'>, pid_type = 'recid'
+pid_value = 'fsg1c-6t614', pid_provider = None
+
+    @classmethod
+    def get(cls, pid_type, pid_value, pid_provider=None):
+        """Get persistent identifier.
+    
+        :param pid_type: Persistent identifier type.
+        :param pid_value: Persistent identifier value.
+        :param pid_provider: Persistent identifier provider. (default: None).
+        :raises: :exc:`invenio_pidstore.errors.PIDDoesNotExistError` if no
+            PID is found.
+        :returns: A :class:`invenio_pidstore.models.PersistentIdentifier`
+            instance.
+        """
+        try:
+            args = dict(pid_type=pid_type, pid_value=str(pid_value))
+            if pid_provider:
+                args["pid_provider"] = pid_provider
+>           return db.session.query(cls).filter_by(**args).one()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/invenio_pidstore/models.py:205: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/sqlalchemy/orm/query.py:2815: in one
+    return self._iter().one()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/sqlalchemy/engine/result.py:1867: in one
+    return self._only_one_row(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <sqlalchemy.engine.result.ScalarResult object at 0x7f445d737570>
+raise_for_second_row = True, raise_for_none = True, scalar = False
+
+    def _only_one_row(
+        self,
+        raise_for_second_row: bool,
+        raise_for_none: bool,
+        scalar: bool,
+    ) -> Optional[_R]:
+        onerow = self._fetchone_impl
+    
+        row: Optional[_InterimRowType[Any]] = onerow(hard_close=True)
+        if row is None:
+            if raise_for_none:
+>               raise exc.NoResultFound(
+                    "No row was found when one was required"
+                )
+E               sqlalchemy.exc.NoResultFound: No row was found when one was required
+
+.venv/lib/python3.14/site-packages/sqlalchemy/engine/result.py:799: NoResultFound
+
+During handling of the above exception, another exception occurred:
+
+self = <Flask 'invenio'>
+
+    def full_dispatch_request(self) -> Response:
+        """Dispatches the request and on top of that performs request
+        pre and postprocessing as well as HTTP exception catching and
+        error handling.
+    
+        .. versionadded:: 0.7
+        """
+        self._got_first_request = True
+    
+        try:
+            request_started.send(self, _async_wrapper=self.ensure_sync)
+            rv = self.preprocess_request()
+            if rv is None:
+>               rv = self.dispatch_request()
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/flask/app.py:917: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/resources.py:61: in view
+    return view_meth()
+           ^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/content_negotiation.py:112: in inner_content_negotiation
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:47: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:47: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:47: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/responses.py:35: in inner
+    res = f(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/resources/records/resource.py:206: in read_draft
+    item = self.service.read_draft(
+invenio_drafts_resources/services/records/service.py:210: in read_draft
+    draft = self.draft_cls.pid.resolve(id_, registered_only=False)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_records_resources/records/systemfields/pid.py:72: in resolve
+    pid, record = resolver.resolve(pid_value)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_pidstore/resolver.py:47: in resolve
+    pid = PersistentIdentifier.get(self.pid_type, pid_value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+cls = <class 'invenio_pidstore.models.PersistentIdentifier'>, pid_type = 'recid'
+pid_value = 'fsg1c-6t614', pid_provider = None
+
+    @classmethod
+    def get(cls, pid_type, pid_value, pid_provider=None):
+        """Get persistent identifier.
+    
+        :param pid_type: Persistent identifier type.
+        :param pid_value: Persistent identifier value.
+        :param pid_provider: Persistent identifier provider. (default: None).
+        :raises: :exc:`invenio_pidstore.errors.PIDDoesNotExistError` if no
+            PID is found.
+        :returns: A :class:`invenio_pidstore.models.PersistentIdentifier`
+            instance.
+        """
+        try:
+            args = dict(pid_type=pid_type, pid_value=str(pid_value))
+            if pid_provider:
+                args["pid_provider"] = pid_provider
+            return db.session.query(cls).filter_by(**args).one()
+        except NoResultFound:
+>           raise PIDDoesNotExistError(pid_type, pid_value)
+E           invenio_pidstore.errors.PIDDoesNotExistError
+
+.venv/lib/python3.14/site-packages/invenio_pidstore/models.py:207: PIDDoesNotExistError
+
+During handling of the above exception, another exception occurred:
+
+client = <FlaskClient <Flask 'invenio'>>
+headers = {'accept': 'application/json', 'content-type': 'application/json'}
+input_data = {'files': {'enabled': False}, 'metadata': {'title': 'Test'}}
+location = pytest-location
+search_clear = <OpenSearch([{'host': 'localhost', 'port': 9200}])>
+
+    def test_delete_draft(client, headers, input_data, location, search_clear):
+        response = client.post("/mocks", json=input_data, headers=headers)
+    
+        assert response.status_code == 201
+    
+        recid = response.json["id"]
+    
+        update_response = client.delete(f"/mocks/{recid}/draft", headers=headers)
+    
+        assert update_response.status_code == 204
+    
+        # Check draft deletion
+>       update_response = client.get(f"/mocks/{recid}/draft", headers=headers)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/resources/test_record_resource.py:86: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:809: in handle_user_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/errors.py:37: in error_handler
+    return mapped_exc.get_response()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/exceptions.py:167: in get_response
+    return Response(self.get_body(environ, scope), self.code, headers)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/errors.py:93: in get_body
+    return json.dumps(body, cls=JSONEncoder)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/json/__init__.py:242: in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/json/encoder.py:202: in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/json/encoder.py:263: in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/serializers/json.py:37: in default
+    return _default(obj)
+           ^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/json/provider.py:119: in _default
+    return str(o.__html__())
+               ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:75: in __html__
+    return str(self)
+           ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f445dafcd00>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f445dc8ce10>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+E       when serializing dict item 'message'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+______________________________ test_publish_draft ______________________________
+
+self = <invenio_drafts_resources.services.records.service.RecordService object at 0x7f446025f8c0>
+identity = <AnonymousIdentity id="None" auth_type="None" provides={Need(method='system_role', value='any_user')}>
+id_ = '9wwze-vd806', expand = False
+
+    def read_draft(self, identity, id_, expand=False):
+        """Retrieve a draft."""
+        # Resolve and require permission
+        try:
+>           draft = self.draft_cls.pid.resolve(id_, registered_only=False)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+invenio_drafts_resources/services/records/service.py:210: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/invenio_records_resources/records/systemfields/pid.py:72: in resolve
+    pid, record = resolver.resolve(pid_value)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_pidstore/resolver.py:70: in resolve
+    return pid, self.object_getter(obj_id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_records/api.py:379: in get_record
+    obj = query.one()
+          ^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/sqlalchemy/orm/query.py:2815: in one
+    return self._iter().one()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/sqlalchemy/engine/result.py:1867: in one
+    return self._only_one_row(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <sqlalchemy.engine.result.ScalarResult object at 0x7f445d74f9d0>
+raise_for_second_row = True, raise_for_none = True, scalar = False
+
+    def _only_one_row(
+        self,
+        raise_for_second_row: bool,
+        raise_for_none: bool,
+        scalar: bool,
+    ) -> Optional[_R]:
+        onerow = self._fetchone_impl
+    
+        row: Optional[_InterimRowType[Any]] = onerow(hard_close=True)
+        if row is None:
+            if raise_for_none:
+>               raise exc.NoResultFound(
+                    "No row was found when one was required"
+                )
+E               sqlalchemy.exc.NoResultFound: No row was found when one was required
+
+.venv/lib/python3.14/site-packages/sqlalchemy/engine/result.py:799: NoResultFound
+
+During handling of the above exception, another exception occurred:
+
+self = <Flask 'invenio'>
+
+    def full_dispatch_request(self) -> Response:
+        """Dispatches the request and on top of that performs request
+        pre and postprocessing as well as HTTP exception catching and
+        error handling.
+    
+        .. versionadded:: 0.7
+        """
+        self._got_first_request = True
+    
+        try:
+            request_started.send(self, _async_wrapper=self.ensure_sync)
+            rv = self.preprocess_request()
+            if rv is None:
+>               rv = self.dispatch_request()
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.14/site-packages/flask/app.py:917: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/resources.py:61: in view
+    return view_meth()
+           ^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/content_negotiation.py:112: in inner_content_negotiation
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:47: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:47: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:47: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/responses.py:35: in inner
+    res = f(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/resources/records/resource.py:206: in read_draft
+    item = self.service.read_draft(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <invenio_drafts_resources.services.records.service.RecordService object at 0x7f446025f8c0>
+identity = <AnonymousIdentity id="None" auth_type="None" provides={Need(method='system_role', value='any_user')}>
+id_ = '9wwze-vd806', expand = False
+
+    def read_draft(self, identity, id_, expand=False):
+        """Retrieve a draft."""
+        # Resolve and require permission
+        try:
+            draft = self.draft_cls.pid.resolve(id_, registered_only=False)
+        except NoResultFound:
+            # Happens when record is published and not being edited (i.e. PID
+            # with object id exists for the published record, but object
+            # getter fails to get the draft object because only the record
+            # object exists).
+>           raise DraftNotCreatedError(self.draft_cls.pid.field._pid_type, id_)
+E           invenio_drafts_resources.resources.records.errors.DraftNotCreatedError
+
+invenio_drafts_resources/services/records/service.py:216: DraftNotCreatedError
+
+During handling of the above exception, another exception occurred:
+
+client = <FlaskClient <Flask 'invenio'>>
+headers = {'accept': 'application/json', 'content-type': 'application/json'}
+input_data = {'files': {'enabled': False}, 'metadata': {'title': 'Test'}}
+location = pytest-location
+search_clear = <OpenSearch([{'host': 'localhost', 'port': 9200}])>
+
+    def test_publish_draft(client, headers, input_data, location, search_clear):
+        """Test draft publication of a non-existing record.
+    
+        It has to first create said draft.
+        """
+        recid = _create_and_publish(client, headers, input_data)
+    
+        # Check draft does not exists anymore
+>       response = client.get(f"/mocks/{recid}/draft", headers=headers)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/resources/test_record_resource.py:116: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:809: in handle_user_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/errors.py:37: in error_handler
+    return mapped_exc.get_response()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/exceptions.py:167: in get_response
+    return Response(self.get_body(environ, scope), self.code, headers)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/errors.py:93: in get_body
+    return json.dumps(body, cls=JSONEncoder)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/json/__init__.py:242: in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/json/encoder.py:202: in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/json/encoder.py:263: in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/serializers/json.py:37: in default
+    return _default(obj)
+           ^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/json/provider.py:119: in _default
+    return str(o.__html__())
+               ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:75: in __html__
+    return str(self)
+           ^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f445d46f070>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f445dc8ce10>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+E       when serializing dict item 'message'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_______________________ test_redirect_to_latest_version ________________________
+
+client = <FlaskClient <Flask 'invenio'>>
+headers = {'accept': 'application/json', 'content-type': 'application/json'}
+input_data = {'files': {'enabled': False}, 'metadata': {'title': 'Test'}}
+location = pytest-location
+
+    def test_redirect_to_latest_version(client, headers, input_data, location):
+        """Creates a new version of a record.
+    
+        Publishes the draft to obtain 2 versions of a record.
+        """
+        recid = _create_and_publish(client, headers, input_data)
+    
+        # Create new version of said record
+        response = client.post(f"/mocks/{recid}/versions", headers=headers)
+        recid_2 = response.json["id"]
+    
+        # This and other file related tests are flaky
+        # NOTE: Assuming a new version should indeed have its files.enabled set to
+        #       True automatically, we have to reset it to False for this test.
+        client.put(f"/mocks/{recid_2}/draft", json=input_data, headers=headers)
+    
+        # Publish it to check the increment in version
+        response = client.post(f"/mocks/{recid_2}/draft/actions/publish", headers=headers)
+        latest_version_self_link = response.json["links"]["self"]
+    
+        # Read a previous versions latest
+>       response = client.get(f"/mocks/{recid}/versions/latest")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/resources/test_record_resource.py:240: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/resources.py:61: in view
+    return view_meth()
+           ^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/content_negotiation.py:112: in inner_content_negotiation
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:47: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:47: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/resources/records/resource.py:195: in read_latest
+    raise RedirectException(item["links"]["self"])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/resources/records/errors.py:28: in __init__
+    kwargs.setdefault("description", _("Redirecting..."))
+                                     ^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f445d6160f0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f445dc8ce10>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+______________________ test_new_version_with_media_files _______________________
+
+app = <Flask 'invenio'>
+db = <SQLAlchemy postgresql+psycopg2://invenio:***@localhost:5432/invenio>
+service = <invenio_drafts_resources.services.records.service.RecordService object at 0x7f445d55c050>
+service_with_media_files = <invenio_drafts_resources.services.records.service.RecordService object at 0x7f445d0642b0>
+input_data = {'files': {'enabled': True}, 'media_files': {'enabled': True}, 'metadata': {'title': 'Test'}}
+identity_simple = <Identity id="1" auth_type="None" provides={Need(method='system_role', value='any_user'), Need(method='id', value=1)}>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f445d3cef90>
+
+    def test_new_version_with_media_files(
+        app, db, service, service_with_media_files, input_data, identity_simple, monkeypatch
+    ):
+        """Test new version."""
+        # Create and publish
+        input_data["media_files"] = {"enabled": True}
+        draft = service.create(identity_simple, input_data)
+        add_file_to_draft(service.draft_files, draft.id, "test", identity_simple)
+        add_file_to_draft(
+            service_with_media_files.draft_files, draft.id, "test2", identity_simple
+        )
+        service.publish(identity_simple, draft.id)
+    
+        # New version
+        draft = service.new_version(identity_simple, draft.id)
+    
+        # New versions start with the default files config, i.e. disabled media files, so
+        # we need to enable them.
+        data = draft.to_dict()
+        data["media_files"] = {"enabled": True}
+>       draft = service.update_draft(identity_simple, draft.id, data)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/services/test_record_service_files.py:332: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/services/records/service.py:300: in update_draft
+    self.run_components(
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/base/service.py:67: in run_components
+    getattr(component, action)(*args, **kwargs)
+invenio_drafts_resources/services/records/components/base.py:131: in update_draft
+    my_message = _(
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f445cb01610>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f445d55ee90>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+----------------------------- Captured stderr call -----------------------------
+[2026-12-28 02:10:34,390] ERROR in tasks: Failed to extract file metadata.
+Traceback (most recent call last):
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/tasks.py", line 24, in extract_file_metadata
+    service.extract_file_metadata(system_identity, record_id, file_key)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_db/uow.py", line 247, in inner
+    res = f(self, *args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/files/service.py", line 251, in extract_file_metadata
+    record = self._get_record(
+        id_, identity, "create_files", file_key=file_key, **kwargs
+    )
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/files/service.py", line 125, in _get_record
+    self.require_permission(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        identity, action, record=record, file_key=file_key, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/base/service.py", line 46, in require_permission
+    raise PermissionDeniedError(action_name)
+invenio_records_resources.services.errors.PermissionDeniedError: create_files
+------------------------------ Captured log call -------------------------------
+ERROR    invenio:tasks.py:26 Failed to extract file metadata.
+Traceback (most recent call last):
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/tasks.py", line 24, in extract_file_metadata
+    service.extract_file_metadata(system_identity, record_id, file_key)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_db/uow.py", line 247, in inner
+    res = f(self, *args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/files/service.py", line 251, in extract_file_metadata
+    record = self._get_record(
+        id_, identity, "create_files", file_key=file_key, **kwargs
+    )
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/files/service.py", line 125, in _get_record
+    self.require_permission(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        identity, action, record=record, file_key=file_key, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/base/service.py", line 46, in require_permission
+    raise PermissionDeniedError(action_name)
+invenio_records_resources.services.errors.PermissionDeniedError: create_files
+___________________ test_new_version_with_media_files_delete ___________________
+
+app = <Flask 'invenio'>
+db = <SQLAlchemy postgresql+psycopg2://invenio:***@localhost:5432/invenio>
+service = <invenio_drafts_resources.services.records.service.RecordService object at 0x7f445d55c050>
+service_with_media_files = <invenio_drafts_resources.services.records.service.RecordService object at 0x7f445d0642b0>
+input_data = {'files': {'enabled': True}, 'media_files': {'enabled': True}, 'metadata': {'title': 'Test'}}
+identity_simple = <Identity id="1" auth_type="None" provides={Need(method='system_role', value='any_user'), Need(method='id', value=1)}>
+
+    def test_new_version_with_media_files_delete(
+        app, db, service, service_with_media_files, input_data, identity_simple
+    ):
+        """Test new version."""
+        # Create, publish, new_version, add_file
+        input_data["media_files"] = {"enabled": True}
+        draft = service.create(identity_simple, input_data)
+        add_file_to_draft(service.draft_files, draft.id, "test", identity_simple)
+        add_file_to_draft(
+            service_with_media_files.draft_files, draft.id, "test2", identity_simple
+        )
+        service.publish(identity_simple, draft.id)
+        draft = service.new_version(identity_simple, draft.id)
+    
+        # New versions start with the default files config, i.e. disabled media files, so
+        # we need to enable them.
+        data = draft.to_dict()
+        data["media_files"] = {"enabled": True}
+>       draft = service.update_draft(identity_simple, draft.id, data)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/services/test_record_service_files.py:386: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/services/records/service.py:300: in update_draft
+    self.run_components(
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/base/service.py:67: in run_components
+    getattr(component, action)(*args, **kwargs)
+invenio_drafts_resources/services/records/components/base.py:131: in update_draft
+    my_message = _(
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f445cc571d0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f445d55ee90>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+----------------------------- Captured stderr call -----------------------------
+[2026-12-28 02:10:35,190] ERROR in tasks: Failed to extract file metadata.
+Traceback (most recent call last):
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/tasks.py", line 24, in extract_file_metadata
+    service.extract_file_metadata(system_identity, record_id, file_key)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_db/uow.py", line 247, in inner
+    res = f(self, *args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/files/service.py", line 251, in extract_file_metadata
+    record = self._get_record(
+        id_, identity, "create_files", file_key=file_key, **kwargs
+    )
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/files/service.py", line 125, in _get_record
+    self.require_permission(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        identity, action, record=record, file_key=file_key, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/base/service.py", line 46, in require_permission
+    raise PermissionDeniedError(action_name)
+invenio_records_resources.services.errors.PermissionDeniedError: create_files
+------------------------------ Captured log call -------------------------------
+ERROR    invenio:tasks.py:26 Failed to extract file metadata.
+Traceback (most recent call last):
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/tasks.py", line 24, in extract_file_metadata
+    service.extract_file_metadata(system_identity, record_id, file_key)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_db/uow.py", line 247, in inner
+    res = f(self, *args, **kwargs)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/files/service.py", line 251, in extract_file_metadata
+    record = self._get_record(
+        id_, identity, "create_files", file_key=file_key, **kwargs
+    )
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/files/service.py", line 125, in _get_record
+    self.require_permission(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        identity, action, record=record, file_key=file_key, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/base/service.py", line 46, in require_permission
+    raise PermissionDeniedError(action_name)
+invenio_records_resources.services.errors.PermissionDeniedError: create_files
+__________________________ test_import_files_disabled __________________________
+
+app = <Flask 'invenio'>
+db = <SQLAlchemy postgresql+psycopg2://invenio:***@localhost:5432/invenio>
+service = <invenio_drafts_resources.services.records.service.RecordService object at 0x7f445d55c050>
+input_data = {'files': {'enabled': False}, 'media_files': {'enabled': False}, 'metadata': {'title': 'Test'}}
+identity_simple = <Identity id="1" auth_type="None" provides={Need(method='system_role', value='any_user'), Need(method='id', value=1)}>
+
+    def test_import_files_disabled(app, db, service, input_data, identity_simple):
+        """Test new version of record with disabled files."""
+        # Create, publish, new_version
+        input_data["files"]["enabled"] = False
+        draft = service.create(identity_simple, input_data)
+        service.publish(identity_simple, draft.id)
+        draft = service.new_version(identity_simple, draft.id)
+        assert_counts(buckets=4, objs=0, fileinstances=0, filedrafts=0, filerecords=0)
+    
+        with pytest.raises(ValidationError):
+>           service.import_files(identity_simple, draft.id)
+
+tests/services/test_record_service_files.py:429: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/services/records/service.py:571: in import_files
+    self.run_components(
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/base/service.py:67: in run_components
+    getattr(component, action)(*args, **kwargs)
+invenio_drafts_resources/services/records/components/base.py:286: in import_files
+    _("Files support must be enabled."),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f445cb03950>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f445d55ee90>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+________________________ test_publish_with_fetch_files _________________________
+
+p_response_raw = <MagicMock name='get' id='139931602220912'>
+app = <Flask 'invenio'>
+service = <invenio_drafts_resources.services.records.service.RecordService object at 0x7f445d55c050>
+draft_file_service = <invenio_records_resources.services.files.service.FileService object at 0x7f44600b39d0>
+input_data = {'files': {'enabled': True}, 'media_files': {'enabled': False}, 'metadata': {'title': 'Test'}}
+identity_simple = <Identity id="1" auth_type="None" provides={Need(method='system_role', value='any_user'), Need(method='id', value=1)}>
+
+    @patch("invenio_records_resources.services.files.tasks.requests.get")
+    def test_publish_with_fetch_files(
+        p_response_raw, app, service, draft_file_service, input_data, identity_simple
+    ):
+        """Tests wether it is possible to submit a record if the file isn't fully downloaded."""
+        draft = service.create(identity_simple, input_data)  # 1
+        file_to_initialise = [
+            {
+                "key": "article.txt",
+                "transfer": {
+                    "type": FETCH_TRANSFER_TYPE,
+                    "url": "https://inveniordm.test/files/article.txt",
+                },
+            }
+        ]
+    
+        files = draft_file_service.init_files(
+            identity_simple, draft.id, data=file_to_initialise
+        )
+    
+        for file_record in files.entries:
+            assert file_record["transfer"]["type"] == FETCH_TRANSFER_TYPE
+    
+        with pytest.raises(ValidationError):
+>           service.publish(identity_simple, draft.id)
+
+tests/services/test_record_service_files.py:518: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/services/records/service.py:423: in publish
+    self.run_components("publish", identity, draft=draft, record=record, uow=uow)
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/base/service.py:67: in run_components
+    getattr(component, action)(*args, **kwargs)
+invenio_drafts_resources/services/records/components/base.py:259: in publish
+    _(
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f445cc88ef0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f445d55ee90>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+----------------------------- Captured stderr call -----------------------------
+[2026-12-28 02:10:36,443] ERROR in tasks: 'files'
+Traceback (most recent call last):
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/files/tasks.py", line 28, in fetch_file
+    service = current_service_registry.get(service_id)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/registry.py", line 26, in get
+    return self._services[service_id]
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'files'
+------------------------------ Captured log call -------------------------------
+ERROR    invenio:tasks.py:74 'files'
+ERROR    celery.app.trace:trace.py:267 Task invenio_records_resources.services.files.tasks.fetch_file[2a7fcdc2-a80e-49e2-bd41-1b3c86a5de20] raised unexpected: KeyError('files')
+Traceback (most recent call last):
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/celery/app/trace.py", line 453, in trace_task
+    R = retval = fun(*args, **kwargs)
+                 ~~~^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/services/files/tasks.py", line 28, in fetch_file
+    service = current_service_registry.get(service_id)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_records_resources/registry.py", line 26, in get
+    return self._services[service_id]
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'files'
+______________________________ test_missing_files ______________________________
+
+app = <Flask 'invenio'>
+service = <invenio_drafts_resources.services.records.service.RecordService object at 0x7f445d55c050>
+identity_simple = <Identity id="1" auth_type="None" provides={Need(method='system_role', value='any_user'), Need(method='id', value=1)}>
+input_data = {'files': {'enabled': True}, 'media_files': {'enabled': False}, 'metadata': {'title': 'Test'}}
+
+    def test_missing_files(app, service, identity_simple, input_data):
+        # Test files.enabled = True when no files
+        draft = service.create(identity_simple, input_data)
+>       draft = service.update_draft(identity_simple, draft.id, input_data)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/services/test_record_service_files.py:527: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/services/records/service.py:300: in update_draft
+    self.run_components(
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/base/service.py:67: in run_components
+    getattr(component, action)(*args, **kwargs)
+invenio_drafts_resources/services/records/components/base.py:131: in update_draft
+    my_message = _(
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f445cc89670>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f445d55ee90>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+___________________________ test_disable_files_error ___________________________
+
+app = <Flask 'invenio'>
+service = <invenio_drafts_resources.services.records.service.RecordService object at 0x7f445d55c050>
+identity_simple = <Identity id="1" auth_type="None" provides={Need(method='system_role', value='any_user'), Need(method='id', value=1)}>
+input_data = {'created': '2026-12-28T02:10:36.657283+00:00', 'expires_at': '2026-12-28 02:10:36.657275+00:00', 'files': {'enabled': False}, 'id': 'phsy6-9p355', ...}
+
+    def test_disable_files_error(app, service, identity_simple, input_data):
+        draft = service.create(identity_simple, input_data)
+        assert draft.data["files"]["enabled"] is True
+    
+        # Add a file
+        add_file_to_draft(service.draft_files, draft.id, "file.txt", identity_simple)
+    
+        # Try to set files.enabled = False
+        input_data = draft.data
+        input_data["files"] = {"enabled": False}
+>       draft = service.update_draft(identity_simple, draft.id, input_data)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/services/test_record_service_files.py:547: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/services/records/service.py:300: in update_draft
+    self.run_components(
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/base/service.py:67: in run_components
+    getattr(component, action)(*args, **kwargs)
+invenio_drafts_resources/services/records/components/base.py:122: in update_draft
+    self.assign_files_enabled(draft, enabled)
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/records/components/files.py:97: in assign_files_enabled
+    self._validate_files_enabled(record, enabled)
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/records/components/files.py:83: in _validate_files_enabled
+    _(
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f445ccfcfb0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f445d55ee90>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+___________________ test_fail_to_publish_draft_with_no_files ___________________
+
+app = <Flask 'invenio'>
+service = <invenio_drafts_resources.services.records.service.RecordService object at 0x7f445d55c050>
+identity_simple = <Identity id="1" auth_type="None" provides={Need(method='system_role', value='any_user'), Need(method='id', value=1)}>
+input_data = {'files': {'enabled': True}, 'media_files': {'enabled': False}, 'metadata': {'title': 'Test'}}
+
+    def test_fail_to_publish_draft_with_no_files(app, service, identity_simple, input_data):
+        input_data["files"] = {"enabled": True}
+        draft = service.create(identity_simple, input_data)
+    
+        with pytest.raises(ValidationError) as e:
+>           service.publish(identity_simple, draft.id)
+
+tests/services/test_record_service_files.py:562: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/services/records/service.py:423: in publish
+    self.run_components("publish", identity, draft=draft, record=record, uow=uow)
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/base/service.py:67: in run_components
+    getattr(component, action)(*args, **kwargs)
+invenio_drafts_resources/services/records/components/base.py:249: in publish
+    _(
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f445ccfd550>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f445d55ee90>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+________________________ test_manage_files_permissions _________________________
+
+app = <Flask 'invenio'>
+service = <invenio_drafts_resources.services.records.service.RecordService object at 0x7f445d55c050>
+identity_simple = <Identity id="1" auth_type="None" provides={Need(method='system_role', value='any_user'), Need(method='id', value=1)}>
+input_data = {'files': {'enabled': False}, 'media_files': {'enabled': False}, 'metadata': {'title': 'Test'}}
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f445cb36c80>
+
+    def test_manage_files_permissions(
+        app, service, identity_simple, input_data, monkeypatch
+    ):
+        class ManageFilesPermissionPolicy(PermissionPolicy):
+            can_manage_files = []
+    
+        monkeypatch.setattr(
+            service.config,
+            "permission_policy_cls",
+            ManageFilesPermissionPolicy,
+        )
+    
+        # Not modifying files options (i.e. sending `files.enabled: true`) doesn't error
+        draft = service.create(identity_simple, input_data)
+        assert not draft.errors
+    
+        # Modyfing/disabling files should return an error
+        input_data["files"]["enabled"] = False
+>       draft = service.create(identity_simple, input_data)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/services/test_record_service_files.py:601: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/services/records/service.py:327: in create
+    res = self._create(
+.venv/lib/python3.14/site-packages/invenio_db/uow.py:251: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/records/service.py:369: in _create
+    self.run_components(
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/base/service.py:67: in run_components
+    getattr(component, action)(*args, **kwargs)
+invenio_drafts_resources/services/records/components/base.py:84: in create
+    _("You don't have permissions to manage files options.")
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f445ccf84d0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f445d55ee90>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_______________________ test_enable_files_after_publish ________________________
+
+app = <Flask 'invenio'>
+db = <SQLAlchemy postgresql+psycopg2://invenio:***@localhost:5432/invenio>
+service = <invenio_drafts_resources.services.records.service.RecordService object at 0x7f445d55c050>
+identity_simple = <Identity id="1" auth_type="None" provides={Need(method='system_role', value='any_user'), Need(method='id', value=1)}>
+identity_system = <Identity id="2" auth_type="None" provides={Need(method='system_role', value='system_process'), Need(method='system_role', value='any_user')}>
+input_data = {'files': {'enabled': False}, 'media_files': {'enabled': False}, 'metadata': {'title': 'Test'}}
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f445cf1ef90>
+
+    def test_enable_files_after_publish(
+        app, db, service, identity_simple, identity_system, input_data, monkeypatch
+    ):
+        """Test enabling files after record is published (initially with files disabled)."""
+    
+        def lock_edit_published_files(service, identity, record=None, draft=None):
+            can_modify = service.check_permission(
+                identity, "modify_locked_files", record=record
+            )
+            if can_modify:
+                return False
+            return True
+    
+        # Configure RDM_LOCK_EDIT_PUBLISHED_FILES to allow editing of published files only for system process
+        monkeypatch.setattr(
+            service.config, "lock_edit_published_files", lock_edit_published_files
+        )
+    
+        # Create a record with files disabled
+        input_data["files"] = {"enabled": False}
+        input_data["media_files"] = {"enabled": False}
+        draft = service.create(identity_simple, input_data)
+        record = service.publish(identity_simple, draft.id)
+        assert record._record.files.enabled is False
+        assert record._record.media_files.enabled is False
+    
+        # Enable files
+        draft = service.edit(identity_simple, record.id)
+        draft.data["files"] = {"enabled": True}
+>       draft = service.update_draft(identity_simple, draft.id, draft.data)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/services/test_record_service_files.py:703: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_drafts_resources/services/records/service.py:300: in update_draft
+    self.run_components(
+.venv/lib/python3.14/site-packages/invenio_records_resources/services/base/service.py:67: in run_components
+    getattr(component, action)(*args, **kwargs)
+invenio_drafts_resources/services/records/components/base.py:131: in update_draft
+    my_message = _(
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f445cfdfef0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f445d55ee90>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+=============================== warnings summary ===============================
+tests/resources/test_files_resource.py: 1 warning
+tests/resources/test_record_resource.py: 1 warning
+tests/resources/test_resource_links.py: 1 warning
+tests/services/test_record_service.py: 1 warning
+tests/services/test_record_service_files.py: 1 warning
+tests/services/test_record_service_search.py: 1 warning
+tests/services/test_record_service_tasks.py: 1 warning
+tests/services/test_records_uow.py: 1 warning
+tests/services/test_services.py: 1 warning
+tests/test_alembic.py: 1 warning
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py:24: FutureWarning: CSRF validation will be enabled by default in the version 1.3.x
+    self.init_app(app)
+
+tests/services/test_record_service_files.py::test_publish_with_remote_files
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_files_rest/models.py:714: SAWarning: Object of type <ObjectVersion> not in session, add operation along 'Bucket.objects' will not proceed (This warning originated from the Session 'autoflush' process, which was invoked automatically in response to a user-initiated operation. Consider using ``no_autoflush`` context manager if this warning happened while initializing objects.)
+    return db.session.query(cls).filter_by(id=file_id).one_or_none()
+
+tests/test_alembic.py::test_alembic
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/alembic/config.py:572: DeprecationWarning: No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+    util.warn_deprecated(
+
+tests/test_alembic.py::test_alembic
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/invenio_oauthclient/alembic/bff1f190b9bd_add_timestamp_oauthclient.py:22: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    current_date = datetime.utcnow()
+
+tests/test_alembic.py::test_alembic
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-drafts-resources/original/.venv/lib/python3.14/site-packages/alembic/ddl/postgresql.py:193: UserWarning: autoincrement and existing_autoincrement only make sense for MySQL
+    super().alter_column(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/invenio-drafts-resources/original_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.11-final-0 _______________
+
+Name                                                                  Stmts   Miss  Cover   Missing
+---------------------------------------------------------------------------------------------------
+invenio_drafts_resources/__init__.py                                      2      0   100%
+invenio_drafts_resources/auditlog/__init__.py                             0      0   100%
+invenio_drafts_resources/auditlog/actions.py                             28      0   100%
+invenio_drafts_resources/auditlog/context.py                             37     22    41%   22-25, 33-41, 49-52, 60-74
+invenio_drafts_resources/records/__init__.py                              3      0   100%
+invenio_drafts_resources/records/api.py                                  94      1    99%   121
+invenio_drafts_resources/records/models.py                               36      0   100%
+invenio_drafts_resources/records/systemfields/__init__.py                 3      0   100%
+invenio_drafts_resources/records/systemfields/parent.py                  50      1    98%   75
+invenio_drafts_resources/records/systemfields/versions.py               130      1    99%   168
+invenio_drafts_resources/resources/__init__.py                            2      0   100%
+invenio_drafts_resources/resources/records/__init__.py                    3      0   100%
+invenio_drafts_resources/resources/records/args.py                        5      0   100%
+invenio_drafts_resources/resources/records/config.py                      6      0   100%
+invenio_drafts_resources/resources/records/errors.py                     16      4    75%   29, 33, 37-42
+invenio_drafts_resources/resources/records/resource.py                   85      2    98%   96-102
+invenio_drafts_resources/services/__init__.py                             2      0   100%
+invenio_drafts_resources/services/records/__init__.py                     3      0   100%
+invenio_drafts_resources/services/records/components/__init__.py          7      0   100%
+invenio_drafts_resources/services/records/components/base.py            126     16    87%   28, 32, 36, 40, 44, 48, 52, 88, 111-119, 124-127, 135-136, 291, 297
+invenio_drafts_resources/services/records/components/files.py             4      0   100%
+invenio_drafts_resources/services/records/components/media_files.py      60      6    90%   48-52, 55, 72-73
+invenio_drafts_resources/services/records/components/metadata.py         10      0   100%
+invenio_drafts_resources/services/records/components/pid.py              12      0   100%
+invenio_drafts_resources/services/records/components/relations.py         4      1    75%   16
+invenio_drafts_resources/services/records/config.py                      49      0   100%
+invenio_drafts_resources/services/records/permissions.py                 11      0   100%
+invenio_drafts_resources/services/records/schema.py                      15      0   100%
+invenio_drafts_resources/services/records/search_params.py               13      0   100%
+invenio_drafts_resources/services/records/service.py                    227     47    79%   59, 72, 107, 119-143, 169-170, 175, 261, 461-462, 471, 560, 592-603, 607-608, 632-636, 684-687, 691-694, 721-749
+invenio_drafts_resources/services/records/tasks.py                        8      0   100%
+invenio_drafts_resources/services/records/uow.py                         36      4    89%   69-70, 75-76
+---------------------------------------------------------------------------------------------------
+TOTAL                                                                  1087    105    90%
+=========================== short test summary info ============================
+FAILED tests/resources/test_files_resource.py::test_import_files_metadata_only - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/resources/test_files_resource.py::test_import_files_no_version - AttributeError: 'MultidirDomain' object has no attribute 'split'
+when serializing dict item 'message'
+FAILED tests/resources/test_record_resource.py::test_delete_draft - AttributeError: 'MultidirDomain' object has no attribute 'split'
+when serializing dict item 'message'
+FAILED tests/resources/test_record_resource.py::test_publish_draft - AttributeError: 'MultidirDomain' object has no attribute 'split'
+when serializing dict item 'message'
+FAILED tests/resources/test_record_resource.py::test_redirect_to_latest_version - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/services/test_record_service_files.py::test_new_version_with_media_files - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/services/test_record_service_files.py::test_new_version_with_media_files_delete - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/services/test_record_service_files.py::test_import_files_disabled - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/services/test_record_service_files.py::test_publish_with_fetch_files - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/services/test_record_service_files.py::test_missing_files - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/services/test_record_service_files.py::test_disable_files_error - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/services/test_record_service_files.py::test_fail_to_publish_draft_with_no_files - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/services/test_record_service_files.py::test_manage_files_permissions - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/services/test_record_service_files.py::test_enable_files_after_publish - AttributeError: 'MultidirDomain' object has no attribute 'split'
+================= 14 failed, 250 passed, 14 warnings in 51.58s =================
+ Container docker_services_cli-opensearch-1 Stopping 
+ Container docker_services_cli-postgresql-1 Stopping 
+ Container docker_services_cli-postgresql-1 Stopped 
+ Container docker_services_cli-postgresql-1 Removing 
+ Container docker_services_cli-opensearch-1 Stopped 
+ Container docker_services_cli-opensearch-1 Removing 
+ Container docker_services_cli-opensearch-1 Removed 
+ Container docker_services_cli-postgresql-1 Removed 
+ Network docker_services_cli_default Removing 
+ Network docker_services_cli_default Removed 

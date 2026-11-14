@@ -1,0 +1,1093 @@
+ Image postgres:18 Pulling 
+ Image opensearchproject/opensearch:3.9.0 Pulling 
+ Image redis:7 Pulling 
+ Image rabbitmq:3-management Pulling 
+ 4f4fb700ef54 Already exists 0B
+ 4f4fb700ef54 Already exists 0B
+ Image redis:7 Pulled 
+ Image postgres:18 Pulled 
+ Image rabbitmq:3-management Pulled 
+ Image opensearchproject/opensearch:3.9.0 Pulled 
+ Network docker_services_cli_default Creating 
+ Network docker_services_cli_default Created 
+ Container docker_services_cli-postgresql-1 Creating 
+ Container docker_services_cli-redis-1 Creating 
+ Container docker_services_cli-rabbitmq-1 Creating 
+ Container docker_services_cli-opensearch-1 Creating 
+ Container docker_services_cli-opensearch-1 Created 
+ Container docker_services_cli-postgresql-1 Created 
+ Container docker_services_cli-redis-1 Created 
+ Container docker_services_cli-rabbitmq-1 Created 
+ Container docker_services_cli-redis-1 Starting 
+ Container docker_services_cli-rabbitmq-1 Starting 
+ Container docker_services_cli-postgresql-1 Starting 
+ Container docker_services_cli-opensearch-1 Starting 
+ Container docker_services_cli-postgresql-1 Started 
+ Container docker_services_cli-rabbitmq-1 Started 
+ Container docker_services_cli-opensearch-1 Started 
+ Container docker_services_cli-redis-1 Started 
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-administration/original
+configfile: pyproject.toml
+testpaths: tests, invenio_administration
+plugins: invenio-4.1.1, pycodestyle-2.5.0, cov-7.1.0, pydocstyle-2.4.0, platformdirs-4.16.0, github-actions-annotate-failures-0.4.3, flask-1.3.0, black-0.6.0, isort-4.0.0
+collected 92 items
+tests/conftest.py ...                                                    [  3%]
+tests/mock_module/__init__.py ...                                        [  6%]
+tests/mock_module/administration/__init__.py ...                         [  9%]
+tests/mock_module/administration/mock.py ...                             [ 13%]
+tests/mock_module/config.py ...                                          [ 16%]
+tests/mock_module/ext.py ...                                             [ 19%]
+tests/mock_module/resource.py ...                                        [ 22%]
+tests/test_admin_menu.py ..E                                             [ 26%]
+tests/test_base.py ..EEEE                                                [ 32%]
+tests/test_details_view.py ..                                            [ 34%]
+tests/test_invenio_administration.py ..EE                                [ 39%]
+tests/test_list_view.py ..                                               [ 41%]
+tests/test_marshmallow_utils.py ..EEEE                                   [ 47%]
+invenio_administration/__init__.py ...                                   [ 51%]
+invenio_administration/admin.py ...                                      [ 54%]
+invenio_administration/config.py ...                                     [ 57%]
+invenio_administration/decorators.py ...                                 [ 60%]
+invenio_administration/errors.py ...                                     [ 64%]
+invenio_administration/ext.py ...                                        [ 67%]
+invenio_administration/generators.py ...                                 [ 70%]
+invenio_administration/marshmallow_utils.py ...                          [ 73%]
+invenio_administration/menu/__init__.py ...                              [ 77%]
+invenio_administration/menu/menu.py ...                                  [ 80%]
+invenio_administration/permissions.py ...                                [ 83%]
+invenio_administration/views/__init__.py ...                             [ 86%]
+invenio_administration/views/base.py ...                                 [ 90%]
+invenio_administration/views/blueprint.py ...                            [ 93%]
+invenio_administration/views/dashboard.py ...                            [ 96%]
+invenio_administration/webpack.py ...                                    [100%]
+==================================== ERRORS ====================================
+____________________ ERROR at setup of test_menu_generation ____________________
+create_app = <function create_app_factory.<locals>._create_app at 0x7f4bdc4e90c0>
+app_config = {'APP_DEFAULT_SECURE_HEADERS': {'content_security_policy': {'default-src': []}, 'force_https': False}, 'APP_THEME': ['semantic-ui'], 'BROKER_URL': 'amqp://localhost:5672//', 'CELERY_CACHE_BACKEND': 'memory', ...}
+request = <SubRequest 'base_app' for <Function test_menu_generation>>
+default_handler = <StreamHandler <stderr> (NOTSET)>, uow_class = None
+    @pytest.fixture(scope="module")
+    def base_app(create_app, app_config, request, default_handler, uow_class):
+        """Base application fixture (without database, search and cache)
+        Scope: module
+        This fixture is responsible for creating the Invenio application. It
+        depends on an application factory fixture that must be defined by the user
+        .. code-block:: python
+            # confest.py
+            import pytest
+            @pytest.fixture(scope='module)
+            def create_app():
+                from invenio_app.factory import create_api
+                return create_api
+        It is possible to overide the application factory for a specific test
+        module, either by defining a fixture like above example, or simply setting
+        the ``create_app`` property on the module:
+        .. code-block:: python
+            # test_something.py
+            from invenio_app.factory import create_api
+            create_app = create_api
+            def test_acase(base_app):
+                # 
+        """
+        # Use create_app from the module if defined, otherwise use default
+        # create_app fixture
+        create_app = getattr(request.module, "create_app", create_app)
+>       app_ = create_app(**app_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_base/app.py:143: in _create_app
+    finalize_app_loader(
+venv/lib/python3.14/site-packages/invenio_base/app.py:220: in finalize_app_loader
+    _loader(app, loader_init_func, entry_points=entry_points)
+venv/lib/python3.14/site-packages/invenio_base/app.py:302: in _loader
+    init_func(ep.load())
+venv/lib/python3.14/site-packages/invenio_base/app.py:218: in loader_init_func
+    func(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:348: in finalize_app
+    init_menu(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:383: in init_menu
+    current_menu.submenu("settings.security").register(
+venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f4bd80189e0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f4bd8dfd6a0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+------------------------------ Captured log setup ------------------------------
+WARNING  invenio:ext.py:286 JSONSCHEMAS_HOST is set to localhost
+ERROR    invenio:app.py:304 Failed to initialize entry point: EntryPoint(name='invenio_accounts', value='invenio_accounts.ext:finalize_app', group='invenio_base.finalize_app')
+__________ ERROR at setup of test_view_registration_from_entry_point ___________
+create_app = <function create_app_factory.<locals>._create_app at 0x7f4bdc4e90c0>
+app_config = {'APP_DEFAULT_SECURE_HEADERS': {'content_security_policy': {'default-src': []}, 'force_https': False}, 'APP_THEME': ['semantic-ui'], 'BROKER_URL': 'amqp://localhost:5672//', 'CELERY_CACHE_BACKEND': 'memory', ...}
+request = <SubRequest 'base_app' for <Function test_view_registration_from_entry_point>>
+default_handler = <StreamHandler <stderr> (NOTSET)>, uow_class = None
+    @pytest.fixture(scope="module")
+    def base_app(create_app, app_config, request, default_handler, uow_class):
+        """Base application fixture (without database, search and cache)
+        Scope: module
+        This fixture is responsible for creating the Invenio application. It
+        depends on an application factory fixture that must be defined by the user
+        .. code-block:: python
+            # confest.py
+            import pytest
+            @pytest.fixture(scope='module)
+            def create_app():
+                from invenio_app.factory import create_api
+                return create_api
+        It is possible to overide the application factory for a specific test
+        module, either by defining a fixture like above example, or simply setting
+        the ``create_app`` property on the module:
+        .. code-block:: python
+            # test_something.py
+            from invenio_app.factory import create_api
+            create_app = create_api
+            def test_acase(base_app):
+                # 
+        """
+        # Use create_app from the module if defined, otherwise use default
+        # create_app fixture
+        create_app = getattr(request.module, "create_app", create_app)
+>       app_ = create_app(**app_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_base/app.py:143: in _create_app
+    finalize_app_loader(
+venv/lib/python3.14/site-packages/invenio_base/app.py:220: in finalize_app_loader
+    _loader(app, loader_init_func, entry_points=entry_points)
+venv/lib/python3.14/site-packages/invenio_base/app.py:302: in _loader
+    init_func(ep.load())
+venv/lib/python3.14/site-packages/invenio_base/app.py:218: in loader_init_func
+    func(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:348: in finalize_app
+    init_menu(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:383: in init_menu
+    current_menu.submenu("settings.security").register(
+venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f4bd800f450>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f4bd7fc2c10>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+------------------------------ Captured log setup ------------------------------
+WARNING  invenio:ext.py:286 JSONSCHEMAS_HOST is set to localhost
+ERROR    invenio:app.py:304 Failed to initialize entry point: EntryPoint(name='invenio_accounts', value='invenio_accounts.ext:finalize_app', group='invenio_base.finalize_app')
+_____________ ERROR at setup of test_view_registration_duplicated ______________
+create_app = <function create_app_factory.<locals>._create_app at 0x7f4bdc4e90c0>
+app_config = {'APP_DEFAULT_SECURE_HEADERS': {'content_security_policy': {'default-src': []}, 'force_https': False}, 'APP_THEME': ['semantic-ui'], 'BROKER_URL': 'amqp://localhost:5672//', 'CELERY_CACHE_BACKEND': 'memory', ...}
+request = <SubRequest 'base_app' for <Function test_view_registration_from_entry_point>>
+default_handler = <StreamHandler <stderr> (NOTSET)>, uow_class = None
+    @pytest.fixture(scope="module")
+    def base_app(create_app, app_config, request, default_handler, uow_class):
+        """Base application fixture (without database, search and cache)
+        Scope: module
+        This fixture is responsible for creating the Invenio application. It
+        depends on an application factory fixture that must be defined by the user
+        .. code-block:: python
+            # confest.py
+            import pytest
+            @pytest.fixture(scope='module)
+            def create_app():
+                from invenio_app.factory import create_api
+                return create_api
+        It is possible to overide the application factory for a specific test
+        module, either by defining a fixture like above example, or simply setting
+        the ``create_app`` property on the module:
+        .. code-block:: python
+            # test_something.py
+            from invenio_app.factory import create_api
+            create_app = create_api
+            def test_acase(base_app):
+                # 
+        """
+        # Use create_app from the module if defined, otherwise use default
+        # create_app fixture
+        create_app = getattr(request.module, "create_app", create_app)
+>       app_ = create_app(**app_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_base/app.py:143: in _create_app
+    finalize_app_loader(
+venv/lib/python3.14/site-packages/invenio_base/app.py:220: in finalize_app_loader
+    _loader(app, loader_init_func, entry_points=entry_points)
+venv/lib/python3.14/site-packages/invenio_base/app.py:302: in _loader
+    init_func(ep.load())
+venv/lib/python3.14/site-packages/invenio_base/app.py:218: in loader_init_func
+    func(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:348: in finalize_app
+    init_menu(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:383: in init_menu
+    current_menu.submenu("settings.security").register(
+venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f4bd800f450>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f4bd7fc2c10>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_____________ ERROR at setup of test_view_registration_url_naming ______________
+create_app = <function create_app_factory.<locals>._create_app at 0x7f4bdc4e90c0>
+app_config = {'APP_DEFAULT_SECURE_HEADERS': {'content_security_policy': {'default-src': []}, 'force_https': False}, 'APP_THEME': ['semantic-ui'], 'BROKER_URL': 'amqp://localhost:5672//', 'CELERY_CACHE_BACKEND': 'memory', ...}
+request = <SubRequest 'base_app' for <Function test_view_registration_from_entry_point>>
+default_handler = <StreamHandler <stderr> (NOTSET)>, uow_class = None
+    @pytest.fixture(scope="module")
+    def base_app(create_app, app_config, request, default_handler, uow_class):
+        """Base application fixture (without database, search and cache)
+        Scope: module
+        This fixture is responsible for creating the Invenio application. It
+        depends on an application factory fixture that must be defined by the user
+        .. code-block:: python
+            # confest.py
+            import pytest
+            @pytest.fixture(scope='module)
+            def create_app():
+                from invenio_app.factory import create_api
+                return create_api
+        It is possible to overide the application factory for a specific test
+        module, either by defining a fixture like above example, or simply setting
+        the ``create_app`` property on the module:
+        .. code-block:: python
+            # test_something.py
+            from invenio_app.factory import create_api
+            create_app = create_api
+            def test_acase(base_app):
+                # 
+        """
+        # Use create_app from the module if defined, otherwise use default
+        # create_app fixture
+        create_app = getattr(request.module, "create_app", create_app)
+>       app_ = create_app(**app_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_base/app.py:143: in _create_app
+    finalize_app_loader(
+venv/lib/python3.14/site-packages/invenio_base/app.py:220: in finalize_app_loader
+    _loader(app, loader_init_func, entry_points=entry_points)
+venv/lib/python3.14/site-packages/invenio_base/app.py:302: in _loader
+    init_func(ep.load())
+venv/lib/python3.14/site-packages/invenio_base/app.py:218: in loader_init_func
+    func(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:348: in finalize_app
+    init_menu(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:383: in init_menu
+    current_menu.submenu("settings.security").register(
+venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f4bd800f450>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f4bd7fc2c10>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+____________ ERROR at setup of test_view_registration_url_explicit _____________
+create_app = <function create_app_factory.<locals>._create_app at 0x7f4bdc4e90c0>
+app_config = {'APP_DEFAULT_SECURE_HEADERS': {'content_security_policy': {'default-src': []}, 'force_https': False}, 'APP_THEME': ['semantic-ui'], 'BROKER_URL': 'amqp://localhost:5672//', 'CELERY_CACHE_BACKEND': 'memory', ...}
+request = <SubRequest 'base_app' for <Function test_view_registration_from_entry_point>>
+default_handler = <StreamHandler <stderr> (NOTSET)>, uow_class = None
+    @pytest.fixture(scope="module")
+    def base_app(create_app, app_config, request, default_handler, uow_class):
+        """Base application fixture (without database, search and cache)
+        Scope: module
+        This fixture is responsible for creating the Invenio application. It
+        depends on an application factory fixture that must be defined by the user
+        .. code-block:: python
+            # confest.py
+            import pytest
+            @pytest.fixture(scope='module)
+            def create_app():
+                from invenio_app.factory import create_api
+                return create_api
+        It is possible to overide the application factory for a specific test
+        module, either by defining a fixture like above example, or simply setting
+        the ``create_app`` property on the module:
+        .. code-block:: python
+            # test_something.py
+            from invenio_app.factory import create_api
+            create_app = create_api
+            def test_acase(base_app):
+                # 
+        """
+        # Use create_app from the module if defined, otherwise use default
+        # create_app fixture
+        create_app = getattr(request.module, "create_app", create_app)
+>       app_ = create_app(**app_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_base/app.py:143: in _create_app
+    finalize_app_loader(
+venv/lib/python3.14/site-packages/invenio_base/app.py:220: in finalize_app_loader
+    _loader(app, loader_init_func, entry_points=entry_points)
+venv/lib/python3.14/site-packages/invenio_base/app.py:302: in _loader
+    init_func(ep.load())
+venv/lib/python3.14/site-packages/invenio_base/app.py:218: in loader_init_func
+    func(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:348: in finalize_app
+    init_menu(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:383: in init_menu
+    current_menu.submenu("settings.security").register(
+venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f4bd800f450>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f4bd7fc2c10>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+________________________ ERROR at setup of test_version ________________________
+create_app = <function create_app_factory.<locals>._create_app at 0x7f4bdc4e90c0>
+app_config = {'APP_DEFAULT_SECURE_HEADERS': {'content_security_policy': {'default-src': []}, 'force_https': False}, 'APP_THEME': ['semantic-ui'], 'BROKER_URL': 'amqp://localhost:5672//', 'CELERY_CACHE_BACKEND': 'memory', ...}
+request = <SubRequest 'base_app' for <Function test_version>>
+default_handler = <StreamHandler <stderr> (NOTSET)>, uow_class = None
+    @pytest.fixture(scope="module")
+    def base_app(create_app, app_config, request, default_handler, uow_class):
+        """Base application fixture (without database, search and cache)
+        Scope: module
+        This fixture is responsible for creating the Invenio application. It
+        depends on an application factory fixture that must be defined by the user
+        .. code-block:: python
+            # confest.py
+            import pytest
+            @pytest.fixture(scope='module)
+            def create_app():
+                from invenio_app.factory import create_api
+                return create_api
+        It is possible to overide the application factory for a specific test
+        module, either by defining a fixture like above example, or simply setting
+        the ``create_app`` property on the module:
+        .. code-block:: python
+            # test_something.py
+            from invenio_app.factory import create_api
+            create_app = create_api
+            def test_acase(base_app):
+                # 
+        """
+        # Use create_app from the module if defined, otherwise use default
+        # create_app fixture
+        create_app = getattr(request.module, "create_app", create_app)
+>       app_ = create_app(**app_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_base/app.py:143: in _create_app
+    finalize_app_loader(
+venv/lib/python3.14/site-packages/invenio_base/app.py:220: in finalize_app_loader
+    _loader(app, loader_init_func, entry_points=entry_points)
+venv/lib/python3.14/site-packages/invenio_base/app.py:302: in _loader
+    init_func(ep.load())
+venv/lib/python3.14/site-packages/invenio_base/app.py:218: in loader_init_func
+    func(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:348: in finalize_app
+    init_menu(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:383: in init_menu
+    current_menu.submenu("settings.security").register(
+venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f4bd7e397c0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f4bd7ef2710>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+------------------------------ Captured log setup ------------------------------
+WARNING  invenio:ext.py:286 JSONSCHEMAS_HOST is set to localhost
+ERROR    invenio:app.py:304 Failed to initialize entry point: EntryPoint(name='invenio_accounts', value='invenio_accounts.ext:finalize_app', group='invenio_base.finalize_app')
+_________________________ ERROR at setup of test_init __________________________
+create_app = <function create_app_factory.<locals>._create_app at 0x7f4bdc4e90c0>
+app_config = {'APP_DEFAULT_SECURE_HEADERS': {'content_security_policy': {'default-src': []}, 'force_https': False}, 'APP_THEME': ['semantic-ui'], 'BROKER_URL': 'amqp://localhost:5672//', 'CELERY_CACHE_BACKEND': 'memory', ...}
+request = <SubRequest 'base_app' for <Function test_version>>
+default_handler = <StreamHandler <stderr> (NOTSET)>, uow_class = None
+    @pytest.fixture(scope="module")
+    def base_app(create_app, app_config, request, default_handler, uow_class):
+        """Base application fixture (without database, search and cache)
+        Scope: module
+        This fixture is responsible for creating the Invenio application. It
+        depends on an application factory fixture that must be defined by the user
+        .. code-block:: python
+            # confest.py
+            import pytest
+            @pytest.fixture(scope='module)
+            def create_app():
+                from invenio_app.factory import create_api
+                return create_api
+        It is possible to overide the application factory for a specific test
+        module, either by defining a fixture like above example, or simply setting
+        the ``create_app`` property on the module:
+        .. code-block:: python
+            # test_something.py
+            from invenio_app.factory import create_api
+            create_app = create_api
+            def test_acase(base_app):
+                # 
+        """
+        # Use create_app from the module if defined, otherwise use default
+        # create_app fixture
+        create_app = getattr(request.module, "create_app", create_app)
+>       app_ = create_app(**app_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_base/app.py:143: in _create_app
+    finalize_app_loader(
+venv/lib/python3.14/site-packages/invenio_base/app.py:220: in finalize_app_loader
+    _loader(app, loader_init_func, entry_points=entry_points)
+venv/lib/python3.14/site-packages/invenio_base/app.py:302: in _loader
+    init_func(ep.load())
+venv/lib/python3.14/site-packages/invenio_base/app.py:218: in loader_init_func
+    func(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:348: in finalize_app
+    init_menu(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:383: in init_menu
+    current_menu.submenu("settings.security").register(
+venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f4bd7e397c0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f4bd7ef2710>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+__________ ERROR at setup of test_jsonify_schema_with_standard_fields __________
+create_app = <function create_app_factory.<locals>._create_app at 0x7f4bdc4e90c0>
+app_config = {'APP_DEFAULT_SECURE_HEADERS': {'content_security_policy': {'default-src': []}, 'force_https': False}, 'APP_THEME': ['semantic-ui'], 'BROKER_URL': 'amqp://localhost:5672//', 'CELERY_CACHE_BACKEND': 'memory', ...}
+request = <SubRequest 'base_app' for <Function test_jsonify_schema_with_standard_fields>>
+default_handler = <StreamHandler <stderr> (NOTSET)>, uow_class = None
+    @pytest.fixture(scope="module")
+    def base_app(create_app, app_config, request, default_handler, uow_class):
+        """Base application fixture (without database, search and cache)
+        Scope: module
+        This fixture is responsible for creating the Invenio application. It
+        depends on an application factory fixture that must be defined by the user
+        .. code-block:: python
+            # confest.py
+            import pytest
+            @pytest.fixture(scope='module)
+            def create_app():
+                from invenio_app.factory import create_api
+                return create_api
+        It is possible to overide the application factory for a specific test
+        module, either by defining a fixture like above example, or simply setting
+        the ``create_app`` property on the module:
+        .. code-block:: python
+            # test_something.py
+            from invenio_app.factory import create_api
+            create_app = create_api
+            def test_acase(base_app):
+                # 
+        """
+        # Use create_app from the module if defined, otherwise use default
+        # create_app fixture
+        create_app = getattr(request.module, "create_app", create_app)
+>       app_ = create_app(**app_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_base/app.py:143: in _create_app
+    finalize_app_loader(
+venv/lib/python3.14/site-packages/invenio_base/app.py:220: in finalize_app_loader
+    _loader(app, loader_init_func, entry_points=entry_points)
+venv/lib/python3.14/site-packages/invenio_base/app.py:302: in _loader
+    init_func(ep.load())
+venv/lib/python3.14/site-packages/invenio_base/app.py:218: in loader_init_func
+    func(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:348: in finalize_app
+    init_menu(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:383: in init_menu
+    current_menu.submenu("settings.security").register(
+venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f4bd7d4cad0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f4bd7da87d0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+------------------------------ Captured log setup ------------------------------
+WARNING  invenio:ext.py:286 JSONSCHEMAS_HOST is set to localhost
+ERROR    invenio:app.py:304 Failed to initialize entry point: EntryPoint(name='invenio_accounts', value='invenio_accounts.ext:finalize_app', group='invenio_base.finalize_app')
+___________ ERROR at setup of test_jsonify_schema_with_custom_field ____________
+create_app = <function create_app_factory.<locals>._create_app at 0x7f4bdc4e90c0>
+app_config = {'APP_DEFAULT_SECURE_HEADERS': {'content_security_policy': {'default-src': []}, 'force_https': False}, 'APP_THEME': ['semantic-ui'], 'BROKER_URL': 'amqp://localhost:5672//', 'CELERY_CACHE_BACKEND': 'memory', ...}
+request = <SubRequest 'base_app' for <Function test_jsonify_schema_with_standard_fields>>
+default_handler = <StreamHandler <stderr> (NOTSET)>, uow_class = None
+    @pytest.fixture(scope="module")
+    def base_app(create_app, app_config, request, default_handler, uow_class):
+        """Base application fixture (without database, search and cache)
+        Scope: module
+        This fixture is responsible for creating the Invenio application. It
+        depends on an application factory fixture that must be defined by the user
+        .. code-block:: python
+            # confest.py
+            import pytest
+            @pytest.fixture(scope='module)
+            def create_app():
+                from invenio_app.factory import create_api
+                return create_api
+        It is possible to overide the application factory for a specific test
+        module, either by defining a fixture like above example, or simply setting
+        the ``create_app`` property on the module:
+        .. code-block:: python
+            # test_something.py
+            from invenio_app.factory import create_api
+            create_app = create_api
+            def test_acase(base_app):
+                # 
+        """
+        # Use create_app from the module if defined, otherwise use default
+        # create_app fixture
+        create_app = getattr(request.module, "create_app", create_app)
+>       app_ = create_app(**app_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_base/app.py:143: in _create_app
+    finalize_app_loader(
+venv/lib/python3.14/site-packages/invenio_base/app.py:220: in finalize_app_loader
+    _loader(app, loader_init_func, entry_points=entry_points)
+venv/lib/python3.14/site-packages/invenio_base/app.py:302: in _loader
+    init_func(ep.load())
+venv/lib/python3.14/site-packages/invenio_base/app.py:218: in loader_init_func
+    func(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:348: in finalize_app
+    init_menu(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:383: in init_menu
+    current_menu.submenu("settings.security").register(
+venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f4bd7d4cad0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f4bd7da87d0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+__________ ERROR at setup of test_jsonify_schema_with_inherited_field __________
+create_app = <function create_app_factory.<locals>._create_app at 0x7f4bdc4e90c0>
+app_config = {'APP_DEFAULT_SECURE_HEADERS': {'content_security_policy': {'default-src': []}, 'force_https': False}, 'APP_THEME': ['semantic-ui'], 'BROKER_URL': 'amqp://localhost:5672//', 'CELERY_CACHE_BACKEND': 'memory', ...}
+request = <SubRequest 'base_app' for <Function test_jsonify_schema_with_standard_fields>>
+default_handler = <StreamHandler <stderr> (NOTSET)>, uow_class = None
+    @pytest.fixture(scope="module")
+    def base_app(create_app, app_config, request, default_handler, uow_class):
+        """Base application fixture (without database, search and cache)
+        Scope: module
+        This fixture is responsible for creating the Invenio application. It
+        depends on an application factory fixture that must be defined by the user
+        .. code-block:: python
+            # confest.py
+            import pytest
+            @pytest.fixture(scope='module)
+            def create_app():
+                from invenio_app.factory import create_api
+                return create_api
+        It is possible to overide the application factory for a specific test
+        module, either by defining a fixture like above example, or simply setting
+        the ``create_app`` property on the module:
+        .. code-block:: python
+            # test_something.py
+            from invenio_app.factory import create_api
+            create_app = create_api
+            def test_acase(base_app):
+                # 
+        """
+        # Use create_app from the module if defined, otherwise use default
+        # create_app fixture
+        create_app = getattr(request.module, "create_app", create_app)
+>       app_ = create_app(**app_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_base/app.py:143: in _create_app
+    finalize_app_loader(
+venv/lib/python3.14/site-packages/invenio_base/app.py:220: in finalize_app_loader
+    _loader(app, loader_init_func, entry_points=entry_points)
+venv/lib/python3.14/site-packages/invenio_base/app.py:302: in _loader
+    init_func(ep.load())
+venv/lib/python3.14/site-packages/invenio_base/app.py:218: in loader_init_func
+    func(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:348: in finalize_app
+    init_menu(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:383: in init_menu
+    current_menu.submenu("settings.security").register(
+venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f4bd7d4cad0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f4bd7da87d0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+________ ERROR at setup of test_jsonify_schema_with_unrecognized_field _________
+create_app = <function create_app_factory.<locals>._create_app at 0x7f4bdc4e90c0>
+app_config = {'APP_DEFAULT_SECURE_HEADERS': {'content_security_policy': {'default-src': []}, 'force_https': False}, 'APP_THEME': ['semantic-ui'], 'BROKER_URL': 'amqp://localhost:5672//', 'CELERY_CACHE_BACKEND': 'memory', ...}
+request = <SubRequest 'base_app' for <Function test_jsonify_schema_with_standard_fields>>
+default_handler = <StreamHandler <stderr> (NOTSET)>, uow_class = None
+    @pytest.fixture(scope="module")
+    def base_app(create_app, app_config, request, default_handler, uow_class):
+        """Base application fixture (without database, search and cache)
+        Scope: module
+        This fixture is responsible for creating the Invenio application. It
+        depends on an application factory fixture that must be defined by the user
+        .. code-block:: python
+            # confest.py
+            import pytest
+            @pytest.fixture(scope='module)
+            def create_app():
+                from invenio_app.factory import create_api
+                return create_api
+        It is possible to overide the application factory for a specific test
+        module, either by defining a fixture like above example, or simply setting
+        the ``create_app`` property on the module:
+        .. code-block:: python
+            # test_something.py
+            from invenio_app.factory import create_api
+            create_app = create_api
+            def test_acase(base_app):
+                # 
+        """
+        # Use create_app from the module if defined, otherwise use default
+        # create_app fixture
+        create_app = getattr(request.module, "create_app", create_app)
+>       app_ = create_app(**app_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/pytest_invenio/fixtures.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_base/app.py:143: in _create_app
+    finalize_app_loader(
+venv/lib/python3.14/site-packages/invenio_base/app.py:220: in finalize_app_loader
+    _loader(app, loader_init_func, entry_points=entry_points)
+venv/lib/python3.14/site-packages/invenio_base/app.py:302: in _loader
+    init_func(ep.load())
+venv/lib/python3.14/site-packages/invenio_base/app.py:218: in loader_init_func
+    func(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:348: in finalize_app
+    init_menu(app)
+venv/lib/python3.14/site-packages/invenio_accounts/ext.py:383: in init_menu
+    current_menu.submenu("settings.security").register(
+venv/lib/python3.14/site-packages/flask_menu/menu.py:88: in register
+    self._text = text or self.name
+                 ^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:33: in __len__
+    return len(str(self))
+               ^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/speaklater.py:27: in __str__
+    return str(self._func(*self._args, **self._kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f4bd7d4cad0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f4bd7da87d0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+=============================== warnings summary ===============================
+tests/test_base.py:10
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-administration/original/tests/test_base.py:10: PytestCollectionWarning: cannot collect test class 'TestCustomView' because it has a __init__ constructor (from: tests/test_base.py)
+    class TestCustomView(AdminView):
+tests/test_marshmallow_utils.py:29
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-administration/original/tests/test_marshmallow_utils.py:29: PytestCollectionWarning: cannot collect test class 'TestSchema' because it has a __init__ constructor (from: tests/test_marshmallow_utils.py)
+    class TestSchema(Schema):
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/invenio-administration/original_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.11-final-0 _______________
+Name                                          Stmts   Miss  Cover   Missing
+invenio_administration/__init__.py                3      0   100%
+invenio_administration/admin.py                  49      5    90%   50, 68-69, 97, 99
+invenio_administration/config.py                 10      0   100%
+invenio_administration/decorators.py              1      0   100%
+invenio_administration/errors.py                 19      6    68%   15, 29, 43, 51, 65, 78
+invenio_administration/ext.py                    57      8    86%   56, 105-113
+invenio_administration/generators.py              7      2    71%   16, 20
+invenio_administration/marshmallow_utils.py      49     41    16%   59-65, 70-168
+invenio_administration/menu/__init__.py           2      0   100%
+invenio_administration/menu/menu.py              88     48    45%   29, 33-98, 109, 124, 127-128, 153, 161-164, 198-201
+invenio_administration/permissions.py             9      0   100%
+invenio_administration/views/__init__.py          2      0   100%
+invenio_administration/views/base.py            237     77    68%   63, 83, 88, 94, 100-105, 112, 123, 127-128, 132, 167, 169, 174, 179, 183-187, 194, 201, 205-211, 215, 227-239, 243-246, 250-251, 268-272, 295, 306-309, 363, 367-369, 373, 386-388, 392-394, 398-402, 425, 467, 471, 475, 479
+invenio_administration/views/blueprint.py         3      0   100%
+invenio_administration/views/dashboard.py        13      0   100%
+invenio_administration/webpack.py                 7      0   100%
+TOTAL                                           556    187    66%
+=========================== short test summary info ============================
+ERROR tests/test_admin_menu.py::test_menu_generation - AttributeError: 'MultidirDomain' object has no attribute 'split'
+ERROR tests/test_base.py::test_view_registration_from_entry_point - AttributeError: 'MultidirDomain' object has no attribute 'split'
+ERROR tests/test_base.py::test_view_registration_duplicated - AttributeError: 'MultidirDomain' object has no attribute 'split'
+ERROR tests/test_base.py::test_view_registration_url_naming - AttributeError: 'MultidirDomain' object has no attribute 'split'
+ERROR tests/test_base.py::test_view_registration_url_explicit - AttributeError: 'MultidirDomain' object has no attribute 'split'
+ERROR tests/test_invenio_administration.py::test_version - AttributeError: 'MultidirDomain' object has no attribute 'split'
+ERROR tests/test_invenio_administration.py::test_init - AttributeError: 'MultidirDomain' object has no attribute 'split'
+ERROR tests/test_marshmallow_utils.py::test_jsonify_schema_with_standard_fields - AttributeError: 'MultidirDomain' object has no attribute 'split'
+ERROR tests/test_marshmallow_utils.py::test_jsonify_schema_with_custom_field - AttributeError: 'MultidirDomain' object has no attribute 'split'
+ERROR tests/test_marshmallow_utils.py::test_jsonify_schema_with_inherited_field - AttributeError: 'MultidirDomain' object has no attribute 'split'
+ERROR tests/test_marshmallow_utils.py::test_jsonify_schema_with_unrecognized_field - AttributeError: 'MultidirDomain' object has no attribute 'split'
+================== 81 passed, 2 warnings, 11 errors in 5.53s ===================
+ Container docker_services_cli-opensearch-1 Stopping 
+ Container docker_services_cli-rabbitmq-1 Stopping 
+ Container docker_services_cli-redis-1 Stopping 
+ Container docker_services_cli-postgresql-1 Stopping 
+ Container docker_services_cli-redis-1 Stopped 
+ Container docker_services_cli-redis-1 Removing 
+ Container docker_services_cli-postgresql-1 Stopped 
+ Container docker_services_cli-postgresql-1 Removing 
+ Container docker_services_cli-opensearch-1 Stopped 
+ Container docker_services_cli-opensearch-1 Removing 
+ Container docker_services_cli-opensearch-1 Removed 
+ Container docker_services_cli-postgresql-1 Removed 
+ Container docker_services_cli-redis-1 Removed 
+ Container docker_services_cli-rabbitmq-1 Stopped 
+ Container docker_services_cli-rabbitmq-1 Removing 
+ Container docker_services_cli-rabbitmq-1 Removed 
+ Network docker_services_cli_default Removing 
+ Network docker_services_cli_default Removed 

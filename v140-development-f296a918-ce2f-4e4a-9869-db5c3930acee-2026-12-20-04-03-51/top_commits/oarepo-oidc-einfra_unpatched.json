@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "c0de946",
+    "message": "fix: remove pytest from production package"
+  },
+  {
+    "hash": "a2c22b4",
+    "message": "[skip ci] Bump version to v9.1.0"
+  },
+  {
+    "hash": "1b1053a",
+    "message": "fix: suffix -> issuer"
+  },
+  {
+    "hash": "c22fa43",
+    "message": "suffix -> issuer"
+  },
+  {
+    "hash": "c81f8db",
+    "message": "feat: Parsing and validating entitlement suffixes"
+  },
+  {
+    "hash": "3d00cad",
+    "message": "moved vars to run.sh"
+  },
+  {
+    "hash": "7bcfb32",
+    "message": "lint and docs errors"
+  },
+  {
+    "hash": "ad54de0",
+    "message": "Major version bump due to major bump in packages: oarepo-runtime, oarepo-requests"
+  },
+  {
+    "hash": "d5e4a02",
+    "message": "[skip ci] Bump version to v8.0.1"
+  },
+  {
+    "hash": "fa632d0",
+    "message": "Data migration to remove AAI requests and inactive memberships"
+  },
+  {
+    "hash": "a3a76a5",
+    "message": "Bump version from 8.0.0a1 to 8.0.0"
+  },
+  {
+    "hash": "f4d0812",
+    "message": "Added einfra_eligible_parser_factory"
+  },
+  {
+    "hash": "8d2dd33",
+    "message": "Support for entitlement parser"
+  },
+  {
+    "hash": "49341d2",
+    "message": "version bump"
+  },
+  {
+    "hash": "290fcc2",
+    "message": "lint"
+  },
+  {
+    "hash": "00ce214",
+    "message": "token exchange test"
+  },
+  {
+    "hash": "1f0ee70",
+    "message": "more tests"
+  },
+  {
+    "hash": "060e35b",
+    "message": "more tests"
+  },
+  {
+    "hash": "3b7f9d6",
+    "message": "fix: transactions"
+  },
+  {
+    "hash": "3f8278e",
+    "message": "fix: tests"
+  },
+  {
+    "hash": "922f07f",
+    "message": "working on tests"
+  },
+  {
+    "hash": "d4239c4",
+    "message": "reworking einfra integration"
+  },
+  {
+    "hash": "3ac2180",
+    "message": "Converted to ty and the new runner"
+  },
+  {
+    "hash": "4b8c8bb",
+    "message": "[skip ci] Bump version to v7.2.1"
+  },
+  {
+    "hash": "c2b91e5",
+    "message": "do not abort on different auth scheme (#52)"
+  },
+  {
+    "hash": "4961b9c",
+    "message": "[skip ci] Bump version to v7.2.0"
+  },
+  {
+    "hash": "d76bd7e",
+    "message": "feat: token exchange provider (#51)"
+  },
+  {
+    "hash": "da49960",
+    "message": "[skip ci] Bump version to v7.1.1"
+  },
+  {
+    "hash": "ce824f5",
+    "message": "fix: use validation error instead of value error (#50)"
+  },
+  {
+    "hash": "2838630",
+    "message": "[skip ci] Bump version to v7.1.0"
+  },
+  {
+    "hash": "6270a1d",
+    "message": "fix: invenio in 27.0.0 changed the name of the method to accept_member_request (#49)"
+  },
+  {
+    "hash": "906a07d",
+    "message": "[skip ci] Bump version to v7.0.3"
+  },
+  {
+    "hash": "dc3473a",
+    "message": "fix: not changing email when user already exists with the same email (#48)"
+  },
+  {
+    "hash": "8b9f6b1",
+    "message": "[skip ci] Bump version to v7.0.2"
+  },
+  {
+    "hash": "091d963",
+    "message": "fix: user service strips none, so we need to use a 'real' username (#47)"
+  },
+  {
+    "hash": "652ae8c",
+    "message": "[skip ci] Bump version to v7.0.1"
+  },
+  {
+    "hash": "f656e80",
+    "message": "fix: removed obsolete cesnet scope (#46)"
+  },
+  {
+    "hash": "e1c66a4",
+    "message": "mandatory username fix (#45)"
+  },
+  {
+    "hash": "daba569",
+    "message": "Major version bump due to major bump in packages: invenio-rdm-records (#44)"
+  },
+  {
+    "hash": "e3aaafb",
+    "message": "Major version bump due to major bump in packages: invenio-communities, oarepo-runtime, oarepo-requests (#43)"
+  },
+  {
+    "hash": "0efd6a5",
+    "message": "Major version bump due to changes in ivenio (#42)"
+  },
+  {
+    "hash": "e82c5ae",
+    "message": "[skip ci] Bump version to v4.2.0"
+  },
+  {
+    "hash": "5af94a4",
+    "message": "Upgrading invenio - request validation changed (#41)"
+  },
+  {
+    "hash": "a2a4402",
+    "message": "Feat OIDC groups roles (#40)"
+  },
+  {
+    "hash": "0822037",
+    "message": "Bump to v4.0.0 - Major release (#39)"
+  },
+  {
+    "hash": "f9574b9",
+    "message": "[skip ci] Bump version to v3.0.1"
+  },
+  {
+    "hash": "9f678fb",
+    "message": "Switched to python 3.14 (#38)"
+  },
+  {
+    "hash": "d625d1a",
+    "message": "Major version bump (#37)"
+  },
+  {
+    "hash": "d8cbb9b",
+    "message": "[skip ci] Bump version to 2.0.0dev4"
+  },
+  {
+    "hash": "1d12305",
+    "message": "Delete community fix (#36)"
+  }
+]

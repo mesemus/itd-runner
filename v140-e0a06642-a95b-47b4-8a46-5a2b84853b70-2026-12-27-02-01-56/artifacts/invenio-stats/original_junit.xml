@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="3" skipped="0" tests="197" time="31.181" timestamp="2026-12-27T02:08:00.645793+00:00" hostname="runnervmee2he"><testcase classname="tests.conftest" name="ISORT" time="0.013" /><testcase classname="tests.conftest" name="black" time="0.296" /><testcase classname="tests.conftest" name="PYDOCSTYLE" time="0.021" /><testcase classname="tests.contrib.test_event_builders" name="ISORT" time="0.004" /><testcase classname="tests.contrib.test_event_builders" name="black" time="0.141" /><testcase classname="tests.contrib.test_event_builders" name="test_file_download_event_builder" time="1.620" /><testcase classname="tests.contrib.test_event_builders" name="test_record_view_event_builder" time="0.117" /><testcase classname="tests.contrib.test_event_builders" name="test_file_download_event_builder_aware_datetime" time="0.146" /><testcase classname="tests.contrib.test_event_builders" name="test_record_view_event_builder_aware_datetime" time="0.113" /><testcase classname="tests.helpers" name="ISORT" time="0.007" /><testcase classname="tests.helpers" name="black" time="0.131" /><testcase classname="tests.helpers" name="PYDOCSTYLE" time="0.003" /><testcase classname="tests.test_aggregations" name="ISORT" time="0.005" /><testcase classname="tests.test_aggregations" name="black" time="0.171" /><testcase classname="tests.test_aggregations" name="test_wrong_intervals" time="0.293" /><testcase classname="tests.test_aggregations" name="test_get_bookmark[indexed_events0]" time="0.637" /><testcase classname="tests.test_aggregations" name="test_overwriting_aggregations" time="1.151" /><testcase classname="tests.test_aggregations" name="test_aggregation_without_events" time="0.247" /><testcase classname="tests.test_aggregations" name="test_bookmark_removal" time="1.446" /><testcase classname="tests.test_aggregations" name="test_date_range[indexed_events0]" time="0.754" /><testcase classname="tests.test_aggregations" name="test_filter_robots[True-indexed_events0]" time="0.509" /><testcase classname="tests.test_aggregations" name="test_filter_robots[False-indexed_events0]" time="0.439" /><testcase classname="tests.test_aggregations" name="test_metric_aggregations" time="0.373" /><testcase classname="tests.test_cli" name="ISORT" time="0.005" /><testcase classname="tests.test_cli" name="black" time="0.161" /><testcase classname="tests.test_cli" name="test_events_process" time="0.752" /><testcase classname="tests.test_cli" name="test_aggregations_process[indexed_events0]" time="1.155" /><testcase classname="tests.test_cli" name="test_aggregations_delete[aggregated_events0]" time="0.895" /><testcase classname="tests.test_cli" name="test_aggregations_list_bookmarks[aggregated_events0]" time="0.721" /><testcase classname="tests.test_events" name="ISORT" time="0.004" /><testcase classname="tests.test_events" name="black" time="0.144" /><testcase classname="tests.test_events" name="test_event_queues_declare" time="0.179" /><testcase classname="tests.test_events" name="test_publish_and_consume_events" time="0.032" /><testcase classname="tests.test_invenio_stats" name="ISORT" time="0.005" /><testcase classname="tests.test_invenio_stats" name="black" time="0.140" /><testcase classname="tests.test_invenio_stats" name="test_version" time="0.000" /><testcase classname="tests.test_invenio_stats" name="test_init" time="0.003" /><testcase classname="tests.test_invenio_stats" name="test_extension_get_query_cache" time="0.283" /><testcase classname="tests.test_invenio_stats" name="test_finalize_app_warms_event_state" time="0.010" /><testcase classname="tests.test_prefixing" name="ISORT" time="0.005" /><testcase classname="tests.test_prefixing" name="black" time="0.149" /><testcase classname="tests.test_prefixing" name="test_index_prefix" time="2.810" /><testcase classname="tests.test_processors" name="ISORT" time="0.006" /><testcase classname="tests.test_processors" name="black" time="0.162" /><testcase classname="tests.test_processors" name="test_anonymize_user[131.169.180.47-None-None-None-timestamp0-DE-1850abef504ce64cb6b38fa60fe8f90aede1d2d2e9013735554af946-1850abef504ce64cb6b38fa60fe8f90aede1d2d2e9013735554af946]" time="0.001" /><testcase classname="tests.test_processors" name="test_anonymize_user[188.184.37.205-100-None-None-timestamp1-CH-eaf6a44a598ea63c659e6e46722e2d11d0d7487694ec504ade273b9d-c6b85f117cd0636a07f1cf250a30d86714ec45e55a1110441d1a9e2b]" time="0.001" /><testcase classname="tests.test_processors" name="test_anonymize_user[23.22.39.120-100-foo-bar-timestamp2-US-eaf6a44a598ea63c659e6e46722e2d11d0d7487694ec504ade273b9d-c6b85f117cd0636a07f1cf250a30d86714ec45e55a1110441d1a9e2b]" time="0.001" /><testcase classname="tests.test_processors" name="test_anonymize_user[23.22.39.120-100-None-None-timestamp3-US-eaf6a44a598ea63c659e6e46722e2d11d0d7487694ec504ade273b9d-77536991d991e6e8251999fc6a8d78ec1be42847da3c8774221a03a0]" time="0.001" /><testcase classname="tests.test_processors" name="test_anonymize_user[23.22.39.120-100-None-None-timestamp4-US-eaf6a44a598ea63c659e6e46722e2d11d0d7487694ec504ade273b9d-77536991d991e6e8251999fc6a8d78ec1be42847da3c8774221a03a0]" time="0.001" /><testcase classname="tests.test_processors" name="test_anonymize_user[131.169.180.47-None-foo-None-timestamp5-DE-a78cc092c88fb4d060a873217f2cd466c2776f672a99ee06317c2858-ca28702a6ece34d18c6f6498ef79d77492a6bd653ac886beb5018880]" time="0.001" /><testcase classname="tests.test_processors" name="test_anonymize_user[131.169.180.47-None-foo-bar-timestamp6-DE-a78cc092c88fb4d060a873217f2cd466c2776f672a99ee06317c2858-ca28702a6ece34d18c6f6498ef79d77492a6bd653ac886beb5018880]" time="0.001" /><testcase classname="tests.test_processors" name="test_anonymize_user[131.169.180.47-None-foo-bar-timestamp7-DE-a78cc092c88fb4d060a873217f2cd466c2776f672a99ee06317c2858-ceb752c8b51c8c4a9c18a9d4404e9fb570fbf83195631ab3efb46b31]" time="0.001" /><testcase classname="tests.test_processors" name="test_anonymize_user[188.184.37.205-None-None-bar-timestamp8-CH-e9c48686d21c21a9ee5b9eba58b1d86c9460272809b6de71649f6ce7-e9c48686d21c21a9ee5b9eba58b1d86c9460272809b6de71649f6ce7]" time="0.001" /><testcase classname="tests.test_processors" name="test_anonymize_user[131.169.180.47-None-None-bar-timestamp9-DE-602e9bc738b422d5a19283e20fc31ec540a12d42b04ad7073d943fb2-602e9bc738b422d5a19283e20fc31ec540a12d42b04ad7073d943fb2]" time="0.001" /><testcase classname="tests.test_processors" name="test_anonymize_user[131.169.180.47-None-None-bar-timestamp10-DE-4b30c060f422f304b073759553d4161a14784e0ddcf57284f55d7cae-4b30c060f422f304b073759553d4161a14784e0ddcf57284f55d7cae]" time="0.001" /><testcase classname="tests.test_processors" name="test_anonymize_user[0.0.0.0-None-None-None-timestamp11-None-1850abef504ce64cb6b38fa60fe8f90aede1d2d2e9013735554af946-1850abef504ce64cb6b38fa60fe8f90aede1d2d2e9013735554af946]" time="0.001" /><testcase classname="tests.test_processors" name="test_anonymiation_salt" time="0.142" /><testcase classname="tests.test_processors" name="test_flag_robots" time="0.152" /><testcase classname="tests.test_processors" name="test_flag_machines" time="0.136" /><testcase classname="tests.test_processors" name="test_referrer" time="0.133" /><testcase classname="tests.test_processors" name="test_events_indexer_preprocessors" time="0.143" /><testcase classname="tests.test_processors" name="test_events_indexer_id_windowing" time="0.131" /><testcase classname="tests.test_processors" name="test_double_clicks" time="0.350" /><testcase classname="tests.test_processors" name="test_failing_processors" time="2.213" /><testcase classname="tests.test_queries" name="ISORT" time="0.004" /><testcase classname="tests.test_queries" name="black" time="0.160" /><testcase classname="tests.test_queries" name="test_histogram_query[aggregated_events0]" time="0.729" /><testcase classname="tests.test_queries" name="test_terms_query[aggregated_events0]" time="0.572" /><testcase classname="tests.test_queries" name="test_query_date_formatting_config_disabled" time="0.142" /><testcase classname="tests.test_queries" name="test_query_date_formatting_config_enabled" time="0.133" /><testcase classname="tests.test_queries" name="test_terms_query_date_formatting_config_disabled" time="0.139" /><testcase classname="tests.test_queries" name="test_terms_query_date_formatting_config_enabled" time="0.134" /><testcase classname="tests.test_receivers" name="ISORT" time="0.004" /><testcase classname="tests.test_receivers" name="black" time="0.143" /><testcase classname="tests.test_receivers" name="test_register_receivers" time="0.177" /><testcase classname="tests.test_receivers" name="test_failing_receiver" time="1.029" /><testcase classname="tests.test_tasks" name="ISORT" time="0.004" /><testcase classname="tests.test_tasks" name="black" time="0.138" /><testcase classname="tests.test_tasks" name="test_process_events" time="0.255" /><testcase classname="tests.test_utils" name="ISORT" time="0.003" /><testcase classname="tests.test_utils" name="black" time="0.151" /><testcase classname="tests.test_utils" name="test_get_user" time="0.144" /><testcase classname="tests.test_utils" name="test_get_geoip" time="0.001" /><testcase classname="tests.test_views" name="ISORT" time="0.004" /><testcase classname="tests.test_views" name="black" time="0.146" /><testcase classname="tests.test_views" name="test_post_request" time="0.334"><failure message="AttributeError: 'MultidirDomain' object has no attribute 'split'">self = &lt;invenio_stats.views.StatsQueryResource object at 0x7f25f52b4050&gt;
+kwargs = {}
+data = {'mystat': {'params': {'bucket_id': 'B0000000000000000000000000000001', 'end_date': '2017-7-1', 'file_key': 'test.pdf', 'interval': 'day', ...}, 'stat': 'unknown-query'}}
+result = {}, query_name = 'mystat'
+config = {'params': {'bucket_id': 'B0000000000000000000000000000001', 'end_date': '2017-7-1', 'file_key': 'test.pdf', 'interval': 'day', ...}, 'stat': 'unknown-query'}
+stat = 'unknown-query'
+params = {'bucket_id': 'B0000000000000000000000000000001', 'end_date': '2017-7-1', 'file_key': 'test.pdf', 'interval': 'day', ...}
+
+    def post(self, **kwargs):
+        """Get statistics."""
+        data = request.get_json(force=False)
+        if data is None:
+            data = {}
+    
+        result = {}
+        for query_name, config in data.items():
+            if (
+                config is None
+                or not isinstance(config, dict)
+                or (
+                    set(config.keys()) != {"stat", "params"}
+                    and set(config.keys()) != {"stat"}
+                )
+            ):
+                # 'config' has to be a dictionary with mandatory 'stat' key and
+                # optional 'params' key, and nothing else
+                raise InvalidRequestInputError(
+                    _(
+                        "Invalid Input. It should be of the form "
+                        '{ STATISTIC_NAME: { "stat": STAT_TYPE, '
+                        '"params": STAT_PARAMS }}'
+                    )
+                )
+    
+            stat = config["stat"]
+            params = config.get("params", {})
+            try:
+&gt;               query = current_stats.get_query(stat)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+invenio_stats/views.py:69: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;invenio_stats.ext._InvenioStatsState object at 0x7f25f178c1d0&gt;
+query_name = 'unknown-query'
+
+    def get_query(self, query_name):
+        """Get the (cached) query object for the given name.
+    
+        Note: Because this method potentially shares references to the same query
+        objects multiple times, their internal states should not be modified after
+        construction.
+        """
+        if query_name not in self._query_objects:
+&gt;           query = self.queries[query_name]
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E           KeyError: 'unknown-query'
+
+invenio_stats/ext.py:61: KeyError
+
+During handling of the above exception, another exception occurred:
+
+app = &lt;Flask 'invenio'&gt;
+db = &lt;SQLAlchemy postgresql+psycopg2://invenio:***@localhost:5432/invenio&gt;
+client = &lt;FlaskClient &lt;Flask 'invenio'&gt;&gt;
+users = {'authorized': &lt;pytest_invenio.user.UserFixtureBase object at 0x7f25f178d190&gt;, 'unauthorized': &lt;pytest_invenio.user.UserFixtureBase object at 0x7f25f17aaaf0&gt;}
+queries_config = {'bucket-file-download-histogram': {'cls': &lt;class 'invenio_stats.queries.DateHistogramQuery'&gt;, 'params': {'copy_fields...ucket_id'}}, 'permission_factory': &lt;function custom_permission_factory.&lt;locals&gt;.permission_factory at 0x7f25f5298e00&gt;}}
+sample_histogram_query_data = {'mystat': {'params': {'bucket_id': 'B0000000000000000000000000000001', 'end_date': '2017-7-1', 'file_key': 'test.pdf', 'interval': 'day', ...}, 'stat': 'unknown-query'}}
+
+    def test_post_request(
+        app, db, client, users, queries_config, sample_histogram_query_data
+    ):
+        """Test post request to stats API."""
+        headers = [("Content-Type", "application/json"), ("Accept", "application/json")]
+        sample_histogram_query_data["mystat"]["stat"] = "test-query"
+        users["authorized"].login(client)
+        resp = client.post(
+            url_for("invenio_stats.stat_query"),
+            headers=headers,
+            data=json.dumps(sample_histogram_query_data),
+        )
+        resp_json = json.loads(resp.data.decode("utf-8"))
+        assert resp_json["mystat"]["value"] == 100
+    
+        sample_histogram_query_data["mystat"]["stat"] = "unknown-query"
+&gt;       resp = client.post(
+            url_for("invenio_stats.stat_query"),
+            headers=headers,
+            data=json.dumps(sample_histogram_query_data),
+        )
+
+tests/test_views.py:30: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/views.py:110: in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_rest/views.py:251: in dispatch_request
+    result = super(ContentNegotiatedMethodView, self).dispatch_request(
+.venv/lib/python3.14/site-packages/flask/views.py:191: in dispatch_request
+    return current_app.ensure_sync(meth)(**kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_stats/views.py:71: in post
+    raise UnknownQueryError(stat)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+invenio_stats/errors.py:70: in __init__
+    self.description = _(
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f25f1653540&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f25f17b07d0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</failure></testcase><testcase classname="tests.test_views" name="test_unauthorized_request[authorized-200]" time="0.170" /><testcase classname="tests.test_views" name="test_unauthorized_request[unauthorized-403]" time="0.181"><failure message="AttributeError: 'MultidirDomain' object has no attribute 'split'">app = &lt;Flask 'invenio'&gt;
+sample_histogram_query_data = {'mystat': {'params': {'bucket_id': 'B0000000000000000000000000000001', 'end_date': '2017-7-1', 'file_key': 'test.pdf', 'interval': 'day', ...}, 'stat': 'test-query'}}
+client = &lt;FlaskClient &lt;Flask 'invenio'&gt;&gt;
+users = {'authorized': &lt;pytest_invenio.user.UserFixtureBase object at 0x7f25f7331de0&gt;, 'unauthorized': &lt;pytest_invenio.user.UserFixtureBase object at 0x7f25f4fb4260&gt;}
+queries_config = {'bucket-file-download-histogram': {'cls': &lt;class 'invenio_stats.queries.DateHistogramQuery'&gt;, 'params': {'copy_fields...ucket_id'}}, 'permission_factory': &lt;function custom_permission_factory.&lt;locals&gt;.permission_factory at 0x7f25f4fb7b60&gt;}}
+custom_permission_factory = &lt;function custom_permission_factory.&lt;locals&gt;.permission_factory at 0x7f25f4fb7b60&gt;
+which_user = 'unauthorized', expected_code = 403
+
+    @pytest.mark.parametrize(
+        "which_user, expected_code",
+        [("authorized", 200), ("unauthorized", 403), (None, 401)],
+    )
+    def test_unauthorized_request(
+        app,
+        sample_histogram_query_data,
+        client,
+        users,
+        queries_config,
+        custom_permission_factory,
+        which_user,
+        expected_code,
+    ):
+        """Test rejecting unauthorized requests."""
+    
+        def client_req(user):
+            if user:
+                user.login(client)
+            headers = [
+                ("Content-Type", "application/json"),
+                ("Accept", "application/json"),
+            ]
+            resp = client.post(
+                url_for("invenio_stats.stat_query"),
+                headers=headers,
+                data=json.dumps(sample_histogram_query_data),
+            )
+            return resp.status_code
+    
+        sample_histogram_query_data["mystat"]["stat"] = "test-query"
+        user = users[which_user] if which_user else None
+&gt;       assert client_req(user) == expected_code
+               ^^^^^^^^^^^^^^^^
+
+tests/test_views.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_views.py:61: in client_req
+    resp = client.post(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/views.py:110: in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_rest/views.py:251: in dispatch_request
+    result = super(ContentNegotiatedMethodView, self).dispatch_request(
+.venv/lib/python3.14/site-packages/flask/views.py:191: in dispatch_request
+    return current_app.ensure_sync(meth)(**kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_stats/views.py:75: in post
+    message = _(
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f25f4f704b0&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f25f17b07d0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</failure></testcase><testcase classname="tests.test_views" name="test_unauthorized_request[None-401]" time="0.142"><failure message="AttributeError: 'MultidirDomain' object has no attribute 'split'">app = &lt;Flask 'invenio'&gt;
+sample_histogram_query_data = {'mystat': {'params': {'bucket_id': 'B0000000000000000000000000000001', 'end_date': '2017-7-1', 'file_key': 'test.pdf', 'interval': 'day', ...}, 'stat': 'test-query'}}
+client = &lt;FlaskClient &lt;Flask 'invenio'&gt;&gt;
+users = {'authorized': &lt;pytest_invenio.user.UserFixtureBase object at 0x7f25f4fb5390&gt;, 'unauthorized': &lt;pytest_invenio.user.UserFixtureBase object at 0x7f25f4fb7120&gt;}
+queries_config = {'bucket-file-download-histogram': {'cls': &lt;class 'invenio_stats.queries.DateHistogramQuery'&gt;, 'params': {'copy_fields...ucket_id'}}, 'permission_factory': &lt;function custom_permission_factory.&lt;locals&gt;.permission_factory at 0x7f25f4fb71c0&gt;}}
+custom_permission_factory = &lt;function custom_permission_factory.&lt;locals&gt;.permission_factory at 0x7f25f4fb71c0&gt;
+which_user = None, expected_code = 401
+
+    @pytest.mark.parametrize(
+        "which_user, expected_code",
+        [("authorized", 200), ("unauthorized", 403), (None, 401)],
+    )
+    def test_unauthorized_request(
+        app,
+        sample_histogram_query_data,
+        client,
+        users,
+        queries_config,
+        custom_permission_factory,
+        which_user,
+        expected_code,
+    ):
+        """Test rejecting unauthorized requests."""
+    
+        def client_req(user):
+            if user:
+                user.login(client)
+            headers = [
+                ("Content-Type", "application/json"),
+                ("Accept", "application/json"),
+            ]
+            resp = client.post(
+                url_for("invenio_stats.stat_query"),
+                headers=headers,
+                data=json.dumps(sample_histogram_query_data),
+            )
+            return resp.status_code
+    
+        sample_histogram_query_data["mystat"]["stat"] = "test-query"
+        user = users[which_user] if which_user else None
+&gt;       assert client_req(user) == expected_code
+               ^^^^^^^^^^^^^^^^
+
+tests/test_views.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_views.py:61: in client_req
+    resp = client.post(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/views.py:110: in view
+    return current_app.ensure_sync(self.dispatch_request)(**kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/invenio_rest/views.py:251: in dispatch_request
+    result = super(ContentNegotiatedMethodView, self).dispatch_request(
+.venv/lib/python3.14/site-packages/flask/views.py:191: in dispatch_request
+    return current_app.ensure_sync(meth)(**kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_stats/views.py:75: in post
+    message = _(
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f25f4f70eb0&gt;
+translation_directories = None
+domain = &lt;invenio_i18n.babel.MultidirDomain object at 0x7f25f17b07d0&gt;
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -&gt; None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+&gt;       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError</failure></testcase><testcase classname="invenio_stats.__init__" name="ISORT" time="0.003" /><testcase classname="invenio_stats.__init__" name="black" time="0.141" /><testcase classname="invenio_stats.__init__" name="PYDOCSTYLE" time="0.004" /><testcase classname="invenio_stats.aggregations" name="ISORT" time="0.004" /><testcase classname="invenio_stats.aggregations" name="black" time="0.167" /><testcase classname="invenio_stats.aggregations" name="PYDOCSTYLE" time="0.013" /><testcase classname="invenio_stats.bookmark" name="ISORT" time="0.003" /><testcase classname="invenio_stats.bookmark" name="black" time="0.151" /><testcase classname="invenio_stats.bookmark" name="PYDOCSTYLE" time="0.006" /><testcase classname="invenio_stats.cli" name="ISORT" time="0.004" /><testcase classname="invenio_stats.cli" name="black" time="0.149" /><testcase classname="invenio_stats.cli" name="PYDOCSTYLE" time="0.007" /><testcase classname="invenio_stats.config" name="ISORT" time="0.003" /><testcase classname="invenio_stats.config" name="black" time="0.138" /><testcase classname="invenio_stats.config" name="PYDOCSTYLE" time="0.002" /><testcase classname="invenio_stats.contrib.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.__init__" name="black" time="0.138" /><testcase classname="invenio_stats.contrib.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.aggregations.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.aggregations.__init__" name="black" time="0.134" /><testcase classname="invenio_stats.contrib.aggregations.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.aggregations.aggr_file_download.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.aggregations.aggr_file_download.__init__" name="black" time="0.138" /><testcase classname="invenio_stats.contrib.aggregations.aggr_file_download.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.aggregations.aggr_file_download.os-v1.__init__" name="ISORT" time="0.003" /><testcase classname="invenio_stats.contrib.aggregations.aggr_file_download.os-v1.__init__" name="black" time="0.132" /><testcase classname="invenio_stats.contrib.aggregations.aggr_file_download.os-v1.__init__" name="PYDOCSTYLE" time="0.004" /><testcase classname="invenio_stats.contrib.aggregations.aggr_file_download.os-v2.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.aggregations.aggr_file_download.os-v2.__init__" name="black" time="0.133" /><testcase classname="invenio_stats.contrib.aggregations.aggr_file_download.os-v2.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.aggregations.aggr_file_download.v7.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.aggregations.aggr_file_download.v7.__init__" name="black" time="0.143" /><testcase classname="invenio_stats.contrib.aggregations.aggr_file_download.v7.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.aggregations.aggr_record_view.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.aggregations.aggr_record_view.__init__" name="black" time="0.137" /><testcase classname="invenio_stats.contrib.aggregations.aggr_record_view.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.aggregations.aggr_record_view.os-v1.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.aggregations.aggr_record_view.os-v1.__init__" name="black" time="0.133" /><testcase classname="invenio_stats.contrib.aggregations.aggr_record_view.os-v1.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.aggregations.aggr_record_view.os-v2.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.aggregations.aggr_record_view.os-v2.__init__" name="black" time="0.132" /><testcase classname="invenio_stats.contrib.aggregations.aggr_record_view.os-v2.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.aggregations.aggr_record_view.v7.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.aggregations.aggr_record_view.v7.__init__" name="black" time="0.132" /><testcase classname="invenio_stats.contrib.aggregations.aggr_record_view.v7.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.config" name="ISORT" time="0.004" /><testcase classname="invenio_stats.contrib.config" name="black" time="0.139" /><testcase classname="invenio_stats.contrib.config" name="PYDOCSTYLE" time="0.003" /><testcase classname="invenio_stats.contrib.event_builders" name="ISORT" time="0.004" /><testcase classname="invenio_stats.contrib.event_builders" name="black" time="0.137" /><testcase classname="invenio_stats.contrib.event_builders" name="PYDOCSTYLE" time="0.004" /><testcase classname="invenio_stats.contrib.file_download.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.file_download.__init__" name="black" time="0.132" /><testcase classname="invenio_stats.contrib.file_download.__init__" name="PYDOCSTYLE" time="0.002" /><testcase classname="invenio_stats.contrib.file_download.os-v1.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.file_download.os-v1.__init__" name="black" time="0.135" /><testcase classname="invenio_stats.contrib.file_download.os-v1.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.file_download.os-v2.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.file_download.os-v2.__init__" name="black" time="0.135" /><testcase classname="invenio_stats.contrib.file_download.os-v2.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.file_download.v7.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.file_download.v7.__init__" name="black" time="0.138" /><testcase classname="invenio_stats.contrib.file_download.v7.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.record_view.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.record_view.__init__" name="black" time="0.131" /><testcase classname="invenio_stats.contrib.record_view.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.record_view.os-v1.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.record_view.os-v1.__init__" name="black" time="0.131" /><testcase classname="invenio_stats.contrib.record_view.os-v1.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.record_view.os-v2.__init__" name="ISORT" time="0.002" /><testcase classname="invenio_stats.contrib.record_view.os-v2.__init__" name="black" time="0.133" /><testcase classname="invenio_stats.contrib.record_view.os-v2.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.contrib.record_view.v7.__init__" name="ISORT" time="0.003" /><testcase classname="invenio_stats.contrib.record_view.v7.__init__" name="black" time="0.133" /><testcase classname="invenio_stats.contrib.record_view.v7.__init__" name="PYDOCSTYLE" time="0.001" /><testcase classname="invenio_stats.errors" name="ISORT" time="0.004" /><testcase classname="invenio_stats.errors" name="black" time="0.146" /><testcase classname="invenio_stats.errors" name="PYDOCSTYLE" time="0.004" /><testcase classname="invenio_stats.ext" name="ISORT" time="0.004" /><testcase classname="invenio_stats.ext" name="black" time="0.156" /><testcase classname="invenio_stats.ext" name="PYDOCSTYLE" time="0.009" /><testcase classname="invenio_stats.processors" name="ISORT" time="0.005" /><testcase classname="invenio_stats.processors" name="black" time="0.155" /><testcase classname="invenio_stats.processors" name="PYDOCSTYLE" time="0.008" /><testcase classname="invenio_stats.proxies" name="ISORT" time="0.004" /><testcase classname="invenio_stats.proxies" name="black" time="0.140" /><testcase classname="invenio_stats.proxies" name="PYDOCSTYLE" time="0.002" /><testcase classname="invenio_stats.queries" name="ISORT" time="0.004" /><testcase classname="invenio_stats.queries" name="black" time="0.166" /><testcase classname="invenio_stats.queries" name="PYDOCSTYLE" time="0.014" /><testcase classname="invenio_stats.queues" name="ISORT" time="0.002" /><testcase classname="invenio_stats.queues" name="black" time="0.139" /><testcase classname="invenio_stats.queues" name="PYDOCSTYLE" time="0.002" /><testcase classname="invenio_stats.receivers" name="ISORT" time="0.003" /><testcase classname="invenio_stats.receivers" name="black" time="0.139" /><testcase classname="invenio_stats.receivers" name="PYDOCSTYLE" time="0.008" /><testcase classname="invenio_stats.tasks" name="ISORT" time="0.004" /><testcase classname="invenio_stats.tasks" name="black" time="0.150" /><testcase classname="invenio_stats.tasks" name="PYDOCSTYLE" time="0.003" /><testcase classname="invenio_stats.templates" name="ISORT" time="0.003" /><testcase classname="invenio_stats.templates" name="black" time="0.135" /><testcase classname="invenio_stats.templates" name="PYDOCSTYLE" time="0.003" /><testcase classname="invenio_stats.utils" name="ISORT" time="0.005" /><testcase classname="invenio_stats.utils" name="black" time="0.142" /><testcase classname="invenio_stats.utils" name="PYDOCSTYLE" time="0.006" /><testcase classname="invenio_stats.views" name="ISORT" time="0.004" /><testcase classname="invenio_stats.views" name="black" time="0.144" /><testcase classname="invenio_stats.views" name="PYDOCSTYLE" time="0.009" /></testsuite></testsuites>

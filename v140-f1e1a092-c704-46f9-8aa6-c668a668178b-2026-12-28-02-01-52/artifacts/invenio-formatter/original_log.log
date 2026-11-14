@@ -1,0 +1,139 @@
+extracting messages from invenio_formatter/__init__.py (encoding="utf-8")
+extracting messages from invenio_formatter/config.py (encoding="utf-8")
+extracting messages from invenio_formatter/ext.py (encoding="utf-8")
+extracting messages from invenio_formatter/views.py (encoding="utf-8")
+extracting messages from invenio_formatter/context_processors/__init__.py (encoding="utf-8")
+extracting messages from invenio_formatter/context_processors/badges.py (encoding="utf-8")
+extracting messages from invenio_formatter/filters/__init__.py (encoding="utf-8")
+extracting messages from invenio_formatter/filters/datetime.py (encoding="utf-8")
+extracting messages from invenio_formatter/filters/html.py (encoding="utf-8")
+extracting messages from invenio_formatter/templates/invenio_formatter/macros/badges.html (encoding="utf-8")
+extracting messages from invenio_formatter/templates/invenio_formatter/macros/meta.html (encoding="utf-8")
+extracting messages from invenio_formatter/templates/semantic-ui/invenio_formatter/macros/badges.html (encoding="utf-8")
+extracting messages from invenio_formatter/templates/semantic-ui/invenio_formatter/macros/meta.html (encoding="utf-8")
+writing PO template file to /dev/null
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-formatter/original
+configfile: pyproject.toml
+testpaths: tests, invenio_formatter
+plugins: invenio-4.1.1, pycodestyle-2.5.0, cov-7.1.0, pydocstyle-2.4.0, platformdirs-4.16.0, github-actions-annotate-failures-0.4.3, flask-1.3.0, black-0.6.0, isort-4.0.0
+collected 64 items
+
+tests/conftest.py ...                                                    [  4%]
+tests/test_examples_app.py ...                                           [  9%]
+tests/test_filters.py .......                                            [ 20%]
+tests/test_invenio_formatter.py .....                                    [ 28%]
+tests/test_template_context_processors.py ....                           [ 34%]
+tests/test_template_macros.py .....::error file=workdir/tests/invenio-formatter/original/tests/test_template_macros.py,line=65::test_meta_badges_formats_list%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F                                     [ 43%]
+tests/test_views.py ........                                             [ 56%]
+invenio_formatter/__init__.py ....                                       [ 62%]
+invenio_formatter/config.py ...                                          [ 67%]
+invenio_formatter/context_processors/__init__.py ...                     [ 71%]
+invenio_formatter/context_processors/badges.py ...                       [ 76%]
+invenio_formatter/ext.py ...                                             [ 81%]
+invenio_formatter/filters/__init__.py ...                                [ 85%]
+invenio_formatter/filters/datetime.py ...                                [ 90%]
+invenio_formatter/filters/html.py ...                                    [ 95%]
+invenio_formatter/views.py ...                                           [100%]
+
+=================================== FAILURES ===================================
+________________________ test_meta_badges_formats_list _________________________
+
+app = <Flask 'testapp'>
+
+    def test_meta_badges_formats_list(app):
+        """Test macro badges_formats_list."""
+        template = r"""
+        {% from "invenio_formatter/macros/badges.html" import badges_formats_list
+         %}
+        {{ badges_formats_list('image.svg', 'link') }}
+        """
+        with app.test_request_context():
+>           html = render_template_string(template, today=date(2002, 1, 1))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_template_macros.py:65: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.14/site-packages/flask/templating.py:163: in render_template_string
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+.venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+<template>:4: in top-level template code
+    ???
+.venv/lib/python3.14/site-packages/jinja2/runtime.py:784: in _invoke
+    rv = self._func(*arguments)
+         ^^^^^^^^^^^^^^^^^^^^^^
+invenio_formatter/templates/invenio_formatter/macros/badges.html:10: in template
+    {{ _("Markdown") }}
+.venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fd671c7f380>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fd671a64410>
+
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+    
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+
+.venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/invenio-formatter/original_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.11-final-0 _______________
+
+Name                                               Stmts   Miss  Cover   Missing
+--------------------------------------------------------------------------------
+invenio_formatter/__init__.py                          3      0   100%
+invenio_formatter/config.py                            6      0   100%
+invenio_formatter/context_processors/__init__.py       0      0   100%
+invenio_formatter/context_processors/badges.py        28      0   100%
+invenio_formatter/ext.py                              28      0   100%
+invenio_formatter/filters/__init__.py                  0      0   100%
+invenio_formatter/filters/datetime.py                 17      3    82%   60-63
+invenio_formatter/filters/html.py                      4      0   100%
+invenio_formatter/views.py                            36      1    97%   17
+--------------------------------------------------------------------------------
+TOTAL                                                122      4    97%
+=========================== short test summary info ============================
+FAILED tests/test_template_macros.py::test_meta_badges_formats_list - AttributeError: 'MultidirDomain' object has no attribute 'split'
+========================= 1 failed, 63 passed in 7.09s =========================

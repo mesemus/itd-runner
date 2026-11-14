@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "a06d3d8",
+    "message": "fix: remove pytest from production package"
+  },
+  {
+    "hash": "e558e06",
+    "message": "[skip ci] Bump version to v11.0.1"
+  },
+  {
+    "hash": "d43ec14",
+    "message": "chore: lint"
+  },
+  {
+    "hash": "9c666b3",
+    "message": "fix: remove pytest from production package"
+  },
+  {
+    "hash": "5387595",
+    "message": "Major version bump due to major bump in packages: oarepo-runtime, oarepo-ui"
+  },
+  {
+    "hash": "3c6bbc6",
+    "message": "[skip ci] Bump version to v10.5.0"
+  },
+  {
+    "hash": "69f5e2e",
+    "message": "feat: change the ROR job config options to write_many"
+  },
+  {
+    "hash": "5ae3688",
+    "message": "[skip ci] Bump version to v10.4.0"
+  },
+  {
+    "hash": "d0dbf08",
+    "message": "Orcid annual archive reader"
+  },
+  {
+    "hash": "fb96579",
+    "message": "[skip ci] Bump version to v10.3.1"
+  },
+  {
+    "hash": "67ecf9d",
+    "message": "refactor(lint): use the ParamInterpreterT alias from the stubs"
+  },
+  {
+    "hash": "df5f113",
+    "message": "fix(lint): widen params_interpreters_cls type to accept partial interpreters"
+  },
+  {
+    "hash": "5f2b2e0",
+    "message": "fix: lint"
+  },
+  {
+    "hash": "aac9325",
+    "message": "fix(detail): show the id in breadcrumbs for items without a title"
+  },
+  {
+    "hash": "63aa2c9",
+    "message": "chore(i18n): add Czech translations for the vocabulary form and detail page"
+  },
+  {
+    "hash": "0002236",
+    "message": "feat(detail): base the vocabulary item page on the record detail page"
+  },
+  {
+    "hash": "49cb340",
+    "message": "fix(form): restore the vocabulary item create/edit form"
+  },
+  {
+    "hash": "ec700b2",
+    "message": "[skip ci] Bump version to v10.3.0"
+  },
+  {
+    "hash": "6252920",
+    "message": "chore: lint"
+  },
+  {
+    "hash": "d296ed7",
+    "message": "re-registered vocabs"
+  },
+  {
+    "hash": "fea3ee7",
+    "message": "noqa, contrib guide"
+  },
+  {
+    "hash": "75bf39a",
+    "message": "contributing guide"
+  },
+  {
+    "hash": "ed83693",
+    "message": "dummy js test"
+  },
+  {
+    "hash": "0d58134",
+    "message": "typing fixes"
+  },
+  {
+    "hash": "f29235d",
+    "message": "working on typing"
+  },
+  {
+    "hash": "cab9ac5",
+    "message": "removed noqa"
+  },
+  {
+    "hash": "f5198e7",
+    "message": "Copyright holders fix"
+  },
+  {
+    "hash": "d274b75",
+    "message": "tests: merged similar tests into one"
+  },
+  {
+    "hash": "bfe3184",
+    "message": "Added rdf+xml serialization"
+  },
+  {
+    "hash": "29b5cf9",
+    "message": "Added json-ld serialization"
+  },
+  {
+    "hash": "2b137e3",
+    "message": "Added ancestors as SKOS.broadMatch"
+  },
+  {
+    "hash": "f7b693d",
+    "message": "implemented n-triples serialization"
+  },
+  {
+    "hash": "3fa2405",
+    "message": "Implemented turtle serialization"
+  },
+  {
+    "hash": "ca5116a",
+    "message": "fix: Adding mapping for vocabulary custom fields"
+  },
+  {
+    "hash": "bdab98c",
+    "message": "[skip ci] Bump version to v10.2.1"
+  },
+  {
+    "hash": "3c7d358",
+    "message": "lazy imports"
+  },
+  {
+    "hash": "1bf5c3a",
+    "message": "[skip ci] Bump version to v10.2.0"
+  },
+  {
+    "hash": "f8d69a3",
+    "message": "fix: remove config deepcopy"
+  },
+  {
+    "hash": "b24f3b3",
+    "message": "feat: enable ror updates"
+  },
+  {
+    "hash": "f27288c",
+    "message": "[skip ci] Bump version to v10.1.0"
+  },
+  {
+    "hash": "df109a7",
+    "message": "feat: filter for newer vocab entries (for synchronization)"
+  },
+  {
+    "hash": "f90f9a3",
+    "message": "fix: memory leak in OAREPO_UI_LESS_COMPONENTS"
+  },
+  {
+    "hash": "05ad0bc",
+    "message": "trying to work around test on which github is killed"
+  },
+  {
+    "hash": "8275a8d",
+    "message": "feat: mapping SKOS to rdm props on vocabularies"
+  },
+  {
+    "hash": "c872f3f",
+    "message": "SKOS mapping on the API level"
+  },
+  {
+    "hash": "777eb64",
+    "message": "feat: administrator group can edit vocabularies"
+  },
+  {
+    "hash": "a8bd3ff",
+    "message": "Bump version from 9.1.0 to 10.0.0"
+  },
+  {
+    "hash": "1ef23c1",
+    "message": "fixed vocabulary field"
+  },
+  {
+    "hash": "682d9dd",
+    "message": "[skip ci] Bump version to v9.1.0"
+  },
+  {
+    "hash": "850b69a",
+    "message": "feat: do content negotiation for vocabulary entry (#263)"
+  }
+]

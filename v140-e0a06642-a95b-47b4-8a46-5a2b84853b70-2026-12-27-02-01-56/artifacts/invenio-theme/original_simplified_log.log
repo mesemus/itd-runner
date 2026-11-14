@@ -1,0 +1,2194 @@
+extracting messages from invenio_theme/__init__.py (encoding="utf-8")
+extracting messages from invenio_theme/config.py (encoding="utf-8")
+extracting messages from invenio_theme/ext.py (encoding="utf-8")
+extracting messages from invenio_theme/icons.py (encoding="utf-8")
+extracting messages from invenio_theme/proxies.py (encoding="utf-8")
+extracting messages from invenio_theme/shared.py (encoding="utf-8")
+extracting messages from invenio_theme/views.py (encoding="utf-8")
+extracting messages from invenio_theme/webpack.py (encoding="utf-8")
+extracting messages from invenio_theme/assets/bootstrap3/js/invenio_theme/admin.js (encoding="utf-8", extract_messages="$._, jQuery._")
+extracting messages from invenio_theme/assets/bootstrap3/js/invenio_theme/base.js (encoding="utf-8", extract_messages="$._, jQuery._")
+extracting messages from invenio_theme/assets/semantic-ui/js/invenio_theme/Media.js (encoding="utf-8", extract_messages="$._, jQuery._")
+extracting messages from invenio_theme/assets/semantic-ui/js/invenio_theme/admin.js (encoding="utf-8", extract_messages="$._, jQuery._")
+extracting messages from invenio_theme/assets/semantic-ui/js/invenio_theme/base.js (encoding="utf-8", extract_messages="$._, jQuery._")
+extracting messages from invenio_theme/assets/semantic-ui/js/invenio_theme/templates.js (encoding="utf-8", extract_messages="$._, jQuery._")
+extracting messages from invenio_theme/assets/semantic-ui/js/invenio_theme/theme.js (encoding="utf-8", extract_messages="$._, jQuery._")
+extracting messages from invenio_theme/assets/semantic-ui/js/invenio_theme/truncate.js (encoding="utf-8", extract_messages="$._, jQuery._")
+extracting messages from invenio_theme/templates/invenio_theme/401.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/403.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/404.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/429.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/500.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/admin_header.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/admin_layout.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/body.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/breadcrumbs.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/footer.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/frontpage.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/header.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/header_frontpage.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/header_login.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/javascript.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/page.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/page_admin.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/page_cover.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/page_error.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/page_settings.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/trackingcode.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/macros/messages.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/invenio_theme/macros/truncate.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/401.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/403.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/404.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/429.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/500.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/admin_header.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/admin_layout.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/body.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/breadcrumbs.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/footer.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/frontpage.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/header.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/header_frontpage.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/header_login.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/javascript.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/page.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/page_admin.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/page_cover.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/page_error.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/page_settings.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/trackingcode.html (encoding="utf-8")
+extracting messages from invenio_theme/templates/semantic-ui/invenio_theme/macros/messages.html (encoding="utf-8")
+writing PO template file to /dev/null
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original
+configfile: pyproject.toml
+testpaths: tests, invenio_theme
+plugins: invenio-4.1.1, pycodestyle-2.5.0, cov-7.1.0, pydocstyle-2.4.0, platformdirs-4.16.0, github-actions-annotate-failures-0.4.3, black-ng-0.4.1, flask-1.3.0, isort-4.0.0
+collected 52 items
+tests/conftest.py ...                                                    [  5%]
+tests/helpers.py ...                                                     [ 11%]
+tests/test_invenio_theme.py .....::error file=workdir/tests/invenio-theme/original/tests/test_invenio_theme.py,line=54::test_render_template%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-theme/original/tests/test_invenio_theme.py,line=85::test_page_template_blocks%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-theme/original/tests/test_invenio_theme.py,line=108::test_cover_template_blocks%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-theme/original/tests/test_invenio_theme.py,line=125::test_settings_template_blocks%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-theme/original/tests/test_invenio_theme.py,line=145::test_header_template_blocks%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-theme/original/tests/test_invenio_theme.py,line=172::test_html_lang%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-theme/original/tests/test_invenio_theme.py,line=188::test_frontpage_not_exists%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-theme/original/tests/test_invenio_theme.py,line=203::test_frontpage_exists%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-theme/original/tests/test_invenio_theme.py,line=220::test_meta_generator%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F                               [ 38%]
+tests/test_invenio_theme_error_handler.py ..::error file=workdir/tests/invenio-theme/original/tests/test_invenio_theme_error_handler.py,line=23::test_page_error_handler_401%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-theme/original/tests/test_invenio_theme_error_handler.py,line=44::test_page_error_handler_403%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-theme/original/tests/test_invenio_theme_error_handler.py,line=55::test_page_error_handler_404%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-theme/original/tests/test_invenio_theme_error_handler.py,line=76::test_page_error_handler_429%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-theme/original/tests/test_invenio_theme_error_handler.py,line=97::test_page_error_handler_500%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F                        [ 51%]
+invenio_theme/__init__.py ....                                           [ 59%]
+invenio_theme/config.py ...                                              [ 65%]
+invenio_theme/ext.py ...                                                 [ 71%]
+invenio_theme/icons.py ...                                               [ 76%]
+invenio_theme/proxies.py ...                                             [ 82%]
+invenio_theme/shared.py ...                                              [ 88%]
+invenio_theme/views.py ...                                               [ 94%]
+invenio_theme/webpack.py ...                                             [100%]
+=================================== FAILURES ===================================
+_____________________________ test_render_template _____________________________
+app = <Flask 'myapp'>
+    def test_render_template(app):
+        """Test ability to render template."""
+        # Remove assets to avoid problems compiling them
+        test_tpl = r"""{% extends 'invenio_theme/page.html' %}
+        {% block css %}{% endblock %}
+        {% block javascript %}{% endblock %}
+        """
+        InvenioTheme(app)
+        InvenioAssets(app)
+        with app.test_request_context():
+>           assert render_template_string(test_tpl)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_invenio_theme.py:54: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/flask/templating.py:163: in render_template_string
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+<template>:1: in top-level template code
+    ???
+invenio_theme/templates/invenio_theme/page.html:8: in top-level template code
+    {%- block head %}
+invenio_theme/templates/invenio_theme/page.html:35: in block 'head'
+    {%- block head_title %}
+invenio_theme/templates/invenio_theme/page.html:36: in block 'head_title'
+    {%- set title = title or _(config.THEME_SITENAME) or _('Invenio') %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f287a11d950>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f287a190190>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+__________________________ test_page_template_blocks ___________________________
+app = <Flask 'myapp'>
+    def test_page_template_blocks(app):
+        """Test template blocks in page.html."""
+        base_tpl = r"""{% extends 'invenio_theme/page.html' %}
+        {% block css %}{% endblock %}
+        {% block javascript %}{% endblock %}
+        """
+        # Test template API
+        blocks = [
+            "head",
+            "head_meta",
+            "head_title",
+            "head_links",
+            "head_links_langs",
+            "head_apple_icons",
+            "header",
+            "body",
+            "browserupgrade",
+            "page_header",
+            "page_body",
+            "page_footer",
+            "trackingcode",
+            "body_inner",
+        ]
+        InvenioTheme(app)
+        InvenioAssets(app)
+        with app.test_request_context():
+>           assert_template_blocks("invenio_theme/page.html", blocks, base_tpl=base_tpl)
+tests/test_invenio_theme.py:85: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_invenio_theme.py:20: in assert_template_blocks
+    assert "TPLTEST" in render_template_string(tpl)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:163: in render_template_string
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+<template>:1: in top-level template code
+    ???
+invenio_theme/templates/invenio_theme/page.html:76: in top-level template code
+    {%- block body %}
+invenio_theme/templates/invenio_theme/page.html:82: in block 'body'
+    {%- block body_inner %}
+invenio_theme/templates/invenio_theme/page.html:83: in block 'body_inner'
+    {%- block page_header %}
+invenio_theme/templates/invenio_theme/page.html:84: in block 'page_header'
+    {% include config.THEME_HEADER_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/header.html:7: in top-level template code
+    {%- block navbar %}
+invenio_theme/templates/invenio_theme/header.html:10: in block 'navbar'
+    {%- block navbar_header %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/header.html:13: in block 'navbar_header'
+    <span class="sr-only">{{_('Toggle navigation')}}</span>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f2879dfd0f0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f287a115940>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+__________________________ test_cover_template_blocks __________________________
+app = <Flask 'myapp'>
+    def test_cover_template_blocks(app):
+        """Test template blocks in page.html."""
+        base_tpl = r"""{% extends 'invenio_theme/page_cover.html' %}
+        {% set panel_title = 'Test' %}
+        {% block css %}{% endblock %}
+        {% block javascript %}{% endblock %}
+        """
+        # Test template API
+        blocks = [
+            "panel",
+            "page_header",
+            "page_body",
+            "page_footer",
+            "panel_content",
+        ]
+        InvenioTheme(app)
+        InvenioAssets(app)
+        with app.test_request_context():
+>           assert_template_blocks(
+                "invenio_theme/page_cover.html", blocks, base_tpl=base_tpl
+            )
+tests/test_invenio_theme.py:108: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_invenio_theme.py:20: in assert_template_blocks
+    assert "TPLTEST" in render_template_string(tpl)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:163: in render_template_string
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+<template>:2: in top-level template code
+    ???
+invenio_theme/templates/invenio_theme/page_cover.html:9: in top-level template code
+    {%- set body_css_classes=['cover-page'] %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/page.html:8: in top-level template code
+    {%- block head %}
+invenio_theme/templates/invenio_theme/page.html:35: in block 'head'
+    {%- block head_title %}
+invenio_theme/templates/invenio_theme/page.html:36: in block 'head_title'
+    {%- set title = title or _(config.THEME_SITENAME) or _('Invenio') %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f2879dfe8b0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f2879dfda70>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+________________________ test_settings_template_blocks _________________________
+app = <Flask 'myapp'>
+    def test_settings_template_blocks(app):
+        """Test template blocks in page_settings.html."""
+        base_tpl = r"""{% extends 'invenio_theme/page_settings.html' %}
+        {% block css %}{% endblock %}
+        {% block javascript %}{% endblock %}
+        """
+        blocks = ["page_body", "settings_menu", "settings_content", "settings_form"]
+        InvenioTheme(app)
+        InvenioAssets(app)
+        with app.test_request_context():
+>           assert_template_blocks(
+                "invenio_theme/page_settings.html", blocks, base_tpl=base_tpl
+            )
+tests/test_invenio_theme.py:125: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_invenio_theme.py:20: in assert_template_blocks
+    assert "TPLTEST" in render_template_string(tpl)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:163: in render_template_string
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+<template>:1: in top-level template code
+    ???
+invenio_theme/templates/invenio_theme/page_settings.html:7: in top-level template code
+    {%- extends config.THEME_BASE_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/page.html:8: in top-level template code
+    {%- block head %}
+invenio_theme/templates/invenio_theme/page.html:35: in block 'head'
+    {%- block head_title %}
+invenio_theme/templates/invenio_theme/page.html:36: in block 'head_title'
+    {%- set title = title or _(config.THEME_SITENAME) or _('Invenio') %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f2879e8b770>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f287a1142b0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________________ test_header_template_blocks __________________________
+app = <Flask 'myapp'>
+    def test_header_template_blocks(app):
+        """Test template blokcs in header.html."""
+        blocks = [
+            "navbar",
+            "navbar_header",
+            "brand",
+            "navbar_inner",
+            "navbar_right",
+            "flashmessages",
+            "navbar_nav",
+            "navbar_search",
+        ]
+        InvenioTheme(app)
+        InvenioAssets(app)
+        with app.test_request_context():
+>           assert_template_blocks("invenio_theme/header.html", blocks)
+tests/test_invenio_theme.py:145: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_invenio_theme.py:20: in assert_template_blocks
+    assert "TPLTEST" in render_template_string(tpl)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:163: in render_template_string
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+<template>:1: in top-level template code
+    ???
+invenio_theme/templates/invenio_theme/header.html:7: in top-level template code
+    {%- block navbar %}
+invenio_theme/templates/invenio_theme/header.html:27: in block 'navbar'
+    {%- block navbar_inner %}
+invenio_theme/templates/invenio_theme/header.html:29: in block 'navbar_inner'
+    {%- block navbar_nav %}
+invenio_theme/templates/invenio_theme/header.html:31: in block 'navbar_nav'
+    {%- block navbar_search %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/header.html:35: in block 'navbar_search'
+    <input type="text" class="form-control" name="q" placeholder="{{_('Search')}}">
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f2879c90f30>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f2879b5c180>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+________________________________ test_html_lang ________________________________
+    @app.route("/index")
+    def index():
+        """Render default page."""
+>       return render_template_string(base_tpl)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_invenio_theme.py:166: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/flask/templating.py:163: in render_template_string
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+<template>:1: in top-level template code
+    ???
+invenio_theme/templates/invenio_theme/page.html:8: in top-level template code
+    {%- block head %}
+invenio_theme/templates/invenio_theme/page.html:35: in block 'head'
+    {%- block head_title %}
+invenio_theme/templates/invenio_theme/page.html:36: in block 'head_title'
+    {%- set title = title or _(config.THEME_SITENAME) or _('Invenio') %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f2879c928b0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f2879b5d480>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+During handling of the above exception, another exception occurred:
+app = <Flask 'myapp'>
+    def test_html_lang(app):
+        """Test HTML language attribute."""
+        base_tpl = r"""{% extends 'invenio_theme/page.html' %}
+        {% block css %}{% endblock %}
+        {% block javascript %}{% endblock %}
+        """
+        @app.route("/index")
+        def index():
+            """Render default page."""
+            return render_template_string(base_tpl)
+        InvenioTheme(app)
+        InvenioAssets(app)
+        with app.test_client() as client:
+>           response = client.get("/index")
+                       ^^^^^^^^^^^^^^^^^^^^
+tests/test_invenio_theme.py:172: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:860: in handle_exception
+    server_error = self.ensure_sync(handler)(server_error)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/views.py:55: in internal_error
+    return render_template(current_app.config["THEME_500_TEMPLATE"]), 500
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_theme/templates/invenio_theme/500.html:6: in top-level template code
+    {% extends config.THEME_ERROR_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/page_error.html:6: in top-level template code
+    {% extends config.THEME_BASE_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/page.html:8: in top-level template code
+    {%- block head %}
+invenio_theme/templates/invenio_theme/page.html:35: in block 'head'
+    {%- block head_title %}
+invenio_theme/templates/invenio_theme/page.html:36: in block 'head_title'
+    {%- set title = title or _(config.THEME_SITENAME) or _('Invenio') %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f2879def750>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f2879b5d480>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+------------------------------ Captured log call -------------------------------
+ERROR    myapp:app.py:875 Exception on /index [GET]
+Traceback (most recent call last):
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/tests/test_invenio_theme.py", line 166, in index
+    return render_template_string(base_tpl)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/templating.py", line 163, in render_template_string
+    return _render(app, template, context)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/templating.py", line 132, in _render
+    rv = template.render(context)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<template>", line 1, in top-level template code
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/invenio_theme/templates/invenio_theme/page.html", line 8, in top-level template code
+    {%- block head %}
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/invenio_theme/templates/invenio_theme/page.html", line 35, in block 'head'
+    {%- block head_title %}
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/invenio_theme/templates/invenio_theme/page.html", line 36, in block 'head_title'
+    {%- set title = title or _(config.THEME_SITENAME) or _('Invenio') %}
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/jinja2/ext.py", line 168, in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/jinja2/ext.py", line 174, in gettext
+    rv = __context.call(func, __string)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 238, in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ~~~~~~~~~~~~~~~~^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 316, in get_translations
+    return get_domain().get_translations()
+           ~~~~~~~~~~^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 931, in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 296, in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/werkzeug/utils.py", line 100, in __get__
+    value = self.fget(obj)  # type: ignore
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 70, in domain_instance
+    return Domain(domain=self.default_domain)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 752, in __init__
+    self.domain: list[str] = domain.split(";")
+                             ^^^^^^^^^^^^
+AttributeError: 'MultidirDomain' object has no attribute 'split'
+__________________________ test_frontpage_not_exists ___________________________
+self = <Flask 'myapp'>
+    def full_dispatch_request(self) -> Response:
+        """Dispatches the request and on top of that performs request
+        pre and postprocessing as well as HTTP exception catching and
+        error handling
+        .. versionadded:: 0.7
+        """
+        self._got_first_request = True
+        try:
+            request_started.send(self, _async_wrapper=self.ensure_sync)
+            rv = self.preprocess_request()
+            if rv is None:
+>               rv = self.dispatch_request()
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/flask/app.py:891: in dispatch_request
+    self.raise_routing_exception(req)
+venv/lib/python3.14/site-packages/flask/app.py:500: in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/ctx.py:362: in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <werkzeug.routing.map.MapAdapter object at 0x7f2879d9fdd0>
+path_info = '/', method = 'GET', return_rule = True, query_args = {}
+websocket = False
+    def match(
+        self,
+        path_info: str | None = None,
+        method: str | None = None,
+        return_rule: bool = False,
+        query_args: t.Mapping[str, t.Any] | str | None = None,
+        websocket: bool | None = None,
+    ) -> tuple[t.Any | Rule, t.Mapping[str, t.Any]]:
+        """The usage is simple: you just pass the match method the current
+        path info as well as the method (which defaults to `GET`).  The
+        following things can then happen:
+        - you receive a `NotFound` exception that indicates that no URL is
+          matching.  A `NotFound` exception is also a WSGI application you
+          can call to get a default page not found page (happens to be the
+          same object as `werkzeug.exceptions.NotFound`)
+        - you receive a `MethodNotAllowed` exception that indicates that there
+          is a match for this URL but not for the current request method
+          This is useful for RESTful applications
+        - you receive a `RequestRedirect` exception with a `new_url`
+          attribute.  This exception is used to notify you about a request
+          Werkzeug requests from your WSGI application.  This is for example the
+          case if you request ``/foo`` although the correct URL is ``/foo/``
+          You can use the `RequestRedirect` instance as response-like object
+          similar to all other subclasses of `HTTPException`
+        - you receive a ``WebsocketMismatch`` exception if the only
+          match is a WebSocket rule but the bind is an HTTP request, or
+          if the match is an HTTP rule but the bind is a WebSocket
+          request
+        - you get a tuple in the form ``(endpoint, arguments)`` if there is
+          a match (unless `return_rule` is True, in which case you get a tuple
+          in the form ``(rule, arguments)``)
+        If the path info is not passed to the match method the default path
+        info of the map is used (defaults to the root URL if not defined
+        explicitly)
+        All of the exceptions raised are subclasses of `HTTPException` so they
+        can be used as WSGI responses. They will all render generic error or
+        redirect pages
+        Here is a small example for matching:
+        >>> m = Map([
+        ...     Rule('/', endpoint='index'),
+        ...     Rule('/downloads/', endpoint='downloads/index'),
+        ...     Rule('/downloads/<int:id>', endpoint='downloads/show')
+        ... ])
+        >>> urls = m.bind("example.com", "/")
+        >>> urls.match("/", "GET")
+        ('index', {})
+        >>> urls.match("/downloads/42")
+        ('downloads/show', {'id': 42})
+        And here is what happens on redirect and missing URLs:
+        >>> urls.match("/downloads")
+        Traceback (most recent call last):
+        RequestRedirect: http://example.com/downloads/
+        >>> urls.match("/missing")
+        Traceback (most recent call last):
+        NotFound: 404 Not Found
+        :param path_info: the path info to use for matching.  Overrides the
+                          path info specified on binding
+        :param method: the HTTP method used for matching.  Overrides the
+                       method specified on binding
+        :param return_rule: return the rule that matched instead of just the
+                            endpoint (defaults to `False`)
+        :param query_args: optional query arguments that are used for
+                           automatic redirects as string or dictionary.  It's
+                           currently not possible to use the query arguments
+                           for URL matching
+        :param websocket: Match WebSocket instead of HTTP requests. A
+            websocket request has a ``ws`` or ``wss``
+            :attr:`url_scheme`. This overrides that detection
+        .. versionadded:: 1.0
+            Added ``websocket``
+        .. versionchanged:: 0.8
+            ``query_args`` can be a string
+        .. versionadded:: 0.7
+            Added ``query_args``
+        .. versionadded:: 0.6
+            Added ``return_rule``
+        """
+        self.map.update()
+        if path_info is None:
+            path_info = self.path_info
+        if query_args is None:
+            query_args = self.query_args or {}
+        method = (method or self.default_method).upper()
+        if websocket is None:
+            websocket = self.websocket
+        domain_part = self.server_name
+        if not self.map.host_matching and self.subdomain is not None:
+            domain_part = self.subdomain
+        path_part = f"/{path_info.lstrip('/')}" if path_info else ""
+        try:
+            result = self.map._matcher.match(domain_part, path_part, method, websocket)
+        except RequestPath as e:
+            # safe = https://url.spec.whatwg.org/#url-path-segment-string
+            new_path = quote(e.path_info, safe="!$&'()*+,/:;=@")
+            raise RequestRedirect(
+                self.make_redirect_url(new_path, query_args)
+            ) from None
+        except RequestAliasRedirect as e:
+            raise RequestRedirect(
+                self.make_alias_redirect_url(
+                    f"{domain_part}|{path_part}",
+                    e.endpoint,
+                    e.matched_values,
+                    method,
+                    query_args,
+                )
+            ) from None
+        except NoMatch as e:
+            if e.have_match_for:
+                raise MethodNotAllowed(valid_methods=list(e.have_match_for)) from None
+            if e.websocket_mismatch:
+                raise WebsocketMismatch() from None
+>           raise NotFound() from None
+E           werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again
+venv/lib/python3.14/site-packages/werkzeug/routing/map.py:629: NotFound
+During handling of the above exception, another exception occurred:
+self = <Flask 'myapp'>
+environ = {'HTTP_HOST': 'localhost', 'HTTP_USER_AGENT': 'Werkzeug/3.1.9', 'PATH_INFO': '/', 'QUERY_STRING': '', ...}
+start_response = <function run_wsgi_app.<locals>.start_response at 0x7f2879c94eb0>
+    def wsgi_app(
+        self, environ: WSGIEnvironment, start_response: StartResponse
+    ) -> cabc.Iterable[bytes]:
+        """The actual WSGI application. This is not implemented in
+        :meth:`__call__` so that middlewares can be applied without
+        losing a reference to the app object. Instead of doing this::
+            app = MyMiddleware(app)
+        It's a better idea to do this instead::
+            app.wsgi_app = MyMiddleware(app.wsgi_app)
+        Then you still have the original application object around and
+        can continue to call methods on it
+        .. versionchanged:: 0.7
+            Teardown events for the request and app contexts are called
+            even if an unhandled error occurs. Other events may not be
+            called depending on when an error occurs during dispatch
+            See :ref:`callbacks-and-errors`
+        :param environ: A WSGI environment
+        :param start_response: A callable accepting a status code,
+            a list of headers, and an optional exception context to
+            start the response
+        """
+        ctx = self.request_context(environ)
+        error: BaseException | None = None
+        try:
+            try:
+                ctx.push()
+>               response = self.full_dispatch_request()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:802: in handle_user_exception
+    return self.handle_http_exception(e)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:777: in handle_http_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/views.py:45: in page_not_found
+    return render_template(current_app.config["THEME_404_TEMPLATE"]), 404
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_theme/templates/invenio_theme/404.html:6: in top-level template code
+    {% extends config.THEME_ERROR_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/page_error.html:6: in top-level template code
+    {% extends config.THEME_BASE_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/page.html:8: in top-level template code
+    {%- block head %}
+invenio_theme/templates/invenio_theme/page.html:35: in block 'head'
+    {%- block head_title %}
+invenio_theme/templates/invenio_theme/page.html:36: in block 'head_title'
+    {%- set title = title or _(config.THEME_SITENAME) or _('Invenio') %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f287a189350>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f287a2269e0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+During handling of the above exception, another exception occurred:
+app = <Flask 'myapp'>
+    def test_frontpage_not_exists(app):
+        """Test the frontpage that doesn't exist."""
+        # Before configure the frontpage
+        InvenioTheme(app)
+        InvenioAssets(app)
+        with app.test_client() as client:
+>           response = client.get("/")
+                       ^^^^^^^^^^^^^^^
+tests/test_invenio_theme.py:188: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:860: in handle_exception
+    server_error = self.ensure_sync(handler)(server_error)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/views.py:55: in internal_error
+    return render_template(current_app.config["THEME_500_TEMPLATE"]), 500
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_theme/templates/invenio_theme/500.html:6: in top-level template code
+    {% extends config.THEME_ERROR_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/page_error.html:6: in top-level template code
+    {% extends config.THEME_BASE_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/page.html:8: in top-level template code
+    {%- block head %}
+invenio_theme/templates/invenio_theme/page.html:35: in block 'head'
+    {%- block head_title %}
+invenio_theme/templates/invenio_theme/page.html:36: in block 'head_title'
+    {%- set title = title or _(config.THEME_SITENAME) or _('Invenio') %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f287a18c410>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f287a2269e0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+------------------------------ Captured log call -------------------------------
+ERROR    myapp:app.py:875 Exception on / [GET]
+Traceback (most recent call last):
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again
+During handling of the above exception, another exception occurred:
+Traceback (most recent call last):
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/app.py", line 802, in handle_user_exception
+    return self.handle_http_exception(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/app.py", line 777, in handle_http_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/invenio_theme/views.py", line 45, in page_not_found
+    return render_template(current_app.config["THEME_404_TEMPLATE"]), 404
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask/templating.py", line 132, in _render
+    rv = template.render(context)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/invenio_theme/templates/invenio_theme/404.html", line 6, in top-level template code
+    {% extends config.THEME_ERROR_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/invenio_theme/templates/invenio_theme/page_error.html", line 6, in top-level template code
+    {% extends config.THEME_BASE_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/invenio_theme/templates/invenio_theme/page.html", line 8, in top-level template code
+    {%- block head %}
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/invenio_theme/templates/invenio_theme/page.html", line 35, in block 'head'
+    {%- block head_title %}
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/invenio_theme/templates/invenio_theme/page.html", line 36, in block 'head_title'
+    {%- set title = title or _(config.THEME_SITENAME) or _('Invenio') %}
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/jinja2/ext.py", line 168, in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/jinja2/ext.py", line 174, in gettext
+    rv = __context.call(func, __string)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 238, in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ~~~~~~~~~~~~~~~~^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 316, in get_translations
+    return get_domain().get_translations()
+           ~~~~~~~~~~^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 931, in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 296, in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/werkzeug/utils.py", line 100, in __get__
+    value = self.fget(obj)  # type: ignore
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 70, in domain_instance
+    return Domain(domain=self.default_domain)
+  File "/home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-theme/original/.venv/lib/python3.14/site-packages/flask_babel/__init__.py", line 752, in __init__
+    self.domain: list[str] = domain.split(";")
+                             ^^^^^^^^^^^^
+AttributeError: 'MultidirDomain' object has no attribute 'split'
+____________________________ test_frontpage_exists _____________________________
+app_frontpage_handler = <Flask 'myapp'>
+    def test_frontpage_exists(app_frontpage_handler):
+        """Test the frontpage."""
+        app_frontpage_handler.config.update(
+            dict(
+                THEME_FRONTPAGE_TITLE="Jessica Jones",
+            )
+        )
+        # Check if exists
+        with app_frontpage_handler.test_client() as client:
+>           response = client.get("/")
+                       ^^^^^^^^^^^^^^^
+tests/test_invenio_theme.py:203: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/views.py:28: in index
+    return render_template(
+venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_theme/templates/invenio_theme/frontpage.html:6: in top-level template code
+    {%- extends config.BASE_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/tmpu8608ejb/invenio_theme/fake.html:1: in top-level template code
+    {% extends 'invenio_theme/page.html' %}{% block css %}{% endblock %}{% block javascript %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/page.html:8: in top-level template code
+    {%- block head %}
+invenio_theme/templates/invenio_theme/page.html:35: in block 'head'
+    {%- block head_title %}
+invenio_theme/templates/invenio_theme/page.html:36: in block 'head_title'
+    {%- set title = title or _(config.THEME_SITENAME) or _('Invenio') %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f2879dd57c0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f287a1156e0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_____________________________ test_meta_generator ______________________________
+app = <Flask 'myapp'>
+    def test_meta_generator(app):
+        """Test meta generator tag."""
+        # remove css/js to avoid generating assets
+        base_tpl = r"""{% extends 'invenio_theme/page.html' %}
+        {% block css %}{% endblock %}
+        {% block javascript %}{% endblock %}
+        """
+        InvenioTheme(app)
+        InvenioAssets(app)
+        with app.test_request_context():
+            app.config.update(dict(THEME_GENERATOR=None))
+>           assert '<meta name="generator"' not in render_template_string(base_tpl)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_invenio_theme.py:220: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/flask/templating.py:163: in render_template_string
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+<template>:1: in top-level template code
+    ???
+invenio_theme/templates/invenio_theme/page.html:8: in top-level template code
+    {%- block head %}
+invenio_theme/templates/invenio_theme/page.html:35: in block 'head'
+    {%- block head_title %}
+invenio_theme/templates/invenio_theme/page.html:36: in block 'head_title'
+    {%- set title = title or _(config.THEME_SITENAME) or _('Invenio') %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f2879cd25f0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f287a115cd0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________________ test_page_error_handler_401 __________________________
+    @blueprint.route("/error_401")
+    def error_401():
+>       return abort(401)
+               ^^^^^^^^^^
+tests/test_invenio_theme_error_handler.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/flask/helpers.py:291: in abort
+    current_app.aborter(code, *args, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <werkzeug.exceptions.Aborter object at 0x7f2879cd2890>, code = 401
+args = (), kwargs = {}, Response = <class 'werkzeug.sansio.response.Response'>
+    def __call__(
+        self, code: int | SansIOResponse, *args: t.Any, **kwargs: t.Any
+    ) -> t.NoReturn:
+        from .sansio.response import Response
+        if isinstance(code, Response):
+            raise HTTPException(response=code)
+        if code not in self.mapping:
+            raise LookupError(f"no exception for {code!r}")
+>       raise self.mapping[code](*args, **kwargs)
+E       werkzeug.exceptions.Unauthorized: 401 Unauthorized: The server could not verify that you are authorized to access the URL requested. You either supplied the wrong credentials (e.g. a bad password), or your browser doesn't understand how to supply the credentials required
+venv/lib/python3.14/site-packages/werkzeug/exceptions.py:887: Unauthorized
+During handling of the above exception, another exception occurred:
+app_error_handler = <Flask 'myapp'>
+    def test_page_error_handler_401(app_error_handler):
+        """Testing error handler with 401 error code."""
+        # Creation of Blueprint
+        blueprint = Blueprint("simple_page", __name__, template_folder="templates")
+        # Routing to a method which launches a 401 error
+        @blueprint.route("/error_401")
+        def error_401():
+            return abort(401)
+        app_error_handler.register_blueprint(blueprint)
+        with app_error_handler.test_client() as client:
+>           response = client.get("/error_401")
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_invenio_theme_error_handler.py:23: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:802: in handle_user_exception
+    return self.handle_http_exception(e)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:777: in handle_http_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/views.py:35: in unauthorized
+    return render_template(current_app.config["THEME_401_TEMPLATE"]), 401
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_theme/templates/invenio_theme/401.html:6: in top-level template code
+    {% extends config.THEME_ERROR_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/tmpy5s31gh0/invenio_theme/fake.html:1: in top-level template code
+    {# -*- coding: utf-8 -*- -#}<!DOCTYPE html>{% block message %}{% endblock message %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/401.html:9: in block 'message'
+    <h1><i class="fa fa-flash"></i> {{_('Unauthorized')}}</h1>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f28798d0210>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f2879dfd480>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________________ test_page_error_handler_403 __________________________
+    @blueprint.route("/error_403")
+    def error_403():
+>       return abort(403)
+               ^^^^^^^^^^
+tests/test_invenio_theme_error_handler.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/flask/helpers.py:291: in abort
+    current_app.aborter(code, *args, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <werkzeug.exceptions.Aborter object at 0x7f287a1982f0>, code = 403
+args = (), kwargs = {}, Response = <class 'werkzeug.sansio.response.Response'>
+    def __call__(
+        self, code: int | SansIOResponse, *args: t.Any, **kwargs: t.Any
+    ) -> t.NoReturn:
+        from .sansio.response import Response
+        if isinstance(code, Response):
+            raise HTTPException(response=code)
+        if code not in self.mapping:
+            raise LookupError(f"no exception for {code!r}")
+>       raise self.mapping[code](*args, **kwargs)
+E       werkzeug.exceptions.Forbidden: 403 Forbidden: You don't have the permission to access the requested resource. It is either read-protected or not readable by the server
+venv/lib/python3.14/site-packages/werkzeug/exceptions.py:887: Forbidden
+During handling of the above exception, another exception occurred:
+app_error_handler = <Flask 'myapp'>
+    def test_page_error_handler_403(app_error_handler):
+        """Testing error handler with 403 error code."""
+        # Creation of Blueprint
+        blueprint = Blueprint("simple_page", __name__, template_folder="templates")
+        # Routing to a method which launches a 403 error
+        @blueprint.route("/error_403")
+        def error_403():
+            return abort(403)
+        app_error_handler.register_blueprint(blueprint)
+        with app_error_handler.test_client() as client:
+>           response = client.get("/error_403")
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_invenio_theme_error_handler.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:802: in handle_user_exception
+    return self.handle_http_exception(e)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:777: in handle_http_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/views.py:40: in insufficient_permissions
+    return render_template(current_app.config["THEME_403_TEMPLATE"]), 403
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_theme/templates/invenio_theme/403.html:6: in top-level template code
+    {% extends config.THEME_ERROR_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/tmp8so2woyp/invenio_theme/fake.html:1: in top-level template code
+    {# -*- coding: utf-8 -*- -#}<!DOCTYPE html>{% block message %}{% endblock message %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/403.html:9: in block 'message'
+    <h1><i class="fa fa-flash"></i> {{_('Permission required')}}</h1>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f2879af3d40>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f2879dfe190>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________________ test_page_error_handler_404 __________________________
+self = <Flask 'myapp'>
+    def full_dispatch_request(self) -> Response:
+        """Dispatches the request and on top of that performs request
+        pre and postprocessing as well as HTTP exception catching and
+        error handling
+        .. versionadded:: 0.7
+        """
+        self._got_first_request = True
+        try:
+            request_started.send(self, _async_wrapper=self.ensure_sync)
+            rv = self.preprocess_request()
+            if rv is None:
+>               rv = self.dispatch_request()
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/flask/app.py:891: in dispatch_request
+    self.raise_routing_exception(req)
+venv/lib/python3.14/site-packages/flask/app.py:500: in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/ctx.py:362: in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <werkzeug.routing.map.MapAdapter object at 0x7f2879c416d0>
+path_info = '/ThisPathDoesNotExists', method = 'GET', return_rule = True
+query_args = {}, websocket = False
+    def match(
+        self,
+        path_info: str | None = None,
+        method: str | None = None,
+        return_rule: bool = False,
+        query_args: t.Mapping[str, t.Any] | str | None = None,
+        websocket: bool | None = None,
+    ) -> tuple[t.Any | Rule, t.Mapping[str, t.Any]]:
+        """The usage is simple: you just pass the match method the current
+        path info as well as the method (which defaults to `GET`).  The
+        following things can then happen:
+        - you receive a `NotFound` exception that indicates that no URL is
+          matching.  A `NotFound` exception is also a WSGI application you
+          can call to get a default page not found page (happens to be the
+          same object as `werkzeug.exceptions.NotFound`)
+        - you receive a `MethodNotAllowed` exception that indicates that there
+          is a match for this URL but not for the current request method
+          This is useful for RESTful applications
+        - you receive a `RequestRedirect` exception with a `new_url`
+          attribute.  This exception is used to notify you about a request
+          Werkzeug requests from your WSGI application.  This is for example the
+          case if you request ``/foo`` although the correct URL is ``/foo/``
+          You can use the `RequestRedirect` instance as response-like object
+          similar to all other subclasses of `HTTPException`
+        - you receive a ``WebsocketMismatch`` exception if the only
+          match is a WebSocket rule but the bind is an HTTP request, or
+          if the match is an HTTP rule but the bind is a WebSocket
+          request
+        - you get a tuple in the form ``(endpoint, arguments)`` if there is
+          a match (unless `return_rule` is True, in which case you get a tuple
+          in the form ``(rule, arguments)``)
+        If the path info is not passed to the match method the default path
+        info of the map is used (defaults to the root URL if not defined
+        explicitly)
+        All of the exceptions raised are subclasses of `HTTPException` so they
+        can be used as WSGI responses. They will all render generic error or
+        redirect pages
+        Here is a small example for matching:
+        >>> m = Map([
+        ...     Rule('/', endpoint='index'),
+        ...     Rule('/downloads/', endpoint='downloads/index'),
+        ...     Rule('/downloads/<int:id>', endpoint='downloads/show')
+        ... ])
+        >>> urls = m.bind("example.com", "/")
+        >>> urls.match("/", "GET")
+        ('index', {})
+        >>> urls.match("/downloads/42")
+        ('downloads/show', {'id': 42})
+        And here is what happens on redirect and missing URLs:
+        >>> urls.match("/downloads")
+        Traceback (most recent call last):
+        RequestRedirect: http://example.com/downloads/
+        >>> urls.match("/missing")
+        Traceback (most recent call last):
+        NotFound: 404 Not Found
+        :param path_info: the path info to use for matching.  Overrides the
+                          path info specified on binding
+        :param method: the HTTP method used for matching.  Overrides the
+                       method specified on binding
+        :param return_rule: return the rule that matched instead of just the
+                            endpoint (defaults to `False`)
+        :param query_args: optional query arguments that are used for
+                           automatic redirects as string or dictionary.  It's
+                           currently not possible to use the query arguments
+                           for URL matching
+        :param websocket: Match WebSocket instead of HTTP requests. A
+            websocket request has a ``ws`` or ``wss``
+            :attr:`url_scheme`. This overrides that detection
+        .. versionadded:: 1.0
+            Added ``websocket``
+        .. versionchanged:: 0.8
+            ``query_args`` can be a string
+        .. versionadded:: 0.7
+            Added ``query_args``
+        .. versionadded:: 0.6
+            Added ``return_rule``
+        """
+        self.map.update()
+        if path_info is None:
+            path_info = self.path_info
+        if query_args is None:
+            query_args = self.query_args or {}
+        method = (method or self.default_method).upper()
+        if websocket is None:
+            websocket = self.websocket
+        domain_part = self.server_name
+        if not self.map.host_matching and self.subdomain is not None:
+            domain_part = self.subdomain
+        path_part = f"/{path_info.lstrip('/')}" if path_info else ""
+        try:
+            result = self.map._matcher.match(domain_part, path_part, method, websocket)
+        except RequestPath as e:
+            # safe = https://url.spec.whatwg.org/#url-path-segment-string
+            new_path = quote(e.path_info, safe="!$&'()*+,/:;=@")
+            raise RequestRedirect(
+                self.make_redirect_url(new_path, query_args)
+            ) from None
+        except RequestAliasRedirect as e:
+            raise RequestRedirect(
+                self.make_alias_redirect_url(
+                    f"{domain_part}|{path_part}",
+                    e.endpoint,
+                    e.matched_values,
+                    method,
+                    query_args,
+                )
+            ) from None
+        except NoMatch as e:
+            if e.have_match_for:
+                raise MethodNotAllowed(valid_methods=list(e.have_match_for)) from None
+            if e.websocket_mismatch:
+                raise WebsocketMismatch() from None
+>           raise NotFound() from None
+E           werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again
+venv/lib/python3.14/site-packages/werkzeug/routing/map.py:629: NotFound
+During handling of the above exception, another exception occurred:
+app_error_handler = <Flask 'myapp'>
+    def test_page_error_handler_404(app_error_handler):
+        """Testing error handler with 404 error code."""
+        with app_error_handler.test_client() as client:
+>           response = client.get("/ThisPathDoesNotExists")
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_invenio_theme_error_handler.py:55: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:802: in handle_user_exception
+    return self.handle_http_exception(e)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:777: in handle_http_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/views.py:45: in page_not_found
+    return render_template(current_app.config["THEME_404_TEMPLATE"]), 404
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_theme/templates/invenio_theme/404.html:6: in top-level template code
+    {% extends config.THEME_ERROR_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/tmplpdld1ip/invenio_theme/fake.html:1: in top-level template code
+    {# -*- coding: utf-8 -*- -#}<!DOCTYPE html>{% block message %}{% endblock message %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/404.html:9: in block 'message'
+    <h1><i class="fa fa-flash"></i> {{_('Page not found')}}</h1>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f2879c7eb10>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f2879dfc050>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________________ test_page_error_handler_429 __________________________
+    @blueprint.route("/error_429")
+    def error_429():
+>       return abort(429)
+               ^^^^^^^^^^
+tests/test_invenio_theme_error_handler.py:71: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/flask/helpers.py:291: in abort
+    current_app.aborter(code, *args, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <werkzeug.exceptions.Aborter object at 0x7f2879c7e450>, code = 429
+args = (), kwargs = {}, Response = <class 'werkzeug.sansio.response.Response'>
+    def __call__(
+        self, code: int | SansIOResponse, *args: t.Any, **kwargs: t.Any
+    ) -> t.NoReturn:
+        from .sansio.response import Response
+        if isinstance(code, Response):
+            raise HTTPException(response=code)
+        if code not in self.mapping:
+            raise LookupError(f"no exception for {code!r}")
+>       raise self.mapping[code](*args, **kwargs)
+E       werkzeug.exceptions.TooManyRequests: 429 Too Many Requests: This user has exceeded an allotted request count. Try again later
+venv/lib/python3.14/site-packages/werkzeug/exceptions.py:887: TooManyRequests
+During handling of the above exception, another exception occurred:
+app_error_handler = <Flask 'myapp'>
+    def test_page_error_handler_429(app_error_handler):
+        """Testing error handler with 429 error code."""
+        # Creation of Blueprint
+        blueprint = Blueprint("simple_page", __name__, template_folder="templates")
+        # Routing to a method which launches a 429 error
+        @blueprint.route("/error_429")
+        def error_429():
+            return abort(429)
+        app_error_handler.register_blueprint(blueprint)
+        with app_error_handler.test_client() as client:
+>           response = client.get("/error_429")
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_invenio_theme_error_handler.py:76: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:802: in handle_user_exception
+    return self.handle_http_exception(e)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:777: in handle_http_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/views.py:50: in too_many_requests
+    return render_template(current_app.config["THEME_429_TEMPLATE"]), 429
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_theme/templates/invenio_theme/429.html:6: in top-level template code
+    {% extends config.THEME_ERROR_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/tmpxhnz7twz/invenio_theme/fake.html:1: in top-level template code
+    {# -*- coding: utf-8 -*- -#}<!DOCTYPE html>{% block message %}{% endblock message %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/429.html:9: in block 'message'
+    <h1><i class="fa fa-flash"></i> {{_('Too many requests')}}</h1>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f2879c7e5d0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f2879b5c510>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________________ test_page_error_handler_500 __________________________
+    @blueprint.route("/error_500")
+    def error_500():
+>       return abort(500)
+               ^^^^^^^^^^
+tests/test_invenio_theme_error_handler.py:92: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/flask/helpers.py:291: in abort
+    current_app.aborter(code, *args, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <werkzeug.exceptions.Aborter object at 0x7f2879c7eb10>, code = 500
+args = (), kwargs = {}, Response = <class 'werkzeug.sansio.response.Response'>
+    def __call__(
+        self, code: int | SansIOResponse, *args: t.Any, **kwargs: t.Any
+    ) -> t.NoReturn:
+        from .sansio.response import Response
+        if isinstance(code, Response):
+            raise HTTPException(response=code)
+        if code not in self.mapping:
+            raise LookupError(f"no exception for {code!r}")
+>       raise self.mapping[code](*args, **kwargs)
+E       werkzeug.exceptions.InternalServerError: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application
+venv/lib/python3.14/site-packages/werkzeug/exceptions.py:887: InternalServerError
+During handling of the above exception, another exception occurred:
+app_error_handler = <Flask 'myapp'>
+    def test_page_error_handler_500(app_error_handler):
+        """Testing error handler with 401 error code."""
+        # Creation of Blueprint
+        blueprint = Blueprint("simple_page", __name__, template_folder="templates")
+        # Routing to a method which launches a 401 error
+        @blueprint.route("/error_500")
+        def error_500():
+            return abort(500)
+        app_error_handler.register_blueprint(blueprint)
+        with app_error_handler.test_client() as client:
+>           response = client.get("/error_500")
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_invenio_theme_error_handler.py:97: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:802: in handle_user_exception
+    return self.handle_http_exception(e)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:777: in handle_http_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/views.py:55: in internal_error
+    return render_template(current_app.config["THEME_500_TEMPLATE"]), 500
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:151: in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/templating.py:132: in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/environment.py:1295: in render
+    self.environment.handle_exception()
+venv/lib/python3.14/site-packages/jinja2/environment.py:942: in handle_exception
+    raise rewrite_traceback_stack(source=source)
+invenio_theme/templates/invenio_theme/500.html:6: in top-level template code
+    {% extends config.THEME_ERROR_TEMPLATE %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/tmprxymzfgo/invenio_theme/fake.html:1: in top-level template code
+    {# -*- coding: utf-8 -*- -#}<!DOCTYPE html>{% block message %}{% endblock message %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_theme/templates/invenio_theme/500.html:9: in block 'message'
+    <h1><i class="fa fa-flash"></i> {{_('Internal server error')}}</h1>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:168: in _gettext_alias
+    return __context.call(__context.resolve("gettext"), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/jinja2/ext.py:174: in gettext
+    rv = __context.call(func, __string)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:238: in <lambda>
+    gettext=lambda s: get_translations().ugettext(s),
+                      ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:316: in get_translations
+    return get_domain().get_translations()
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f28798fcd60>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f2879dfc2b0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/invenio-theme/original_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.11-final-0 _______________
+Name                        Stmts   Miss  Cover   Missing
+invenio_theme/__init__.py       4      0   100%
+invenio_theme/config.py        65      0   100%
+invenio_theme/ext.py           40      0   100%
+invenio_theme/icons.py         14      8    43%   39, 43-54
+invenio_theme/proxies.py        5      0   100%
+invenio_theme/shared.py         2      0   100%
+invenio_theme/views.py         18      0   100%
+invenio_theme/webpack.py        2      0   100%
+TOTAL                         150      8    95%
+=========================== short test summary info ============================
+FAILED tests/test_invenio_theme.py::test_render_template - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_invenio_theme.py::test_page_template_blocks - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_invenio_theme.py::test_cover_template_blocks - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_invenio_theme.py::test_settings_template_blocks - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_invenio_theme.py::test_header_template_blocks - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_invenio_theme.py::test_html_lang - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_invenio_theme.py::test_frontpage_not_exists - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_invenio_theme.py::test_frontpage_exists - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_invenio_theme.py::test_meta_generator - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_invenio_theme_error_handler.py::test_page_error_handler_401 - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_invenio_theme_error_handler.py::test_page_error_handler_403 - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_invenio_theme_error_handler.py::test_page_error_handler_404 - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_invenio_theme_error_handler.py::test_page_error_handler_429 - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_invenio_theme_error_handler.py::test_page_error_handler_500 - AttributeError: 'MultidirDomain' object has no attribute 'split'
+======================== 14 failed, 38 passed in 4.09s =========================

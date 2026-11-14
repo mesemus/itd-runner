@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "e5bc60d",
+    "message": "fix: remove pytest from production package (#118)"
+  },
+  {
+    "hash": "98f512c",
+    "message": "[skip ci] Bump version to v2.6.4"
+  },
+  {
+    "hash": "01da982",
+    "message": "fix: add props to all agent roles (#116)"
+  },
+  {
+    "hash": "959b4e7",
+    "message": "Revert \"fix: add props to all agent roles\""
+  },
+  {
+    "hash": "515150a",
+    "message": "fix: add props to all agent roles"
+  },
+  {
+    "hash": "679e84c",
+    "message": "[skip ci] Bump version to v2.6.3"
+  },
+  {
+    "hash": "d3d7ebd",
+    "message": "Add actions permission to release workflow"
+  },
+  {
+    "hash": "6f96c0a",
+    "message": "fix: save ccmm on oai-pmh updates (#110)"
+  },
+  {
+    "hash": "b74e4ed",
+    "message": "[skip ci] Bump version to v2.6.2"
+  },
+  {
+    "hash": "9219c9f",
+    "message": "Revert 104 feat/101 move autoscrolllist component into oarepo UI from ccmm invenio (#109)"
+  },
+  {
+    "hash": "d295111",
+    "message": "Harvester changes (#108)"
+  },
+  {
+    "hash": "b044503",
+    "message": "feat: will use oarepo_ui auto scroll list component (#104)"
+  },
+  {
+    "hash": "4fad825",
+    "message": "Major version bump due to major bump in packages: oarepo-runtime, oarepo-model, oarepo-rdm, oarepo-related-resources (#100)"
+  },
+  {
+    "hash": "1da02c0",
+    "message": "[skip ci] Bump version to v2.6.0"
+  },
+  {
+    "hash": "1e5de6f",
+    "message": "Locations (moved from datarepo) (#99)"
+  },
+  {
+    "hash": "939b005",
+    "message": "[skip ci] Bump version to v2.5.5"
+  },
+  {
+    "hash": "48abc47",
+    "message": "fix: incorrect extension detection (#98)"
+  },
+  {
+    "hash": "c45cc2a",
+    "message": "[skip ci] Bump version to v2.5.4"
+  },
+  {
+    "hash": "3613283",
+    "message": "fix(forms): make relation type searchable in Import from DOI"
+  },
+  {
+    "hash": "5e837c6",
+    "message": "[skip ci] Bump version to v2.5.3"
+  },
+  {
+    "hash": "78b323a",
+    "message": "fix: abstracts in other languages not imported (#97)"
+  },
+  {
+    "hash": "01d101c",
+    "message": "[skip ci] Bump version to v2.5.2"
+  },
+  {
+    "hash": "a4be747",
+    "message": "fix: resolving licenses from datacite import (#96)"
+  },
+  {
+    "hash": "3936534",
+    "message": "[skip ci] Bump version to v2.5.1"
+  },
+  {
+    "hash": "0513799",
+    "message": "fix: duplicate identifiers during datacite import (#95)"
+  },
+  {
+    "hash": "2d5bfff",
+    "message": "[skip ci] Bump version to v2.5.0"
+  },
+  {
+    "hash": "6f5ba4b",
+    "message": "feat: moved identifier fetching component from nma to ccmm-invenio (#94)"
+  },
+  {
+    "hash": "96e2437",
+    "message": "fix: funding has not been converted (#93)"
+  },
+  {
+    "hash": "b419615",
+    "message": "[skip ci] Bump version to v2.4.1"
+  },
+  {
+    "hash": "e782d10",
+    "message": "feat: option to keep unknown ROR - a possible component will fill it in (#92)"
+  },
+  {
+    "hash": "87869ec",
+    "message": "feat: moved datacite deserializer from oarepo-related-resources here. (#91)"
+  },
+  {
+    "hash": "5536365",
+    "message": "[skip ci] Bump version to v2.3.1"
+  },
+  {
+    "hash": "b81c8b6",
+    "message": "fix(i18n): update translations and add missing message files"
+  },
+  {
+    "hash": "1727ea8",
+    "message": "Update .gitignore to remove .mo files"
+  },
+  {
+    "hash": "2f4070b",
+    "message": "[skip ci] Bump version to v2.3.0"
+  },
+  {
+    "hash": "05385d5",
+    "message": "feat: support (and workaround) for ark PIDs (#88)"
+  },
+  {
+    "hash": "4a2f62f",
+    "message": "[skip ci] Bump version to v2.2.1"
+  },
+  {
+    "hash": "c5bdad3",
+    "message": "fix(ccmm): skip subjects without a title instead of failing the import (#85)"
+  },
+  {
+    "hash": "8d40ea1",
+    "message": "fix: save CCMM export downloads as .xml (#86)"
+  },
+  {
+    "hash": "0bea54d",
+    "message": "Bump lxml from 6.0.2 to 6.1.0 in /ccmm_versions (#45)"
+  },
+  {
+    "hash": "dea0b8f",
+    "message": "[skip ci] Bump version to v2.2.0"
+  },
+  {
+    "hash": "b03be60",
+    "message": "feat(forms): use the EDTF date range picker for dates (#80)"
+  },
+  {
+    "hash": "8a2eb5f",
+    "message": "Geolocations serializer (#81)"
+  },
+  {
+    "hash": "4a0b70d",
+    "message": "[skip ci] Bump version to v2.1.0"
+  },
+  {
+    "hash": "ed145aa",
+    "message": "feat: local schema copies for ccmm (#82)"
+  },
+  {
+    "hash": "62ced29",
+    "message": "[skip ci] Bump version to v2.0.5"
+  },
+  {
+    "hash": "35fc53a",
+    "message": "fixed missing modifies in CCMMImportPreset (#79)"
+  },
+  {
+    "hash": "cedd0d4",
+    "message": "publication date is only a single date, could have been a range (#77)"
+  },
+  {
+    "hash": "e6c00be",
+    "message": "Export fixes for incomplete metadata (#76)"
+  },
+  {
+    "hash": "5aaa2e6",
+    "message": "Enhanced migration steps with a context (#74)"
+  }
+]

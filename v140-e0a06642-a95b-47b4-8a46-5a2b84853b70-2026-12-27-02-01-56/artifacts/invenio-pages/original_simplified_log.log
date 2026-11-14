@@ -1,0 +1,1350 @@
+ Image redis:7 Pulling 
+ Image postgres:18 Pulling 
+ Image opensearchproject/opensearch:3.9.0 Pulling 
+ 4f4fb700ef54 Already exists 0B
+ 4f4fb700ef54 Already exists 0B
+ Image redis:7 Pulled 
+ Image postgres:18 Pulled 
+ Image opensearchproject/opensearch:3.9.0 Pulled 
+ Network docker_services_cli_default Creating 
+ Network docker_services_cli_default Created 
+ Container docker_services_cli-opensearch-1 Creating 
+ Container docker_services_cli-redis-1 Creating 
+ Container docker_services_cli-postgresql-1 Creating 
+ Container docker_services_cli-opensearch-1 Created 
+ Container docker_services_cli-postgresql-1 Created 
+ Container docker_services_cli-redis-1 Created 
+ Container docker_services_cli-redis-1 Starting 
+ Container docker_services_cli-opensearch-1 Starting 
+ Container docker_services_cli-postgresql-1 Starting 
+ Container docker_services_cli-postgresql-1 Started 
+ Container docker_services_cli-opensearch-1 Started 
+ Container docker_services_cli-redis-1 Started 
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pages/original
+configfile: pyproject.toml
+testpaths: tests, invenio_pages
+plugins: invenio-4.1.1, pycodestyle-2.5.0, cov-7.1.0, pydocstyle-2.4.0, platformdirs-4.16.0, github-actions-annotate-failures-0.4.3, flask-1.3.0, black-0.6.0, isort-4.0.0
+collected 135 items
+tests/alembic/test_alembic.py ...                                        [  2%]
+tests/conftest.py ...                                                    [  4%]
+tests/records/test_records.py 
+::error file=workdir/tests/invenio-pages/original/tests/records/test_records.py,line=35::test_read%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F.::error file=workdir/tests/invenio-pages/original/tests/records/test_records.py,line=96::test_create%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F::error file=workdir/tests/invenio-pages/original/tests/records/test_records.py,line=113::test_delete%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F..                                 [ 11%]
+tests/resources/test_resources.py 
+::error file=workdir/tests/invenio-pages/original/tests/resources/test_resources.py,line=108::test_create%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F
+::error file=workdir/tests/invenio-pages/original/tests/resources/test_resources.py,line=128::test_delete%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F....                            [ 20%]
+tests/services/test_services.py 
+::error file=workdir/tests/invenio-pages/original/tests/services/test_services.py,line=112::test_create%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F
+::error file=workdir/tests/invenio-pages/original/tests/services/test_services.py,line=128::test_delete%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F........                          [ 31%]
+tests/test_invenio_pages.py ....                                         [ 34%]
+tests/test_views.py ..ssssss                                             [ 40%]
+invenio_pages/__init__.py ...                                            [ 42%]
+invenio_pages/administration/__init__.py ...                             [ 44%]
+invenio_pages/administration/views/__init__.py ...                       [ 46%]
+invenio_pages/administration/views/pages.py ...                          [ 48%]
+invenio_pages/alembic/__init__.py ...                                    [ 51%]
+invenio_pages/alembic/08a5708005b7_change_datetime_types.py ...          [ 53%]
+invenio_pages/alembic/145402e8523a_create_pages_table.py ...             [ 55%]
+invenio_pages/alembic/1737449793_add_language_and_new_uq.py ...          [ 57%]
+invenio_pages/alembic/98e0a418340d_create_invenio_pages_branch.py ...    [ 60%]
+invenio_pages/alembic/9fae3c5404d9_remove_has_custom_view_to_pages.py .. [ 61%]
+                                                                        [ 62%]
+invenio_pages/alembic/b0f93ca4a147_add_has_custom_view_to_pages.py ...   [ 64%]
+invenio_pages/config.py ...                                              [ 66%]
+invenio_pages/ext.py ...                                                 [ 68%]
+invenio_pages/proxies.py ...                                             [ 71%]
+invenio_pages/records/__init__.py ...                                    [ 73%]
+invenio_pages/records/errors.py ...                                      [ 75%]
+invenio_pages/records/models.py ...                                      [ 77%]
+invenio_pages/resources/__init__.py ...                                  [ 80%]
+invenio_pages/resources/config.py ...                                    [ 82%]
+invenio_pages/resources/resource.py ...                                  [ 84%]
+invenio_pages/services/__init__.py ...                                   [ 86%]
+invenio_pages/services/config.py ...                                     [ 88%]
+invenio_pages/services/permissions.py ...                                [ 91%]
+invenio_pages/services/results.py ...                                    [ 93%]
+invenio_pages/services/schemas.py ...                                    [ 95%]
+invenio_pages/services/service.py ...                                    [ 97%]
+invenio_pages/views.py ...                                               [100%]
+=================================== FAILURES ===================================
+__________________________________ test_read ___________________________________
+cls = <class 'invenio_pages.records.models.PageModel'>, id = 10
+    @classmethod
+    def get(cls, id):
+        """Get a page by ID
+        :param id: The page ID
+        :returns: A :class:`invenio_pages.records.models.PageModel` instance
+        """
+        try:
+>           return cls.query.filter_by(id=id).one()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/models.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/sqlalchemy/orm/query.py:2815: in one
+    return self._iter().one()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/engine/result.py:1867: in one
+    return self._only_one_row(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <sqlalchemy.engine.result.ScalarResult object at 0x7fc6679c26d0>
+raise_for_second_row = True, raise_for_none = True, scalar = False
+    def _only_one_row(
+        self,
+        raise_for_second_row: bool,
+        raise_for_none: bool,
+        scalar: bool,
+    ) -> Optional[_R]:
+        onerow = self._fetchone_impl
+        row: Optional[_InterimRowType[Any]] = onerow(hard_close=True)
+        if row is None:
+            if raise_for_none:
+>               raise exc.NoResultFound(
+                    "No row was found when one was required"
+                )
+E               sqlalchemy.exc.NoResultFound: No row was found when one was required
+venv/lib/python3.14/site-packages/sqlalchemy/engine/result.py:799: NoResultFound
+During handling of the above exception, another exception occurred:
+module_scoped_pages_fixture = None, base_app = <Flask 'invenio'>
+    def test_read(module_scoped_pages_fixture, base_app):
+        assert Page.get(1).title == "Page for Dogs!"
+        with pytest.raises(PageNotFoundError):
+>           Page.get(10)
+tests/records/test_records.py:35: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+invenio_pages/records/models.py:90: in get
+    raise PageNotFoundError(id)
+          ^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/errors.py:15: in __init__
+    _(
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6679e4cb0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc667c83390>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________________________ test_create __________________________________
+self = <sqlalchemy.engine.base.Connection object at 0x7fc6679697c0>
+dialect = <sqlalchemy.dialects.postgresql.psycopg2.PGDialect_psycopg2 object at 0x7fc667c83750>
+context = <sqlalchemy.dialects.postgresql.psycopg2.PGExecutionContext_psycopg2 object at 0x7fc667bafc50>
+statement = <sqlalchemy.dialects.postgresql.base.PGCompiler object at 0x7fc6679a3ed0>
+parameters = [{'content': 'Astures', 'created': datetime.datetime(2026, 12, 27, 2, 5, 27, 657504, tzinfo=datetime.timezone.utc), 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'lang': 'en', ...}]
+    def _exec_single_context(
+        self,
+        dialect: Dialect,
+        context: ExecutionContext,
+        statement: Union[str, Compiled],
+        parameters: Optional[_AnyMultiExecuteParams],
+    ) -> CursorResult[Any]:
+        """continue the _execute_context() method for a single DBAPI
+        cursor.execute() or cursor.executemany() call
+        """
+        if dialect.bind_typing is BindTyping.SETINPUTSIZES:
+            generic_setinputsizes = context._prepare_set_input_sizes()
+            if generic_setinputsizes:
+                try:
+                    dialect.do_set_input_sizes(
+                        context.cursor, generic_setinputsizes, context
+                    )
+                except BaseException as e:
+                    self._handle_dbapi_exception(
+                        e, str(statement), parameters, None, context
+                    )
+        cursor, str_statement, parameters = (
+            context.cursor,
+            context.statement,
+            context.parameters,
+        )
+        effective_parameters: Optional[_AnyExecuteParams]
+        if not context.executemany:
+            effective_parameters = parameters[0]
+        else:
+            effective_parameters = parameters
+        if self._has_events or self.engine._has_events:
+            for fn in self.dispatch.before_cursor_execute:
+                str_statement, effective_parameters = fn(
+                    self,
+                    cursor,
+                    str_statement,
+                    effective_parameters,
+                    context,
+                    context.executemany,
+                )
+        if self._echo:
+            self._log_info(str_statement)
+            stats = context._get_cache_stats()
+            self._log_parameters(
+                effective_parameters, stats, ismulti=context.executemany
+            )
+        evt_handled: bool = False
+        try:
+            if context.execute_style is ExecuteStyle.EXECUTEMANY:
+                effective_parameters = cast(
+                    "_CoreMultiExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_executemany:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_executemany(
+                        cursor,
+                        str_statement,
+                        effective_parameters,
+                        context,
+                    )
+            elif not effective_parameters and context.no_parameters:
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute_no_params:
+                        if fn(cursor, str_statement, context):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_execute_no_params(
+                        cursor, str_statement, context
+                    )
+            else:
+                effective_parameters = cast(
+                    "_CoreSingleExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+>                   self.dialect.do_execute(
+                        cursor, str_statement, effective_parameters, context
+                    )
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:2000: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <sqlalchemy.dialects.postgresql.psycopg2.PGDialect_psycopg2 object at 0x7fc667c83750>
+cursor = <cursor object at 0x7fc66a199b70; closed: -1>
+statement = 'INSERT INTO pages_page (url, title, lang, content, description, template_name, created, updated) VALUES (%(url)s, %(title)s, %(lang)s, %(content)s, %(description)s, %(template_name)s, %(created)s, %(updated)s) RETURNING pages_page.id'
+parameters = {'content': 'Astures', 'created': datetime.datetime(2026, 12, 27, 2, 5, 27, 657504, tzinfo=datetime.timezone.utc), 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'lang': 'en', ...}
+context = <sqlalchemy.dialects.postgresql.psycopg2.PGExecutionContext_psycopg2 object at 0x7fc667bafc50>
+    def do_execute(self, cursor, statement, parameters, context=None):
+>       cursor.execute(statement, parameters)
+E       psycopg2.errors.UniqueViolation: duplicate key value violates unique constraint "uq_pages_page_url_lang"
+E       DETAIL:  Key (url, lang)=(/astures, en) already exists
+venv/lib/python3.14/site-packages/sqlalchemy/engine/default.py:964: UniqueViolation
+The above exception was the direct cause of the following exception:
+cls = <class 'invenio_pages.records.models.PageModel'>
+data = {'content': 'Astures', 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'lang': 'en', 'template_name': 'invenio_pages/default.html', ...}
+    @classmethod
+    def create(cls, data):
+        """Create a new page."""
+        try:
+>           with db.session.begin_nested():
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/models.py:53: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/sqlalchemy/engine/util.py:147: in __exit__
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py:122: in __exit__
+    raise exc_value.with_traceback(exc_tb)
+venv/lib/python3.14/site-packages/sqlalchemy/engine/util.py:145: in __exit__
+    self.commit()
+venv/lib/python3.14/site-packages/sqlalchemy/orm/state_changes.py:137: in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:1316: in commit
+    self._prepare_impl()
+venv/lib/python3.14/site-packages/sqlalchemy/orm/state_changes.py:137: in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:1290: in _prepare_impl
+    self.session.flush()
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:4360: in flush
+    self._flush(objects)
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:4495: in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py:122: in __exit__
+    raise exc_value.with_traceback(exc_tb)
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:4456: in _flush
+    flush_context.execute()
+venv/lib/python3.14/site-packages/sqlalchemy/orm/unitofwork.py:465: in execute
+    rec.execute(self)
+venv/lib/python3.14/site-packages/sqlalchemy/orm/unitofwork.py:641: in execute
+    util.preloaded.orm_persistence.save_obj(
+venv/lib/python3.14/site-packages/sqlalchemy/orm/persistence.py:94: in save_obj
+    _emit_insert_statements(
+venv/lib/python3.14/site-packages/sqlalchemy/orm/persistence.py:1234: in _emit_insert_statements
+    result = connection.execute(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:1464: in execute
+    return meth(
+venv/lib/python3.14/site-packages/sqlalchemy/sql/elements.py:526: in _execute_on_connection
+    return connection._execute_clauseelement(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:1686: in _execute_clauseelement
+    ret = self._execute_context(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:1891: in _execute_context
+    return self._exec_single_context(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:2019: in _exec_single_context
+    self._handle_dbapi_exception(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:2381: in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:2000: in _exec_single_context
+    self.dialect.do_execute(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <sqlalchemy.dialects.postgresql.psycopg2.PGDialect_psycopg2 object at 0x7fc667c83750>
+cursor = <cursor object at 0x7fc66a199b70; closed: -1>
+statement = 'INSERT INTO pages_page (url, title, lang, content, description, template_name, created, updated) VALUES (%(url)s, %(title)s, %(lang)s, %(content)s, %(description)s, %(template_name)s, %(created)s, %(updated)s) RETURNING pages_page.id'
+parameters = {'content': 'Astures', 'created': datetime.datetime(2026, 12, 27, 2, 5, 27, 657504, tzinfo=datetime.timezone.utc), 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'lang': 'en', ...}
+context = <sqlalchemy.dialects.postgresql.psycopg2.PGExecutionContext_psycopg2 object at 0x7fc667bafc50>
+    def do_execute(self, cursor, statement, parameters, context=None):
+>       cursor.execute(statement, parameters)
+E       sqlalchemy.exc.IntegrityError: (psycopg2.errors.UniqueViolation) duplicate key value violates unique constraint "uq_pages_page_url_lang"
+E       DETAIL:  Key (url, lang)=(/astures, en) already exists
+E       
+E       [SQL: INSERT INTO pages_page (url, title, lang, content, description, template_name, created, updated) VALUES (%(url)s, %(title)s, %(lang)s, %(content)s, %(description)s, %(template_name)s, %(created)s, %(updated)s) RETURNING pages_page.id]
+E       [parameters: {'url': '/astures', 'title': 'Astures', 'lang': 'en', 'content': 'Astures', 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'template_name': 'invenio_pages/default.html', 'created': datetime.datetime(2026, 12, 27, 2, 5, 27, 657504, tzinfo=datetime.timezone.utc), 'updated': datetime.datetime(2026, 12, 27, 2, 5, 27, 657507, tzinfo=datetime.timezone.utc)}]
+E       (Background on this error at: https://sqlalche.me/e/20/gkpj)
+venv/lib/python3.14/site-packages/sqlalchemy/engine/default.py:964: IntegrityError
+During handling of the above exception, another exception occurred:
+module_scoped_pages_fixture = None, base_app = <Flask 'invenio'>
+    def test_create(module_scoped_pages_fixture, base_app):
+        data = {
+            "url": "/astures",
+            "title": "Astures",
+            "content": "Astures",
+            "lang": "en",
+            "description": "Los astures (astures en latín) fueron un grupo de pueblos celtas...",
+            "template_name": "invenio_pages/default.html",
+        }
+        page = Page.create(data)
+        assert page.title == "Astures"
+        id = page.id
+        assert Page.get(id).title == "Astures"
+        with pytest.raises(PageNotCreatedError):
+>           Page.create(data)
+tests/records/test_records.py:96: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+invenio_pages/records/models.py:66: in create
+    raise PageNotCreatedError(data["url"])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/errors.py:29: in __init__
+    _(
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc66783a530>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc667c83390>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________________________ test_delete __________________________________
+cls = <class 'invenio_pages.records.models.PageModel'>, id = 7
+    @classmethod
+    def get(cls, id):
+        """Get a page by ID
+        :param id: The page ID
+        :returns: A :class:`invenio_pages.records.models.PageModel` instance
+        """
+        try:
+>           return cls.query.filter_by(id=id).one()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/models.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/sqlalchemy/orm/query.py:2815: in one
+    return self._iter().one()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/engine/result.py:1867: in one
+    return self._only_one_row(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <sqlalchemy.engine.result.ScalarResult object at 0x7fc6678e9d30>
+raise_for_second_row = True, raise_for_none = True, scalar = False
+    def _only_one_row(
+        self,
+        raise_for_second_row: bool,
+        raise_for_none: bool,
+        scalar: bool,
+    ) -> Optional[_R]:
+        onerow = self._fetchone_impl
+        row: Optional[_InterimRowType[Any]] = onerow(hard_close=True)
+        if row is None:
+            if raise_for_none:
+>               raise exc.NoResultFound(
+                    "No row was found when one was required"
+                )
+E               sqlalchemy.exc.NoResultFound: No row was found when one was required
+venv/lib/python3.14/site-packages/sqlalchemy/engine/result.py:799: NoResultFound
+During handling of the above exception, another exception occurred:
+module_scoped_pages_fixture = None, base_app = <Flask 'invenio'>
+    def test_delete(module_scoped_pages_fixture, base_app):
+        data = {
+            "url": "/cantabros",
+            "title": "Cantabros",
+            "content": "Cantabros",
+            "lang": "en",
+            "description": "El término cántabros...",
+            "template_name": "invenio_pages/default.html",
+        }
+        page = Page.create(data)
+        id = page.id
+        assert Page.get(id).title == "Cantabros"
+        Page.delete(page)
+        with pytest.raises(PageNotFoundError):
+>           Page.get(id)
+tests/records/test_records.py:113: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+invenio_pages/records/models.py:90: in get
+    raise PageNotFoundError(id)
+          ^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/errors.py:15: in __init__
+    _(
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6670182d0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc667c83390>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________________________ test_create __________________________________
+self = <sqlalchemy.engine.base.Connection object at 0x7fc6676159a0>
+dialect = <sqlalchemy.dialects.postgresql.psycopg2.PGDialect_psycopg2 object at 0x7fc6678e7ed0>
+context = <sqlalchemy.dialects.postgresql.psycopg2.PGExecutionContext_psycopg2 object at 0x7fc667795750>
+statement = <sqlalchemy.dialects.postgresql.base.PGCompiler object at 0x7fc66773d1d0>
+parameters = [{'content': 'Astures', 'created': datetime.datetime(2026, 12, 27, 2, 5, 29, 174064, tzinfo=datetime.timezone.utc), 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'lang': 'es', ...}]
+    def _exec_single_context(
+        self,
+        dialect: Dialect,
+        context: ExecutionContext,
+        statement: Union[str, Compiled],
+        parameters: Optional[_AnyMultiExecuteParams],
+    ) -> CursorResult[Any]:
+        """continue the _execute_context() method for a single DBAPI
+        cursor.execute() or cursor.executemany() call
+        """
+        if dialect.bind_typing is BindTyping.SETINPUTSIZES:
+            generic_setinputsizes = context._prepare_set_input_sizes()
+            if generic_setinputsizes:
+                try:
+                    dialect.do_set_input_sizes(
+                        context.cursor, generic_setinputsizes, context
+                    )
+                except BaseException as e:
+                    self._handle_dbapi_exception(
+                        e, str(statement), parameters, None, context
+                    )
+        cursor, str_statement, parameters = (
+            context.cursor,
+            context.statement,
+            context.parameters,
+        )
+        effective_parameters: Optional[_AnyExecuteParams]
+        if not context.executemany:
+            effective_parameters = parameters[0]
+        else:
+            effective_parameters = parameters
+        if self._has_events or self.engine._has_events:
+            for fn in self.dispatch.before_cursor_execute:
+                str_statement, effective_parameters = fn(
+                    self,
+                    cursor,
+                    str_statement,
+                    effective_parameters,
+                    context,
+                    context.executemany,
+                )
+        if self._echo:
+            self._log_info(str_statement)
+            stats = context._get_cache_stats()
+            self._log_parameters(
+                effective_parameters, stats, ismulti=context.executemany
+            )
+        evt_handled: bool = False
+        try:
+            if context.execute_style is ExecuteStyle.EXECUTEMANY:
+                effective_parameters = cast(
+                    "_CoreMultiExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_executemany:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_executemany(
+                        cursor,
+                        str_statement,
+                        effective_parameters,
+                        context,
+                    )
+            elif not effective_parameters and context.no_parameters:
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute_no_params:
+                        if fn(cursor, str_statement, context):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_execute_no_params(
+                        cursor, str_statement, context
+                    )
+            else:
+                effective_parameters = cast(
+                    "_CoreSingleExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+>                   self.dialect.do_execute(
+                        cursor, str_statement, effective_parameters, context
+                    )
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:2000: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <sqlalchemy.dialects.postgresql.psycopg2.PGDialect_psycopg2 object at 0x7fc6678e7ed0>
+cursor = <cursor object at 0x7fc66772f6a0; closed: -1>
+statement = 'INSERT INTO pages_page (url, title, lang, content, description, template_name, created, updated) VALUES (%(url)s, %(title)s, %(lang)s, %(content)s, %(description)s, %(template_name)s, %(created)s, %(updated)s) RETURNING pages_page.id'
+parameters = {'content': 'Astures', 'created': datetime.datetime(2026, 12, 27, 2, 5, 29, 174064, tzinfo=datetime.timezone.utc), 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'lang': 'es', ...}
+context = <sqlalchemy.dialects.postgresql.psycopg2.PGExecutionContext_psycopg2 object at 0x7fc667795750>
+    def do_execute(self, cursor, statement, parameters, context=None):
+>       cursor.execute(statement, parameters)
+E       psycopg2.errors.UniqueViolation: duplicate key value violates unique constraint "uq_pages_page_url_lang"
+E       DETAIL:  Key (url, lang)=(/astures, es) already exists
+venv/lib/python3.14/site-packages/sqlalchemy/engine/default.py:964: UniqueViolation
+The above exception was the direct cause of the following exception:
+cls = <class 'invenio_pages.records.models.PageModel'>
+data = {'content': 'Astures', 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'lang': 'es', 'template_name': 'invenio_pages/default.html', ...}
+    @classmethod
+    def create(cls, data):
+        """Create a new page."""
+        try:
+>           with db.session.begin_nested():
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/models.py:53: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/sqlalchemy/engine/util.py:147: in __exit__
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py:122: in __exit__
+    raise exc_value.with_traceback(exc_tb)
+venv/lib/python3.14/site-packages/sqlalchemy/engine/util.py:145: in __exit__
+    self.commit()
+venv/lib/python3.14/site-packages/sqlalchemy/orm/state_changes.py:137: in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:1316: in commit
+    self._prepare_impl()
+venv/lib/python3.14/site-packages/sqlalchemy/orm/state_changes.py:137: in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:1290: in _prepare_impl
+    self.session.flush()
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:4360: in flush
+    self._flush(objects)
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:4495: in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py:122: in __exit__
+    raise exc_value.with_traceback(exc_tb)
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:4456: in _flush
+    flush_context.execute()
+venv/lib/python3.14/site-packages/sqlalchemy/orm/unitofwork.py:465: in execute
+    rec.execute(self)
+venv/lib/python3.14/site-packages/sqlalchemy/orm/unitofwork.py:641: in execute
+    util.preloaded.orm_persistence.save_obj(
+venv/lib/python3.14/site-packages/sqlalchemy/orm/persistence.py:94: in save_obj
+    _emit_insert_statements(
+venv/lib/python3.14/site-packages/sqlalchemy/orm/persistence.py:1234: in _emit_insert_statements
+    result = connection.execute(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:1464: in execute
+    return meth(
+venv/lib/python3.14/site-packages/sqlalchemy/sql/elements.py:526: in _execute_on_connection
+    return connection._execute_clauseelement(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:1686: in _execute_clauseelement
+    ret = self._execute_context(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:1891: in _execute_context
+    return self._exec_single_context(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:2019: in _exec_single_context
+    self._handle_dbapi_exception(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:2381: in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:2000: in _exec_single_context
+    self.dialect.do_execute(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <sqlalchemy.dialects.postgresql.psycopg2.PGDialect_psycopg2 object at 0x7fc6678e7ed0>
+cursor = <cursor object at 0x7fc66772f6a0; closed: -1>
+statement = 'INSERT INTO pages_page (url, title, lang, content, description, template_name, created, updated) VALUES (%(url)s, %(title)s, %(lang)s, %(content)s, %(description)s, %(template_name)s, %(created)s, %(updated)s) RETURNING pages_page.id'
+parameters = {'content': 'Astures', 'created': datetime.datetime(2026, 12, 27, 2, 5, 29, 174064, tzinfo=datetime.timezone.utc), 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'lang': 'es', ...}
+context = <sqlalchemy.dialects.postgresql.psycopg2.PGExecutionContext_psycopg2 object at 0x7fc667795750>
+    def do_execute(self, cursor, statement, parameters, context=None):
+>       cursor.execute(statement, parameters)
+E       sqlalchemy.exc.IntegrityError: (psycopg2.errors.UniqueViolation) duplicate key value violates unique constraint "uq_pages_page_url_lang"
+E       DETAIL:  Key (url, lang)=(/astures, es) already exists
+E       
+E       [SQL: INSERT INTO pages_page (url, title, lang, content, description, template_name, created, updated) VALUES (%(url)s, %(title)s, %(lang)s, %(content)s, %(description)s, %(template_name)s, %(created)s, %(updated)s) RETURNING pages_page.id]
+E       [parameters: {'url': '/astures', 'title': 'Astures', 'lang': 'es', 'content': 'Astures', 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'template_name': 'invenio_pages/default.html', 'created': datetime.datetime(2026, 12, 27, 2, 5, 29, 174064, tzinfo=datetime.timezone.utc), 'updated': datetime.datetime(2026, 12, 27, 2, 5, 29, 174068, tzinfo=datetime.timezone.utc)}]
+E       (Background on this error at: https://sqlalche.me/e/20/gkpj)
+venv/lib/python3.14/site-packages/sqlalchemy/engine/default.py:964: IntegrityError
+During handling of the above exception, another exception occurred:
+module_scoped_pages_fixture = None, client = <FlaskClient <Flask 'invenio'>>
+superuser = <pytest_invenio.user.UserFixtureBase object at 0x7fc667bb6a50>
+    def test_create(module_scoped_pages_fixture, client, superuser):
+        data = {
+            "url": "/astures",
+            "title": "Astures",
+            "content": "Astures",
+            "lang": "es",
+            "description": "Los astures (astures en latín) fueron un grupo de pueblos celtas...",
+            "template_name": "invenio_pages/default.html",
+        }
+        superuser.login(client)
+        page = client.post("/pages", json=data)
+        assert page.json["title"] == "Astures"
+        assert page.status_code == 201
+        id = page.json["id"]
+        assert client.get(f"/pages/{id}").json["title"] == "Astures"
+        with pytest.raises(PageNotCreatedError):
+>           client.post("/pages", json=data)
+tests/resources/test_resources.py:108: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/resources.py:61: in view
+    return view_meth()
+           ^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/content_negotiation.py:112: in inner_content_negotiation
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:86: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/responses.py:35: in inner
+    res = f(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^
+invenio_pages/resources/resource.py:45: in create
+    page = self.service.create(
+venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/services/service.py:30: in create
+    page = self.record_cls.create(data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/models.py:66: in create
+    raise PageNotCreatedError(data["url"])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/errors.py:29: in __init__
+    _(
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6661626d0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc6678e5590>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________________________ test_delete __________________________________
+cls = <class 'invenio_pages.records.models.PageModel'>, id = 7
+    @classmethod
+    def get(cls, id):
+        """Get a page by ID
+        :param id: The page ID
+        :returns: A :class:`invenio_pages.records.models.PageModel` instance
+        """
+        try:
+>           return cls.query.filter_by(id=id).one()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/models.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/sqlalchemy/orm/query.py:2815: in one
+    return self._iter().one()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/engine/result.py:1867: in one
+    return self._only_one_row(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <sqlalchemy.engine.result.ScalarResult object at 0x7fc667935910>
+raise_for_second_row = True, raise_for_none = True, scalar = False
+    def _only_one_row(
+        self,
+        raise_for_second_row: bool,
+        raise_for_none: bool,
+        scalar: bool,
+    ) -> Optional[_R]:
+        onerow = self._fetchone_impl
+        row: Optional[_InterimRowType[Any]] = onerow(hard_close=True)
+        if row is None:
+            if raise_for_none:
+>               raise exc.NoResultFound(
+                    "No row was found when one was required"
+                )
+E               sqlalchemy.exc.NoResultFound: No row was found when one was required
+venv/lib/python3.14/site-packages/sqlalchemy/engine/result.py:799: NoResultFound
+During handling of the above exception, another exception occurred:
+module_scoped_pages_fixture = None, client = <FlaskClient <Flask 'invenio'>>
+superuser = <pytest_invenio.user.UserFixtureBase object at 0x7fc6674b6e90>
+    def test_delete(module_scoped_pages_fixture, client, superuser):
+        data = {
+            "url": "/cantabros",
+            "title": "Cantabros",
+            "content": "Cantabros",
+            "lang": "es",
+            "description": "El término cántabros...",
+            "template_name": "invenio_pages/default.html",
+        }
+        superuser.login(client)
+        page = client.post("/pages", json=data)
+        id = page.json["id"]
+        assert client.get(f"/pages/{id}").json["title"] == "Cantabros"
+        client.delete(f"/pages/{id}")
+        with pytest.raises(PageNotFoundError):
+>           client.get(f"/pages/{id}").json["title"] == "Cantabros"
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/resources/test_resources.py:128: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/resources.py:61: in view
+    return view_meth()
+           ^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/content_negotiation.py:112: in inner_content_negotiation
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/parsers/decorators.py:47: in inner
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_resources/responses.py:35: in inner
+    res = f(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^
+invenio_pages/resources/resource.py:55: in read
+    item = self.service.read(
+invenio_pages/services/service.py:47: in read
+    page = self.record_cls.get(id)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/models.py:90: in get
+    raise PageNotFoundError(id)
+          ^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/errors.py:15: in __init__
+    _(
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc667a073d0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc6678e5590>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________________________ test_create __________________________________
+self = <sqlalchemy.engine.base.Connection object at 0x7fc66772f4d0>
+dialect = <sqlalchemy.dialects.postgresql.psycopg2.PGDialect_psycopg2 object at 0x7fc66788ac10>
+context = <sqlalchemy.dialects.postgresql.psycopg2.PGExecutionContext_psycopg2 object at 0x7fc6679edd50>
+statement = <sqlalchemy.dialects.postgresql.base.PGCompiler object at 0x7fc667adfc50>
+parameters = [{'content': 'Astures', 'created': datetime.datetime(2026, 12, 27, 2, 5, 31, 491130, tzinfo=datetime.timezone.utc), 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'lang': 'es', ...}]
+    def _exec_single_context(
+        self,
+        dialect: Dialect,
+        context: ExecutionContext,
+        statement: Union[str, Compiled],
+        parameters: Optional[_AnyMultiExecuteParams],
+    ) -> CursorResult[Any]:
+        """continue the _execute_context() method for a single DBAPI
+        cursor.execute() or cursor.executemany() call
+        """
+        if dialect.bind_typing is BindTyping.SETINPUTSIZES:
+            generic_setinputsizes = context._prepare_set_input_sizes()
+            if generic_setinputsizes:
+                try:
+                    dialect.do_set_input_sizes(
+                        context.cursor, generic_setinputsizes, context
+                    )
+                except BaseException as e:
+                    self._handle_dbapi_exception(
+                        e, str(statement), parameters, None, context
+                    )
+        cursor, str_statement, parameters = (
+            context.cursor,
+            context.statement,
+            context.parameters,
+        )
+        effective_parameters: Optional[_AnyExecuteParams]
+        if not context.executemany:
+            effective_parameters = parameters[0]
+        else:
+            effective_parameters = parameters
+        if self._has_events or self.engine._has_events:
+            for fn in self.dispatch.before_cursor_execute:
+                str_statement, effective_parameters = fn(
+                    self,
+                    cursor,
+                    str_statement,
+                    effective_parameters,
+                    context,
+                    context.executemany,
+                )
+        if self._echo:
+            self._log_info(str_statement)
+            stats = context._get_cache_stats()
+            self._log_parameters(
+                effective_parameters, stats, ismulti=context.executemany
+            )
+        evt_handled: bool = False
+        try:
+            if context.execute_style is ExecuteStyle.EXECUTEMANY:
+                effective_parameters = cast(
+                    "_CoreMultiExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_executemany:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_executemany(
+                        cursor,
+                        str_statement,
+                        effective_parameters,
+                        context,
+                    )
+            elif not effective_parameters and context.no_parameters:
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute_no_params:
+                        if fn(cursor, str_statement, context):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_execute_no_params(
+                        cursor, str_statement, context
+                    )
+            else:
+                effective_parameters = cast(
+                    "_CoreSingleExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+>                   self.dialect.do_execute(
+                        cursor, str_statement, effective_parameters, context
+                    )
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:2000: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <sqlalchemy.dialects.postgresql.psycopg2.PGDialect_psycopg2 object at 0x7fc66788ac10>
+cursor = <cursor object at 0x7fc667cd6200; closed: -1>
+statement = 'INSERT INTO pages_page (url, title, lang, content, description, template_name, created, updated) VALUES (%(url)s, %(title)s, %(lang)s, %(content)s, %(description)s, %(template_name)s, %(created)s, %(updated)s) RETURNING pages_page.id'
+parameters = {'content': 'Astures', 'created': datetime.datetime(2026, 12, 27, 2, 5, 31, 491130, tzinfo=datetime.timezone.utc), 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'lang': 'es', ...}
+context = <sqlalchemy.dialects.postgresql.psycopg2.PGExecutionContext_psycopg2 object at 0x7fc6679edd50>
+    def do_execute(self, cursor, statement, parameters, context=None):
+>       cursor.execute(statement, parameters)
+E       psycopg2.errors.UniqueViolation: duplicate key value violates unique constraint "uq_pages_page_url_lang"
+E       DETAIL:  Key (url, lang)=(/astures, es) already exists
+venv/lib/python3.14/site-packages/sqlalchemy/engine/default.py:964: UniqueViolation
+The above exception was the direct cause of the following exception:
+cls = <class 'invenio_pages.records.models.PageModel'>
+data = {'content': 'Astures', 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'lang': 'es', 'template_name': 'invenio_pages/default.html', ...}
+    @classmethod
+    def create(cls, data):
+        """Create a new page."""
+        try:
+>           with db.session.begin_nested():
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/models.py:53: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/sqlalchemy/engine/util.py:147: in __exit__
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py:122: in __exit__
+    raise exc_value.with_traceback(exc_tb)
+venv/lib/python3.14/site-packages/sqlalchemy/engine/util.py:145: in __exit__
+    self.commit()
+venv/lib/python3.14/site-packages/sqlalchemy/orm/state_changes.py:137: in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:1316: in commit
+    self._prepare_impl()
+venv/lib/python3.14/site-packages/sqlalchemy/orm/state_changes.py:137: in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:1290: in _prepare_impl
+    self.session.flush()
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:4360: in flush
+    self._flush(objects)
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:4495: in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/util/langhelpers.py:122: in __exit__
+    raise exc_value.with_traceback(exc_tb)
+venv/lib/python3.14/site-packages/sqlalchemy/orm/session.py:4456: in _flush
+    flush_context.execute()
+venv/lib/python3.14/site-packages/sqlalchemy/orm/unitofwork.py:465: in execute
+    rec.execute(self)
+venv/lib/python3.14/site-packages/sqlalchemy/orm/unitofwork.py:641: in execute
+    util.preloaded.orm_persistence.save_obj(
+venv/lib/python3.14/site-packages/sqlalchemy/orm/persistence.py:94: in save_obj
+    _emit_insert_statements(
+venv/lib/python3.14/site-packages/sqlalchemy/orm/persistence.py:1234: in _emit_insert_statements
+    result = connection.execute(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:1464: in execute
+    return meth(
+venv/lib/python3.14/site-packages/sqlalchemy/sql/elements.py:526: in _execute_on_connection
+    return connection._execute_clauseelement(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:1686: in _execute_clauseelement
+    ret = self._execute_context(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:1891: in _execute_context
+    return self._exec_single_context(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:2019: in _exec_single_context
+    self._handle_dbapi_exception(
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:2381: in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+venv/lib/python3.14/site-packages/sqlalchemy/engine/base.py:2000: in _exec_single_context
+    self.dialect.do_execute(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <sqlalchemy.dialects.postgresql.psycopg2.PGDialect_psycopg2 object at 0x7fc66788ac10>
+cursor = <cursor object at 0x7fc667cd6200; closed: -1>
+statement = 'INSERT INTO pages_page (url, title, lang, content, description, template_name, created, updated) VALUES (%(url)s, %(title)s, %(lang)s, %(content)s, %(description)s, %(template_name)s, %(created)s, %(updated)s) RETURNING pages_page.id'
+parameters = {'content': 'Astures', 'created': datetime.datetime(2026, 12, 27, 2, 5, 31, 491130, tzinfo=datetime.timezone.utc), 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'lang': 'es', ...}
+context = <sqlalchemy.dialects.postgresql.psycopg2.PGExecutionContext_psycopg2 object at 0x7fc6679edd50>
+    def do_execute(self, cursor, statement, parameters, context=None):
+>       cursor.execute(statement, parameters)
+E       sqlalchemy.exc.IntegrityError: (psycopg2.errors.UniqueViolation) duplicate key value violates unique constraint "uq_pages_page_url_lang"
+E       DETAIL:  Key (url, lang)=(/astures, es) already exists
+E       
+E       [SQL: INSERT INTO pages_page (url, title, lang, content, description, template_name, created, updated) VALUES (%(url)s, %(title)s, %(lang)s, %(content)s, %(description)s, %(template_name)s, %(created)s, %(updated)s) RETURNING pages_page.id]
+E       [parameters: {'url': '/astures', 'title': 'Astures', 'lang': 'es', 'content': 'Astures', 'description': 'Los astures (astures en latín) fueron un grupo de pueblos celtas...', 'template_name': 'invenio_pages/default.html', 'created': datetime.datetime(2026, 12, 27, 2, 5, 31, 491130, tzinfo=datetime.timezone.utc), 'updated': datetime.datetime(2026, 12, 27, 2, 5, 31, 491134, tzinfo=datetime.timezone.utc)}]
+E       (Background on this error at: https://sqlalche.me/e/20/gkpj)
+venv/lib/python3.14/site-packages/sqlalchemy/engine/default.py:964: IntegrityError
+During handling of the above exception, another exception occurred:
+module_scoped_pages_fixture = None
+superuser_identity = <Identity id="4" auth_type="None" provides={Need(method='id', value=4), Need(method='role', value='superuser-access'), Need(method='system_role', value='authenticated_user'), Need(method='system_role', value='any_user')}>
+    def test_create(module_scoped_pages_fixture, superuser_identity):
+        data = {
+            "url": "/astures",
+            "title": "Astures",
+            "content": "Astures",
+            "lang": "es",
+            "description": "Los astures (astures en latín) fueron un grupo de pueblos celtas...",
+            "template_name": "invenio_pages/default.html",
+        }
+        page = current_pages_service.create(superuser_identity, data)
+        assert page["title"] == "Astures"
+        id = page["id"]
+        assert current_pages_service.read(superuser_identity, id)["title"] == "Astures"
+        with pytest.raises(PageNotCreatedError):
+>           current_pages_service.create(superuser_identity, data)
+tests/services/test_services.py:112: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/invenio_db/uow.py:247: in inner
+    res = f(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/services/service.py:30: in create
+    page = self.record_cls.create(data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/models.py:66: in create
+    raise PageNotCreatedError(data["url"])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/errors.py:29: in __init__
+    _(
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc667b183d0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc667b8bed0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_________________________________ test_delete __________________________________
+cls = <class 'invenio_pages.records.models.PageModel'>, id = '7'
+    @classmethod
+    def get(cls, id):
+        """Get a page by ID
+        :param id: The page ID
+        :returns: A :class:`invenio_pages.records.models.PageModel` instance
+        """
+        try:
+>           return cls.query.filter_by(id=id).one()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/models.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/sqlalchemy/orm/query.py:2815: in one
+    return self._iter().one()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/sqlalchemy/engine/result.py:1867: in one
+    return self._only_one_row(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <sqlalchemy.engine.result.ScalarResult object at 0x7fc667a1c5d0>
+raise_for_second_row = True, raise_for_none = True, scalar = False
+    def _only_one_row(
+        self,
+        raise_for_second_row: bool,
+        raise_for_none: bool,
+        scalar: bool,
+    ) -> Optional[_R]:
+        onerow = self._fetchone_impl
+        row: Optional[_InterimRowType[Any]] = onerow(hard_close=True)
+        if row is None:
+            if raise_for_none:
+>               raise exc.NoResultFound(
+                    "No row was found when one was required"
+                )
+E               sqlalchemy.exc.NoResultFound: No row was found when one was required
+venv/lib/python3.14/site-packages/sqlalchemy/engine/result.py:799: NoResultFound
+During handling of the above exception, another exception occurred:
+module_scoped_pages_fixture = None
+superuser_identity = <Identity id="5" auth_type="None" provides={Need(method='id', value=5), Need(method='role', value='superuser-access'), Need(method='system_role', value='authenticated_user'), Need(method='system_role', value='any_user')}>
+    def test_delete(module_scoped_pages_fixture, superuser_identity):
+        data = {
+            "url": "/cantabros",
+            "title": "Cantabros",
+            "content": "Cantabros",
+            "description": "El término cántabros...",
+            "template_name": "invenio_pages/default.html",
+        }
+        page = current_pages_service.create(superuser_identity, data)
+        id = page["id"]
+        assert current_pages_service.read(superuser_identity, id)["title"] == "Cantabros"
+        current_pages_service.delete(superuser_identity, page["id"])
+        with pytest.raises(PageNotFoundError):
+>           current_pages_service.read(superuser_identity, id)
+tests/services/test_services.py:128: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+invenio_pages/services/service.py:47: in read
+    page = self.record_cls.get(id)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/models.py:90: in get
+    raise PageNotFoundError(id)
+          ^^^^^^^^^^^^^^^^^^^^^
+invenio_pages/records/errors.py:15: in __init__
+    _(
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7fc6661ab890>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7fc667b8bed0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+=============================== warnings summary ===============================
+tests/records/test_records.py::test_page_repr
+tests/resources/test_resources.py::test_page_content
+tests/services/test_services.py::test_page_read
+    self.init_app(app)
+tests/resources/test_resources.py::test_create
+tests/services/test_services.py::test_create
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pages/original/invenio_pages/records/models.py:53: SAWarning: nested transaction already deassociated from connection
+    with db.session.begin_nested():
+tests/resources/test_resources.py::test_create
+tests/services/test_services.py::test_create
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-pages/original/.venv/lib/python3.14/site-packages/invenio_db/uow.py:200: SAWarning: nested transaction already deassociated from connection
+    self.session.rollback()
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/invenio-pages/original_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.11-final-0 _______________
+Name                                                                    Stmts   Miss  Cover   Missing
+invenio_pages/__init__.py                                                   4      0   100%
+invenio_pages/administration/__init__.py                                    0      0   100%
+invenio_pages/administration/views/__init__.py                              0      0   100%
+invenio_pages/administration/views/pages.py                                40      0   100%
+invenio_pages/alembic/08a5708005b7_change_datetime_types.py                13      0   100%
+invenio_pages/alembic/9fae3c5404d9_remove_has_custom_view_to_pages.py      12      0   100%
+invenio_pages/alembic/98e0a418340d_create_invenio_pages_branch.py          10      0   100%
+invenio_pages/alembic/145402e8523a_create_pages_table.py                   28      0   100%
+invenio_pages/alembic/1737449793_add_language_and_new_uq.py                16      0   100%
+invenio_pages/alembic/__init__.py                                           0      0   100%
+invenio_pages/alembic/b0f93ca4a147_add_has_custom_view_to_pages.py         14      0   100%
+invenio_pages/config.py                                                    17      0   100%
+invenio_pages/ext.py                                                       53      7    87%   54-62, 71
+invenio_pages/proxies.py                                                    6      0   100%
+invenio_pages/records/__init__.py                                           2      0   100%
+invenio_pages/records/errors.py                                             7      0   100%
+invenio_pages/records/models.py                                            81      3    96%   77-78, 139
+invenio_pages/resources/__init__.py                                         3      0   100%
+invenio_pages/resources/config.py                                          11      0   100%
+invenio_pages/resources/resource.py                                        38      0   100%
+invenio_pages/services/__init__.py                                          4      0   100%
+invenio_pages/services/config.py                                           22      0   100%
+invenio_pages/services/permissions.py                                       9      0   100%
+invenio_pages/services/results.py                                          38      0   100%
+invenio_pages/services/schemas.py                                          21      0   100%
+invenio_pages/services/service.py                                          67      2    97%   114, 128
+invenio_pages/views.py                                                     37     20    46%   29, 34-48, 53-60, 76-83, 100-110
+TOTAL                                                                     553     32    94%
+=========================== short test summary info ============================
+FAILED tests/records/test_records.py::test_read - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/records/test_records.py::test_create - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/records/test_records.py::test_delete - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/resources/test_resources.py::test_create - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/resources/test_resources.py::test_delete - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/services/test_services.py::test_create - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/services/test_services.py::test_delete - AttributeError: 'MultidirDomain' object has no attribute 'split'
+============ 7 failed, 122 passed, 6 skipped, 7 warnings in 15.49s =============
+ Container docker_services_cli-opensearch-1 Stopping 
+ Container docker_services_cli-postgresql-1 Stopping 
+ Container docker_services_cli-redis-1 Stopping 
+ Container docker_services_cli-redis-1 Stopped 
+ Container docker_services_cli-redis-1 Removing 
+ Container docker_services_cli-postgresql-1 Stopped 
+ Container docker_services_cli-postgresql-1 Removing 
+ Container docker_services_cli-redis-1 Removed 
+ Container docker_services_cli-postgresql-1 Removed 
+ Container docker_services_cli-opensearch-1 Stopped 
+ Container docker_services_cli-opensearch-1 Removing 
+ Container docker_services_cli-opensearch-1 Removed 
+ Network docker_services_cli_default Removing 
+ Network docker_services_cli_default Removed 

@@ -1,0 +1,207 @@
+[tool.oarepo-cli].oarepo.version = 14 is deprecated and ignored. OARepo versions are now extracted from [project].dependencies and [project].optional-dependencies. Remove this config key.
+[tool.oarepo-cli].oarepo.version = 14 is deprecated and ignored. OARepo versions are now extracted from [project].dependencies and [project].optional-dependencies. Remove this config key.
+[tool.oarepo-cli].oarepo.version = 14 is deprecated and ignored. OARepo versions are now extracted from [project].dependencies and [project].optional-dependencies. Remove this config key.
+🚀 Starting services...
+  ✓ Services started
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py,line=1218::The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py,line=72::subject_nested is deprecated. Use subject_combined instead.
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py,line=1218::The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-ui/original
+configfile: pyproject.toml
+testpaths: tests
+plugins: github-actions-annotate-failures-0.4.3, platformdirs-4.14.10, Faker-40.69.0, invenio-4.1.1, isort-4.0.0, pydocstyle-2.4.0, cov-7.1.0, flask-1.3.0, pycodestyle-2.5.0
+collected 83 items
+
+tests/test_append_query_params.py .....                                  [  6%]
+tests/test_component_paths.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/oarepo_ui/ext.py,line=70::JinjaX default loader should be an instance of FileSystemLoader but is <class 'invenio_app.helpers.ThemeJinjaLoader'>. Expect problems.
+                                          [  7%]
+tests/test_deposit_create.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-ui/original/oarepo_ui/ext.py,line=70::JinjaX default loader should be an instance of FileSystemLoader but is <class 'invenio_app.helpers.ThemeJinjaLoader'>. Expect problems.
+.::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+                                     [ 15%]
+tests/test_deposit_edit.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py,line=52::The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py,line=55::Relying on context is deprecated, please look for different solutions!
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/schema.py,line=57::The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/schema.py,line=116::using object_key in context is deprecated, use class object_key instead.
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py,line=631::The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+::warning file=workdir/tests/oarepo-ui/original/oarepo_ui/ext.py,line=70::JinjaX default loader should be an instance of FileSystemLoader but is <class 'invenio_app.helpers.ThemeJinjaLoader'>. Expect problems.
+                                             [ 16%]
+tests/test_dump_empty.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+.                                              [ 19%]
+tests/test_export_error.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+                                           [ 22%]
+tests/test_export_json.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+                                              [ 24%]
+tests/test_export_sidebar.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+......                                     [ 32%]
+tests/test_export_undefined.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_security/utils.py,line=77::Remember me support has been removed.
+.                                        [ 34%]
+tests/test_fielddata.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+..........................                      [ 67%]
+tests/test_files_locked.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+..                                           [ 71%]
+tests/test_frontpage.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+                                                [ 72%]
+tests/test_jinjax_render.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/oarepo_ui/ext.py,line=70::JinjaX default loader should be an instance of FileSystemLoader but is <class 'invenio_app.helpers.ThemeJinjaLoader'>. Expect problems.
+                                            [ 73%]
+tests/test_multiple_http_methods.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+                                    [ 74%]
+tests/test_record_detail.py s                                            [ 75%]
+tests/test_record_preview.py s                                           [ 77%]
+tests/test_ui_resource_config.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+....::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py,line=52::The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py,line=55::Relying on context is deprecated, please look for different solutions!
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/schema.py,line=57::The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py,line=52::The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py,line=55::Relying on context is deprecated, please look for different solutions!
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/schema.py,line=57::The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py,line=52::The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py,line=55::Relying on context is deprecated, please look for different solutions!
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/schema.py,line=57::The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+........                           [ 92%]
+tests/test_ui_webpack.py .::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py,line=24::CSRF validation will be enabled by default in the version 1.3.x
+::warning file=workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py,line=183::Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+.....                                          [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218: RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+    super().__init__(**kwargs)
+
+.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72: DeprecationWarning: subject_nested is deprecated. Use subject_combined instead.
+    warn(
+
+tests/test_component_paths.py: 2 warnings
+tests/test_deposit_create.py: 2 warnings
+tests/test_deposit_edit.py: 2 warnings
+tests/test_dump_empty.py: 2 warnings
+tests/test_export_error.py: 2 warnings
+tests/test_export_json.py: 2 warnings
+tests/test_export_sidebar.py: 2 warnings
+tests/test_export_undefined.py: 2 warnings
+tests/test_fielddata.py: 2 warnings
+tests/test_files_locked.py: 2 warnings
+tests/test_frontpage.py: 2 warnings
+tests/test_jinjax_render.py: 2 warnings
+tests/test_multiple_http_methods.py: 2 warnings
+tests/test_ui_resource_config.py: 2 warnings
+tests/test_ui_webpack.py: 2 warnings
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_oaiserver/ext.py:183: UserWarning: Please specify the OAISERVER_ID_PREFIX configuration.default value is: oai:runnervm5g69j:
+    warnings.warn(
+
+tests/test_component_paths.py: 1 warning
+tests/test_deposit_create.py: 1 warning
+tests/test_deposit_edit.py: 1 warning
+tests/test_dump_empty.py: 1 warning
+tests/test_export_error.py: 1 warning
+tests/test_export_json.py: 1 warning
+tests/test_export_sidebar.py: 1 warning
+tests/test_export_undefined.py: 1 warning
+tests/test_fielddata.py: 1 warning
+tests/test_files_locked.py: 1 warning
+tests/test_frontpage.py: 1 warning
+tests/test_jinjax_render.py: 1 warning
+tests/test_multiple_http_methods.py: 1 warning
+tests/test_ui_resource_config.py: 1 warning
+tests/test_ui_webpack.py: 1 warning
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/invenio_rest/ext.py:24: FutureWarning: CSRF validation will be enabled by default in the version 1.3.x
+    self.init_app(app)
+
+tests/test_component_paths.py::test_component_paths
+tests/test_deposit_create.py::test_deposit_create
+tests/test_deposit_edit.py::test_deposit_edit
+tests/test_jinjax_render.py::test_jinjax_render
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-ui/original/oarepo_ui/ext.py:70: UserWarning: JinjaX default loader should be an instance of FileSystemLoader but is <class 'invenio_app.helpers.ThemeJinjaLoader'>. Expect problems.
+    self._catalog_config(self._catalog, self.app.jinja_env)
+
+tests/test_deposit_create.py: 7 warnings
+tests/test_deposit_edit.py: 1 warning
+tests/test_export_error.py: 3 warnings
+tests/test_export_json.py: 1 warning
+tests/test_export_undefined.py: 1 warning
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_security/utils.py:77: DeprecationWarning: Remember me support has been removed.
+    warnings.warn("Remember me support has been removed.", DeprecationWarning)
+
+tests/test_deposit_edit.py::test_deposit_edit
+tests/test_ui_resource_config.py::test_ui_serializer
+tests/test_ui_resource_config.py::test_ui_serializer
+tests/test_ui_resource_config.py::test_ui_serializer
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py:52: RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+    self.object_schema = object_schema_cls(
+
+tests/test_deposit_edit.py::test_deposit_edit
+tests/test_ui_resource_config.py::test_ui_serializer
+tests/test_ui_resource_config.py::test_ui_serializer
+tests/test_ui_resource_config.py::test_ui_serializer
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py:55: DeprecationWarning: Relying on context is deprecated, please look for different solutions!
+    warn(
+
+tests/test_deposit_edit.py::test_deposit_edit
+tests/test_ui_resource_config.py::test_ui_serializer
+tests/test_ui_resource_config.py::test_ui_serializer
+tests/test_ui_resource_config.py::test_ui_serializer
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/schema.py:57: RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+    super().__init__(**kwargs)
+
+tests/test_deposit_edit.py::test_deposit_edit
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/schema.py:116: DeprecationWarning: using object_key in context is deprecated, use class object_key instead.
+    warn(
+
+tests/test_deposit_edit.py::test_deposit_edit
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/oarepo-ui/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:631: RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead.
+    self._schema = schema_class(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/oarepo-ui/original_junit.xml -
+============ 81 passed, 2 skipped, 79 warnings in 85.55s (0:01:25) =============
+🛑 Stopping services...
+  ✓ Services stopped
+✨ ✓ All tests passed!

@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "4faf35a",
+    "message": "chore: lint"
+  },
+  {
+    "hash": "af15a72",
+    "message": "fix: remove pytest from production package"
+  },
+  {
+    "hash": "83dfadc",
+    "message": "Major version bump due to major bump in packages: pytest-oarepo, oarepo-runtime, oarepo-model, oarepo-ui, oarepo-rdm, oarepo-workflows"
+  },
+  {
+    "hash": "2d77c40",
+    "message": "[skip ci] Bump version to v10.2.1"
+  },
+  {
+    "hash": "e064522",
+    "message": "cached property on action topic"
+  },
+  {
+    "hash": "09a7148",
+    "message": "lazy resolving of topic to prevent crash when the topic is deleted"
+  },
+  {
+    "hash": "588ff2f",
+    "message": "[skip ci] Bump version to v10.2.0"
+  },
+  {
+    "hash": "6a2fe1f",
+    "message": "fixed config"
+  },
+  {
+    "hash": "12fbff7",
+    "message": "default request receiver moved from communities"
+  },
+  {
+    "hash": "798100f",
+    "message": "[skip ci] Bump version to v10.1.0"
+  },
+  {
+    "hash": "0690048",
+    "message": "format"
+  },
+  {
+    "hash": "529512b",
+    "message": "record as action topic type default"
+  },
+  {
+    "hash": "adc429e",
+    "message": "format"
+  },
+  {
+    "hash": "bf47a14",
+    "message": "ty error names change"
+  },
+  {
+    "hash": "5c43d6b",
+    "message": "actions refactor"
+  },
+  {
+    "hash": "98c07c5",
+    "message": "version bump"
+  },
+  {
+    "hash": "803c6c4",
+    "message": "removed AutoRequest dependency, invalid-mutable-override from new ty addressed"
+  },
+  {
+    "hash": "363afa3",
+    "message": "Resolve the default receiver from the converted topic"
+  },
+  {
+    "hash": "f5248d6",
+    "message": "Don't rely on the first page of search results in publish checks"
+  },
+  {
+    "hash": "8a8a5ab",
+    "message": "Detect publish topic type from the latest published version index"
+  },
+  {
+    "hash": "a364937",
+    "message": "Register the publish-specific cancel action on publish request types"
+  },
+  {
+    "hash": "16d3289",
+    "message": "Select publish request types by topic type; convert only for changed metadata"
+  },
+  {
+    "hash": "2ab8662",
+    "message": "Cancel group membership requests with the OARepo cancel action"
+  },
+  {
+    "hash": "3e16ec1",
+    "message": "Allow one open group membership request per requester"
+  },
+  {
+    "hash": "3b62726",
+    "message": "Name the request topic \"topic\" in receiver resolution and errors"
+  },
+  {
+    "hash": "20eed42",
+    "message": "Make request types generic over their topic type"
+  },
+  {
+    "hash": "2966afd",
+    "message": "Match request creator and receiver by reference in stateful strings"
+  },
+  {
+    "hash": "f10a89d",
+    "message": "Pass data, receiver and creator to the create permission check"
+  },
+  {
+    "hash": "0910246",
+    "message": "Run topic writes inside the request action's unit of work"
+  },
+  {
+    "hash": "81018f4",
+    "message": "Serialize request types through the service schema"
+  },
+  {
+    "hash": "028021d",
+    "message": "Drop the EventType registry workaround"
+  },
+  {
+    "hash": "a29cd97",
+    "message": "Simplify OARepoRequestsResourceConfig"
+  },
+  {
+    "hash": "ce59034",
+    "message": "Clean up lint and typing annotations"
+  },
+  {
+    "hash": "1166c0c",
+    "message": "Bump oarepo-model, oarepo-workflows and oarepo-rdm"
+  },
+  {
+    "hash": "9bc4607",
+    "message": "Switch run.sh to oarepo-cli and drop setup.py and .coveragerc"
+  },
+  {
+    "hash": "edbd200",
+    "message": "Switch license headers to SPDX format"
+  },
+  {
+    "hash": "5267874",
+    "message": "[skip ci] Bump version to v9.5.3"
+  },
+  {
+    "hash": "fb92cc4",
+    "message": "\"Va\u0161e \u017e\u00e1dost o p\u0159\u00edstup byla zru\u0161ena u\u017eivatelem {cancel_name}\""
+  },
+  {
+    "hash": "38a3f74",
+    "message": "'komentoval(a)' instead of 'komentoval(a) \u017e\u00e1dost' in translations"
+  },
+  {
+    "hash": "2ed4c30",
+    "message": "'komentoval(a)' instead of 'komentoval(a) \u017e\u00e1dost' in translations"
+  },
+  {
+    "hash": "f042d02",
+    "message": "translations compiled"
+  },
+  {
+    "hash": "6b66561",
+    "message": "refresh notification translation catalogs"
+  },
+  {
+    "hash": "d130bcd",
+    "message": "test and translations fix"
+  },
+  {
+    "hash": "6c3717e",
+    "message": "deleted topic title from comment notification"
+  },
+  {
+    "hash": "90d44c1",
+    "message": "removed '@' before username from invenio templates"
+  },
+  {
+    "hash": "cf27545",
+    "message": "prefering email before username and showing it only if email_visibility is public"
+  },
+  {
+    "hash": "9473b02",
+    "message": "added user-access-request.cancel.jinja template"
+  },
+  {
+    "hash": "a150d31",
+    "message": "added global jinja function for processing request user name on notifications"
+  },
+  {
+    "hash": "b4bf17b",
+    "message": "community templates moved to oarepo-communities"
+  },
+  {
+    "hash": "f19a920",
+    "message": "[skip ci] Bump version to v9.5.2"
+  }
+]

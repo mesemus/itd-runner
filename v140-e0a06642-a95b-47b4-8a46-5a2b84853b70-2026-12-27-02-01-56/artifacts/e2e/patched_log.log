@@ -1,0 +1,196 @@
+◇ injected env (0) from .env.dev
+[ENV] Loaded from .env: {
+  env: 'dev',
+  baseURL: 'https://127.0.0.1:5000',
+  e2eRootPath: '/home/runner/work/itd-runner/itd-runner/workdir/e2e/repo/e2e'
+}
+
+Running 110 tests using 2 workers
+
+◇ injected env (0) from .env.dev
+[ENV] Loaded from .env: {
+  env: 'dev',
+  baseURL: 'https://127.0.0.1:5000',
+  e2eRootPath: '/home/runner/work/itd-runner/itd-runner/workdir/e2e/repo/e2e'
+}
+◇ injected env (0) from .env.dev
+[ENV] Loaded from .env: {
+  env: 'dev',
+  baseURL: 'https://127.0.0.1:5000',
+  e2eRootPath: '/home/runner/work/itd-runner/itd-runner/workdir/e2e/repo/e2e'
+}
+  ✓    1 [setup] › ../../invenio-e2e/src/tests/api/apiSetup.ts:38:3 › Log in the test users @readonly (866ms)
+  ✓    2 [setup] › ../../invenio-e2e/src/tests/api/apiSetup.ts:90:3 › Check the app_data fixtures @readonly (8.8s)
+◇ injected env (0) from .env.dev
+[ENV] Loaded from .env: {
+  env: 'dev',
+  baseURL: 'https://127.0.0.1:5000',
+  e2eRootPath: '/home/runner/work/itd-runner/itd-runner/workdir/e2e/repo/e2e'
+}
+◇ injected env (0) from .env.dev
+[ENV] Loaded from .env: {
+  env: 'dev',
+  baseURL: 'https://127.0.0.1:5000',
+  e2eRootPath: '/home/runner/work/itd-runner/itd-runner/workdir/e2e/repo/e2e'
+}
+  ✓    4 [chromium] › ../../invenio-e2e/src/tests/e2e/homepage.ts:15:5 › Homepage Tests › Should display the homepage logo @readonly (1.4s)
+  ✓    3 [chromium] › ../../invenio-e2e/src/tests/e2e/homepage.ts:19:5 › Homepage Tests › Should navigate to search page from homepage @readonly (1.8s)
+[a11y] https://127.0.0.1:5000/login/: link-in-text-block (serious): Links must be distinguishable without relying on color; a[href$="signup/"]
+[a11y] https://127.0.0.1:5000/: color-contrast (serious): Elements must meet minimum color contrast ratio thresholds; code, .item:nth-child(1) > .content > .labels-actions.extra > .theme-primary.primary.horizontal, .item:nth-child(1) > .content > .labels-actions.extra > .neutral.horizontal[href="/?q=&f=resource_type%3Adataset"], .embargoed, .item:nth-child(2) > .content > .labels-actions.extra > .theme-primary.primary.horizontal, .item:nth-child(2) > .content > .labels-actions.extra > .neutral.horizontal[href="/?q=&f=resource_type%3Adataset"], .item:nth-child(2) > .content > .labels-actions.extra > .metadata-only.access-status.horizontal, .item:nth-child(3) > .content > .labels-actions.extra > .theme-primary.primary.horizontal, .item:nth-child(3) > .content > .labels-actions.extra > .neutral.horizontal[href="/?q=&f=resource_type%3Adataset"], .item:nth-child(3) > .content > .labels-actions.extra > .metadata-only.access-status.horizontal, .item:nth-child(4) > .content > .labels-actions.extra > .theme-primary.primary.horizontal, a[href="/?q=&f=resource_type%3Aimage"], .item:nth-child(4) > .content > .labels-actions.extra > .metadata-only.access-status.horizontal
+[a11y] https://127.0.0.1:5000/: label-content-name-mismatch (serious): Elements must have their visible text as part of their accessible name; #user-profile-dropdown-btn
+[a11y] https://127.0.0.1:5000/: link-in-text-block (serious): Links must be distinguishable without relying on color; .card.ui:nth-child(1) > .content > .description > a[target="_blank"], .card.ui:nth-child(2) > .content > .description > a[target="_blank"], .card.ui:nth-child(3) > .content > .description > a[target="_blank"]
+  ✓    6 [chromium] › ../../invenio-e2e/src/tests/e2e/accessibility.ts:17:5 › Accessibility › Login page @readonly (1.4s)
+  ✓    5 [chromium] › ../../invenio-e2e/src/tests/e2e/accessibility.ts:12:5 › Accessibility › Home page @readonly (1.9s)
+[a11y] https://127.0.0.1:5000/communities: label-content-name-mismatch (serious): Elements must have their visible text as part of their accessible name; #user-profile-dropdown-btn
+  ✓    8 [chromium] › ../../invenio-e2e/src/tests/e2e/accessibility.ts:29:5 › Accessibility › Communities page @readonly (1.8s)
+[a11y] https://127.0.0.1:5000/search?q=&l=list&p=1&s=10&sort=newest: aria-required-children (critical): Certain ARIA roles must contain particular children; .selection, .four.right.computer > .compact.inline[aria-label="Results per page"]
+[a11y] https://127.0.0.1:5000/search?q=&l=list&p=1&s=10&sort=newest: color-contrast (serious): Elements must meet minimum color contrast ratio thresholds; .item:nth-child(1) > .content > .labels-actions.extra > .theme-primary.primary.horizontal, .item:nth-child(1) > .content > .labels-actions.extra > .neutral.horizontal.small, .embargoed, .item:nth-child(2) > .content > .labels-actions.extra > .theme-primary.primary.horizontal, .item:nth-child(2) > .content > .labels-actions.extra > .neutral.horizontal.small, .item:nth-child(2) > .content > .labels-actions.extra > .metadata-only.access-status.horizontal, .item:nth-child(3) > .content > .labels-actions.extra > .theme-primary.primary.horizontal, .item:nth-child(3) > .content > .labels-actions.extra > .neutral.horizontal.small, .item:nth-child(3) > .content > .labels-actions.extra > .metadata-only.access-status.horizontal, .item:nth-child(4) > .content > .labels-actions.extra > .theme-primary.primary.horizontal, .item:nth-child(4) > .content > .labels-actions.extra > .neutral.horizontal.small, .item:nth-child(4) > .content > .labels-actions.extra > .metadata-only.access-status.horizontal
+[a11y] https://127.0.0.1:5000/search?q=&l=list&p=1&s=10&sort=newest: label-content-name-mismatch (serious): Elements must have their visible text as part of their accessible name; #user-profile-dropdown-btn
+[a11y] https://127.0.0.1:5000/search?q=&l=list&p=1&s=10&sort=newest: label (critical): Form elements must have labels; .facet-container:nth-child(2) > .card.facet.borderless > .content > .searchkit-daterange-slider-container > input[type="range"][value="50"], .facet-container:nth-child(2) > .card.facet.borderless > .content > .list.ui[role="list"] > .item[role="listitem"]:nth-child(1) > .radio.checkbox.ui > .hidden[value=""][readonly=""], .facet-container:nth-child(2) > .card.facet.borderless > .content > .list.ui[role="list"] > .item[role="listitem"]:nth-child(2) > .radio.checkbox.ui > .hidden[value=""][readonly=""], .facet-container:nth-child(2) > .card.facet.borderless > .content > .list.ui[role="list"] > .item[role="listitem"]:nth-child(3) > .radio.checkbox.ui > .hidden[value=""][readonly=""]
+  ✓    7 [chromium] › ../../invenio-e2e/src/tests/e2e/accessibility.ts:23:5 › Accessibility › Search page @readonly (2.6s)
+[a11y] https://127.0.0.1:5000/communities/e2e-public/records?q=&l=list&p=1&s=10&sort=newest: label-content-name-mismatch (serious): Elements must have their visible text as part of their accessible name; #user-profile-dropdown-btn
+[a11y] https://127.0.0.1:5000/communities/e2e-public/records?q=&l=list&p=1&s=10&sort=newest: link-in-text-block (serious): Links must be distinguishable without relying on color; .large > p:nth-child(2) > a, a[title="Search guide"]
+  ✓    9 [chromium] › ../../invenio-e2e/src/tests/e2e/accessibility.ts:34:5 › Accessibility › Community page @readonly (1.8s)
+[a11y] https://127.0.0.1:5000/records/dt2w1-41x79: aria-required-children (critical): Certain ARIA roles must contain particular children; .citation-dropdown, div[aria-label="Export selection"]
+[a11y] https://127.0.0.1:5000/records/dt2w1-41x79: color-contrast (serious): Elements must meet minimum color contrast ratio thresholds; .neutral, .access-status > span, #recordManagement > .one.record-management.grid > .pb-5.pt-5.column:nth-child(2) > .warning.labeled.left
+[a11y] https://127.0.0.1:5000/records/dt2w1-41x79: label-content-name-mismatch (serious): Elements must have their visible text as part of their accessible name; #user-profile-dropdown-btn, #jump-btn
+  ✓   10 [chromium] › ../../invenio-e2e/src/tests/e2e/accessibility.ts:43:5 › Accessibility › Record page (2.9s)
+[a11y] https://127.0.0.1:5000/uploads/new: aria-prohibited-attr (serious): Elements must only use permitted ARIA attributes; #hugerte-react_18432775021798337310973_ifr #hugerte
+[a11y] https://127.0.0.1:5000/uploads/new: aria-required-parent (critical): Certain ARIA roles must be contained by particular parents; div[aria-label="Relation"] > .default[aria-atomic="true"][aria-live="polite"]
+[a11y] https://127.0.0.1:5000/uploads/new: color-contrast (serious): Elements must meet minimum color contrast ratio thresholds; .item[role="listitem"]:nth-child(1) > .label.ui, .item[role="listitem"]:nth-child(2) > .label.ui, div[name="metadata.subjects"] > .default[role="alert"][aria-atomic="true"], div[name="metadata.languages"] > .default[role="alert"][aria-atomic="true"], div[aria-label="Relation"] > .default[aria-atomic="true"][aria-live="polite"], div[data-testid="option-list-embargo"] > .content > .description, b
+[a11y] https://127.0.0.1:5000/uploads/new: label-content-name-mismatch (serious): Elements must have their visible text as part of their accessible name; #user-profile-dropdown-btn
+[a11y] https://127.0.0.1:5000/uploads/new: label (critical): Form elements must have labels; .item[role="listitem"]:nth-child(1) > .checkbox.ui > .hidden[readonly=""][type="checkbox"], div[name="metadata.resource_type"] > .search[aria-autocomplete="list"][autocomplete="off"], div[name="metadata.dates.0.type"] > .search[aria-autocomplete="list"][autocomplete="off"], div[name="metadata.identifiers.0.scheme"] > .search[aria-autocomplete="list"][autocomplete="off"], div[aria-label="Relation"] > .search[aria-autocomplete="list"][autocomplete="off"], .invenio-select-field.two.required > .selection[aria-label="Scheme"][role="combobox"] > .search[aria-autocomplete="list"][autocomplete="off"], div[labelclassname="small field-label-class"] > .search[aria-autocomplete="list"][autocomplete="off"]
+[a11y] https://127.0.0.1:5000/uploads/new: nested-interactive (serious): Interactive controls must not be nested; span[role="button"]
+  ✓   11 [chromium] › ../../invenio-e2e/src/tests/e2e/accessibility.ts:49:5 › Accessibility › Deposit form (3.2s)
+[a11y] https://127.0.0.1:5000/me/uploads?q=&f=shared_with_me%3Afalse&l=list&p=1&s=10&sort=updated-desc: aria-required-children (critical): Certain ARIA roles must contain particular children; .three > .selection[aria-label="Sort"][role="listbox"], .four.computer.right > .compact.inline[aria-label="Results per page"]
+[a11y] https://127.0.0.1:5000/me/uploads?q=&f=shared_with_me%3Afalse&l=list&p=1&s=10&sort=updated-desc: color-contrast (serious): Elements must meet minimum color contrast ratio thresholds; .deposits-list-item.flex.computer > .content > .labels-actions.extra > .primary.horizontal.small, .deposits-list-item.flex.computer > .content > .labels-actions.extra > .neutral.horizontal.small, .deposits-list-item.flex.computer > .content > .labels-actions.extra > .access-status.metadata-only.horizontal
+[a11y] https://127.0.0.1:5000/me/uploads?q=&f=shared_with_me%3Afalse&l=list&p=1&s=10&sort=updated-desc: label-content-name-mismatch (serious): Elements must have their visible text as part of their accessible name; #user-profile-dropdown-btn
+[a11y] https://127.0.0.1:5000/me/uploads?q=&f=shared_with_me%3Afalse&l=list&p=1&s=10&sort=updated-desc: label (critical): Form elements must have labels; .facet-container:nth-child(2) > .card.facet.borderless > .content > .searchkit-daterange-slider-container > input[type="range"][value="50"], .facet-container:nth-child(2) > .card.facet.borderless > .content > .list.ui[role="list"] > .item[role="listitem"]:nth-child(1) > .radio.checkbox.ui > .hidden[value=""][readonly=""], .facet-container:nth-child(2) > .card.facet.borderless > .content > .list.ui[role="list"] > .item[role="listitem"]:nth-child(2) > .radio.checkbox.ui > .hidden[value=""][readonly=""], .facet-container:nth-child(2) > .card.facet.borderless > .content > .list.ui[role="list"] > .item[role="listitem"]:nth-child(3) > .radio.checkbox.ui > .hidden[value=""][readonly=""]
+  ✓   12 [chromium] › ../../invenio-e2e/src/tests/e2e/accessibility.ts:55:7 › Accessibility › Dashboard - uploads @readonly (2.2s)
+[a11y] https://127.0.0.1:5000/me/communities?q=&l=list&p=1&s=10&sort=newest: label-content-name-mismatch (serious): Elements must have their visible text as part of their accessible name; #user-profile-dropdown-btn
+  ✓   13 [chromium] › ../../invenio-e2e/src/tests/e2e/accessibility.ts:55:7 › Accessibility › Dashboard - communities @readonly (1.6s)
+[a11y] https://127.0.0.1:5000/me/requests?q=&f=is_open%3Atrue&f=shared_with_me%3Afalse&l=list&p=1&s=10&sort=newest: color-contrast (serious): Elements must meet minimum color contrast ratio thresholds; .sub
+[a11y] https://127.0.0.1:5000/me/requests?q=&f=is_open%3Atrue&f=shared_with_me%3Afalse&l=list&p=1&s=10&sort=newest: label-content-name-mismatch (serious): Elements must have their visible text as part of their accessible name; #user-profile-dropdown-btn
+  ✓   14 [chromium] › ../../invenio-e2e/src/tests/e2e/accessibility.ts:55:7 › Accessibility › Dashboard - requests @readonly (1.7s)
+  ✓   15 [chromium] › ../../invenio-e2e/src/tests/e2e/login.ts:15:5 › Login Tests › Login user @readonly (1.9s)
+  ✓   16 [chromium] › ../../invenio-e2e/src/tests/e2e/login.ts:23:5 › Login Tests › Logged in fixture works @readonly (1.7s)
+  ✓   17 [chromium] › ../../invenio-e2e/src/tests/e2e/communities.ts:12:5 › Communities – New Community › Create new community (2.5s)
+  ✓   18 [chromium] › ../../invenio-e2e/src/tests/e2e/communities.ts:39:5 › Communities – New Community › Communities - Search @readonly (2.0s)
+  ✓   20 [chromium] › ../../invenio-e2e/src/tests/e2e/communities.ts:88:5 › Communities – New Community › Featured community on the home page (2.1s)
+  ✓   19 [chromium] › ../../invenio-e2e/src/tests/e2e/communities.ts:65:5 › Communities – New Community › Community search - visibility filter and sort (3.2s)
+  ✓   22 [chromium] › ../../invenio-e2e/src/tests/e2e/communities.ts:137:7 › Communities – New Community › Restricted fixture community - anonymous @readonly (1.1s)
+  ✓   21 [chromium] › ../../invenio-e2e/src/tests/e2e/communities.ts:112:5 › Communities – New Community › Community Visibility - Public @readonly (2.2s)
+  ✓   23 [chromium] › ../../invenio-e2e/src/tests/e2e/communities.ts:137:7 › Communities – New Community › Restricted fixture community - reader @readonly (1.1s)
+  ✓   24 [chromium] › ../../invenio-e2e/src/tests/e2e/communities.ts:137:7 › Communities – New Community › Restricted fixture community - admin @readonly (1.3s)
+  ✓   25 [chromium] › ../../invenio-e2e/src/tests/e2e/communities.ts:166:5 › Communities – New Community › Community Visibility - Restricted (2.9s)
+  ✓   26 [chromium] › ../../invenio-e2e/src/tests/e2e/communities.ts:187:5 › Communities – New Community › Edit community (2.5s)
+  ✓   27 [chromium] › ../../invenio-e2e/src/tests/e2e/communities.ts:202:5 › Communities – New Community › Delete community (5.1s)
+  ✓   29 [chromium] › ../../invenio-e2e/src/tests/e2e/administration.ts:29:5 › Administration Page Tests › Access Administration page as admin @readonly (776ms)
+  ✓   30 [chromium] › ../../invenio-e2e/src/tests/e2e/administration.ts:37:5 › Administration Page Tests › Accessing Administration page as anonym should fail @readonly (473ms)
+  ✓   28 [chromium] › ../../invenio-e2e/src/tests/e2e/communities.ts:231:5 › Communities – New Community › Search - In the Community (7.8s)
+  ✓   31 [chromium] › ../../invenio-e2e/src/tests/e2e/administration.ts:49:5 › Administration Page Tests › Create a new banner and validate it appears in the list and on site (2.3s)
+  ✓   33 [chromium] › ../../invenio-e2e/src/tests/e2e/communityMembers.ts:32:5 › Communities – Members & Invitations › Cancel Invitation (3.3s)
+  ✓   32 [chromium] › ../../invenio-e2e/src/tests/e2e/communityMembers.ts:9:5 › Communities – Members & Invitations › Accept Invitation (5.1s)
+  ✓   34 [chromium] › ../../invenio-e2e/src/tests/e2e/communityMembers.ts:47:5 › Communities – Members & Invitations › Invite New Member (5.4s)
+  ✓   35 [chromium] › ../../invenio-e2e/src/tests/e2e/communityMembers.ts:64:5 › Communities – Members & Invitations › Change the role of an invitation (5.0s)
+  ✓   37 [chromium] › ../../invenio-e2e/src/tests/e2e/communityMembers.ts:140:5 › Communities – Members & Invitations › Leave Community (3.3s)
+  ✓   36 [chromium] › ../../invenio-e2e/src/tests/e2e/communityMembers.ts:104:5 › Communities – Members & Invitations › Cancel an invitation as the owner (4.0s)
+  ✓   39 [chromium] › ../../invenio-e2e/src/tests/e2e/membershipRequests.ts:15:7 › Communities – Membership requests › Request membership, accepted by the owner (5.9s)
+  ✓   38 [chromium] › ../../invenio-e2e/src/tests/e2e/communityMembers.ts:154:5 › Communities – Members & Invitations › Remove Member (7.0s)
+  ✓   41 [chromium] › ../../invenio-e2e/src/tests/e2e/membershipRequests.ts:69:5 › Communities – Membership requests › No membership requests for a closed community (2.6s)
+  ✓   40 [chromium] › ../../invenio-e2e/src/tests/e2e/membershipRequests.ts:15:7 › Communities – Membership requests › Request membership, declined by the owner (5.4s)
+  ✓   42 [chromium] › ../../invenio-e2e/src/tests/e2e/communityRoles.ts:15:7 › Communities – Roles › Role - Reader (4.0s)
+  ✓   43 [chromium] › ../../invenio-e2e/src/tests/e2e/communityRoles.ts:15:7 › Communities – Roles › Role - Curator (4.4s)
+  ✓   44 [chromium] › ../../invenio-e2e/src/tests/e2e/communityRoles.ts:15:7 › Communities – Roles › Role - Manager (4.1s)
+  ✓   45 [chromium] › ../../invenio-e2e/src/tests/e2e/communityRoles.ts:15:7 › Communities – Roles › Role - Owner (3.7s)
+  ✓   46 [chromium] › ../../invenio-e2e/src/tests/e2e/communitiesRequests.ts:70:5 › Communities – Requests › Comment on a submission (5.9s)
+  ✓   47 [chromium] › ../../invenio-e2e/src/tests/e2e/communitiesRequests.ts:96:5 › Communities – Requests › Decline a submission with a reason (5.9s)
+  ✓   48 [chromium] › ../../invenio-e2e/src/tests/e2e/communitiesRequests.ts:120:5 › Communities – Requests › Cancel a submission (5.5s)
+  ✓   49 [chromium] › ../../invenio-e2e/src/tests/e2e/communitiesRequests.ts:135:5 › Communities – Requests › Accept and Publish Request (4.4s)
+  ✓   51 [chromium] › ../../invenio-e2e/src/tests/e2e/communitiesRequests.ts:198:5 › Communities – Requests › Submission to the review fixture community (3.7s)
+  ✓   50 [chromium] › ../../invenio-e2e/src/tests/e2e/communitiesRequests.ts:162:5 › Communities – Requests › Submit for review, curator accepts (10.5s)
+  ✓   52 [chromium] › ../../invenio-e2e/src/tests/e2e/communitySettings.ts:8:5 › Communities – Settings › Submission review policy (7.5s)
+  ✓   53 [chromium] › ../../invenio-e2e/src/tests/e2e/communitySettings.ts:36:5 › Communities – Settings › Pages (Curation policy + About) (3.8s)
+  ✓   54 [chromium] › ../../invenio-e2e/src/tests/e2e/communityMemberVisibility.ts:12:7 › Communities – Member visibility › Member Visibility - Hidden (2.9s)
+  ✓   55 [chromium] › ../../invenio-e2e/src/tests/e2e/communityMemberVisibility.ts:12:7 › Communities – Member visibility › Member Visibility - Public (3.2s)
+  ✓   56 [chromium] › ../../invenio-e2e/src/tests/e2e/communityFilters.ts:14:5 › Community records – Filters › Filter - Access status (6.7s)
+  ✓   57 [chromium] › ../../invenio-e2e/src/tests/e2e/communityFilters.ts:36:5 › Community records – Filters › Filter - Resource types (7.3s)
+  ✓   58 [chromium] › ../../invenio-e2e/src/tests/e2e/communityFilters.ts:66:5 › Community records – Filters › Filter - Versions (View all versions) (4.3s)
+  ✓   59 [chromium] › ../../invenio-e2e/src/tests/e2e/subcommunities.ts:20:5 › Subcommunities › Create a subcommunity from the parent (5.8s)
+  ✓   60 [chromium] › ../../invenio-e2e/src/tests/e2e/subcommunities.ts:49:5 › Subcommunities › Join a parent community, accepted by its owner (6.3s)
+  ✓   61 [chromium] › ../../invenio-e2e/src/tests/e2e/subcommunities.ts:82:5 › Subcommunities › Upload a record to a new subcommunity (8.3s)
+  ✓   62 [chromium] › ../../invenio-e2e/src/tests/e2e/collections.ts:17:5 › Collections › Create a collection, browse it and see its records (6.8s)
+  ✓   63 [chromium] › ../../invenio-e2e/src/tests/e2e/search.ts:37:5 › Search › Search - query, empty result @readonly (2.4s)
+  ✓   64 [chromium] › ../../invenio-e2e/src/tests/e2e/search.ts:50:5 › Search › Search - facets @readonly (2.3s)
+  ✓   66 [chromium] › ../../invenio-e2e/src/tests/e2e/search.ts:78:5 › Search › Search - pagination @readonly (2.3s)
+  ✓   65 [chromium] › ../../invenio-e2e/src/tests/e2e/search.ts:66:5 › Search › Search - sort @readonly (2.4s)
+  ✓   67 [chromium] › ../../invenio-e2e/src/tests/e2e/dashboard.ts:13:5 › Dashboard › My uploads - search (1.4s)
+  ✓   68 [chromium] › ../../invenio-e2e/src/tests/e2e/dashboard.ts:37:5 › Dashboard › My communities - search and visibility filter (2.5s)
+  ✓   69 [chromium] › ../../invenio-e2e/src/tests/e2e/dashboard.ts:64:5 › Dashboard › My requests - search, open and closed (4.2s)
+  ✓   70 [chromium] › ../../invenio-e2e/src/tests/e2e/deposition.ts:15:5 › records › Deposition Tests › Create metadata-only record (4.5s)
+  ✓   72 [chromium] › ../../invenio-e2e/src/tests/e2e/deposition.ts:42:5 › records › Deposition Tests › Upload a file2 (4.2s)
+  ✓   73 [chromium] › ../../invenio-e2e/src/tests/e2e/deposition.ts:50:5 › records › Deposition Tests › Upload a file (4.8s)
+  ✓   71 [chromium] › ../../invenio-e2e/src/tests/e2e/deposition.ts:30:5 › records › Deposition Tests › Metadata fields (13.6s)
+  ✓   74 [chromium] › ../../invenio-e2e/src/tests/e2e/deposition.ts:61:5 › records › Deposition Tests › Publish a record with a file (6.4s)
+  ✓   75 [chromium] › ../../invenio-e2e/src/tests/e2e/deposition.ts:81:5 › records › Deposition Tests › Test multipart upload (5.7s)
+  ✓   76 [chromium] › ../../invenio-e2e/src/tests/e2e/deposition.ts:99:5 › records › Deposition Tests › Try to save an empty record (2.5s)
+  ✓   77 [chromium] › ../../invenio-e2e/src/tests/e2e/deposition.ts:107:5 › records › Deposition Tests › Save draft (4.8s)
+  ✓   78 [chromium] › ../../invenio-e2e/src/tests/e2e/deposition.ts:130:5 › records › Deposition Tests › Apply Embargo (5.6s)
+  ✓   80 [chromium] › ../../invenio-e2e/src/tests/e2e/records.ts:44:5 › records › Record Landing Page › Communities - Search @readonly (3.2s)
+  ✓   79 [chromium] › ../../invenio-e2e/src/tests/e2e/records.ts:8:5 › records › Record Landing Page › Versions (8.7s)
+  ✓   81 [chromium] › ../../invenio-e2e/src/tests/e2e/records.ts:73:5 › records › Record Landing Page › Share (6.1s)
+  ✓   83 [chromium] › ../../invenio-e2e/src/tests/e2e/recordsCrud.ts:40:5 › records › Records – CRUD › Form Validation (3.6s)
+  ✓   82 [chromium] › ../../invenio-e2e/src/tests/e2e/recordsCrud.ts:10:5 › records › Records – CRUD › Bulk File Upload (5.8s)
+  ✓   84 [chromium] › ../../invenio-e2e/src/tests/e2e/recordsCrud.ts:58:5 › records › Records – CRUD › Edit Record (5.1s)
+  ✓   85 [chromium] › ../../invenio-e2e/src/tests/e2e/recordsCrud.ts:80:5 › records › Records – CRUD › New version with the previous files (6.5s)
+  ✓   86 [chromium] › ../../invenio-e2e/src/tests/e2e/recordsCrud.ts:113:5 › records › Records – CRUD › Delete Record (3.6s)
+  ✓   87 [chromium] › ../../invenio-e2e/src/tests/e2e/recordSharing.ts:8:5 › records › Records – Access requests and links › Request access as a user, accepted by the owner (7.5s)
+  ✓   88 [chromium] › ../../invenio-e2e/src/tests/e2e/recordSharing.ts:43:5 › records › Records – Access requests and links › Request access as a guest (7.7s)
+  ✓   89 [chromium] › ../../invenio-e2e/src/tests/e2e/recordSharing.ts:99:5 › records › Records – Access requests and links › Share by link (4.5s)
+  ✓   90 [chromium] › ../../invenio-e2e/src/tests/e2e/recordLandingExtras.ts:17:5 › records › Record Landing Page – Extras › Citation @readonly (3.9s)
+  ✓   91 [chromium] › ../../invenio-e2e/src/tests/e2e/recordLandingExtras.ts:42:5 › records › Record Landing Page – Extras › Export @readonly (2.5s)
+  ✓   92 [chromium] › ../../invenio-e2e/src/tests/e2e/recordLandingExtras.ts:61:5 › records › Record Landing Page – Extras › Files (2.2s)
+  ✓   93 [chromium] › ../../invenio-e2e/src/tests/e2e/recordAccess.ts:10:5 › records › Records – Access control › Restricted community record (8.0s)
+  ✓   94 [chromium] › ../../invenio-e2e/src/tests/e2e/recordAccess.ts:45:5 › records › Records – Access control › Full Record Restricted (8.8s)
+  ✓   96 [chromium] › ../../invenio-e2e/src/tests/e2e/errorPages.ts:14:5 › records › Error pages › Not found @readonly (874ms)
+  ✓   97 [chromium] › ../../invenio-e2e/src/tests/e2e/errorPages.ts:29:5 › records › Error pages › Restricted record: login redirect and permission page (2.7s)
+  ✓   95 [chromium] › ../../invenio-e2e/src/tests/e2e/recordAccess.ts:85:5 › records › Records – Access control › Files Only Restricted (6.0s)
+  ✓   98 [chromium] › ../../invenio-e2e/src/tests/e2e/errorPages.ts:66:5 › records › Error pages › Tombstone of a deleted record (961ms)
+◇ injected env (0) from .env.dev
+[ENV] Loaded from .env: {
+  env: 'dev',
+  baseURL: 'https://127.0.0.1:5000',
+  e2eRootPath: '/home/runner/work/itd-runner/itd-runner/workdir/e2e/repo/e2e'
+}
+◇ injected env (0) from .env.dev
+[ENV] Loaded from .env: {
+  env: 'dev',
+  baseURL: 'https://127.0.0.1:5000',
+  e2eRootPath: '/home/runner/work/itd-runner/itd-runner/workdir/e2e/repo/e2e'
+}
+  ✓   99 [API] › ../../invenio-e2e/src/tests/api/records.ts:57:7 › records › API Record Tests › Should return list of records with correct structure @api @readonly (469ms)
+  ✓  100 [API] › ../../invenio-e2e/src/tests/api/records.ts:81:7 › records › API Record Tests › Should create and publish a new metadata-only record @api (297ms)
+  ✓  101 [API] › ../../invenio-e2e/src/tests/api/records.ts:90:7 › records › API Record Tests › Should create and publish a new record with local file upload transfer @api (399ms)
+  ✓  103 [API] › ../../invenio-e2e/src/tests/api/records.ts:113:7 › records › API Record Tests › Should create and publish a new record with multipart file upload transfer (single part) @api (408ms)
+  ✓  104 [API] › ../../invenio-e2e/src/tests/api/records.ts:123:7 › records › API Record Tests › Should create and publish a new record with multipart file upload transfer (two parts) @api (373ms)
+  ✓  105 [API] › ../../invenio-e2e/src/tests/api/records.ts:138:7 › records › API Record Tests › Should create and publish a new record and then edit metadata successfully @api (514ms)
+  ✓  106 [API] › ../../invenio-e2e/src/tests/api/records.ts:179:7 › records › API Record Tests › Should create and publish a new version with linked files from previous version and a new id @api (715ms)
+  ✓  107 [API] › ../../invenio-e2e/src/tests/api/records.ts:375:7 › records › API Record Tests › Should create and publish an embargoed restricted record and keep it hidden from unauthenticated users @api (281ms)
+  ✓  108 [API] › ../../invenio-e2e/src/tests/api/records.ts:460:7 › records › API Record Tests › Should create and publish a new record and then delete it and check tombstone details @api (319ms)
+  ✓  102 [API] › ../../invenio-e2e/src/tests/api/records.ts:100:7 › records › API Record Tests › Should create and publish a new record with fetch file upload transfer @api (4.8s)
+◇ injected env (0) from .env.dev
+[ENV] Loaded from .env: {
+  env: 'dev',
+  baseURL: 'https://127.0.0.1:5000',
+  e2eRootPath: '/home/runner/work/itd-runner/itd-runner/workdir/e2e/repo/e2e'
+}
+  ✓  109 [chromium-phase2] › ../../invenio-e2e/src/tests/e2e/phase2.ts:14:5 › Phase 2 › New communities on the communities front page (2.5s)
+◇ injected env (0) from .env.dev
+[ENV] Loaded from .env: {
+  env: 'dev',
+  baseURL: 'https://127.0.0.1:5000',
+  e2eRootPath: '/home/runner/work/itd-runner/itd-runner/workdir/e2e/repo/e2e'
+}
+  ✓  110 [teardown] › ../../invenio-e2e/src/tests/api/apiSetup.ts:156:3 › Log out the test users @readonly (184ms)
+
+  110 passed (3.6m)

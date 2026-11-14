@@ -1,0 +1,58 @@
+{
+  "dependencies": [],
+  "package": {
+    "github_entry": {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [
+        "oarepo-reference-repo",
+        "oarepo-invenio-typing-stubs"
+      ],
+      "extras": [
+        "tests"
+      ],
+      "freeze": [],
+      "include": [
+        "oarepo-.*"
+      ],
+      "install": [
+        "./run.sh",
+        "venv"
+      ],
+      "org": "oarepo",
+      "package_map": {},
+      "slow_packages": {},
+      "test": [
+        "./run.sh",
+        "test"
+      ]
+    },
+    "patched_reference": null,
+    "patches": [],
+    "reference": {
+      "actual_version": "12.0.0a2",
+      "base": null,
+      "branch": "v12.0.0a2",
+      "commit": "ff3fe4f1f467e104b79e6eeef5cc5dab7cc37af2",
+      "commits_from_version": [],
+      "org": "oarepo",
+      "package": "oarepo-vocabularies",
+      "pr": null,
+      "pr_info": null,
+      "repo": "oarepo-vocabularies"
+    },
+    "unpatched_reference": {
+      "actual_version": "12.0.0a2",
+      "base": null,
+      "branch": null,
+      "commit": "ff3fe4f1f467e104b79e6eeef5cc5dab7cc37af2",
+      "commits_from_version": [],
+      "org": "oarepo",
+      "package": "oarepo-vocabularies",
+      "pr": null,
+      "pr_info": null,
+      "repo": "oarepo-vocabularies"
+    }
+  },
+  "status": "skipped"
+}

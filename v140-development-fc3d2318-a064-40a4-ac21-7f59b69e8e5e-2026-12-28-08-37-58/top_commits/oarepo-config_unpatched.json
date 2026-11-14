@@ -1,0 +1,202 @@
+[
+  {
+    "hash": "b3e0844",
+    "message": "fix: allow Administration role delete a community"
+  },
+  {
+    "hash": "0a4dd6f",
+    "message": "[skip ci] Bump version to v3.3.0"
+  },
+  {
+    "hash": "2f66e45",
+    "message": "fix: allow record deletion through a request. Fixes https://github.com/oarepo/oarepo-config/issues/47"
+  },
+  {
+    "hash": "659820b",
+    "message": "[skip ci] Bump version to v3.2.0"
+  },
+  {
+    "hash": "ff7ca37",
+    "message": "fix: use the same permissions as in RDM for searching public members"
+  },
+  {
+    "hash": "78082e2",
+    "message": "[skip ci] Bump version to v3.1.3"
+  },
+  {
+    "hash": "8e50b93",
+    "message": "Fix/member cant leave community (#45)"
+  },
+  {
+    "hash": "fcfbf37",
+    "message": "[skip ci] Bump version to v3.1.2"
+  },
+  {
+    "hash": "d414dea",
+    "message": "fix: remove pytest from production package"
+  },
+  {
+    "hash": "ef6276a",
+    "message": "[skip ci] Bump version to v3.1.1"
+  },
+  {
+    "hash": "52793e8",
+    "message": "fix: default jobs logging level"
+  },
+  {
+    "hash": "49f36cf",
+    "message": "[skip ci] Bump version to v3.1.0"
+  },
+  {
+    "hash": "9ef024a",
+    "message": "feat: CESiD login configuration"
+  },
+  {
+    "hash": "aacdf9c",
+    "message": "lint"
+  },
+  {
+    "hash": "e783a37",
+    "message": "Major version bump due to major bump in packages: pytest-oarepo, oarepo-doi, oarepo-rdm, oarepo-dashboard, oarepo-vocabularies, oarepo-related-resources, oarepo-workflows, oarepo-requests, oarepo-checks, oarepo-communities, oarepo-oidc-einfra"
+  },
+  {
+    "hash": "c5cb7af",
+    "message": "configuration for collections"
+  },
+  {
+    "hash": "888e69d",
+    "message": "[skip ci] Bump version to v2.4.0"
+  },
+  {
+    "hash": "75d73cb",
+    "message": "fix: lint"
+  },
+  {
+    "hash": "cce0052",
+    "message": "feat: bring config to parity with upstream InvenioRDM defaults"
+  },
+  {
+    "hash": "6adb671",
+    "message": "[skip ci] Bump version to v2.3.2"
+  },
+  {
+    "hash": "ba74257",
+    "message": "cancel request action changes topic state"
+  },
+  {
+    "hash": "9935b60",
+    "message": "[skip ci] Bump version to v2.3.1"
+  },
+  {
+    "hash": "2723859",
+    "message": "declined community submission request returns state of the record to draft instead of review_requested"
+  },
+  {
+    "hash": "da1de1f",
+    "message": "[skip ci] Bump version to v2.3.0"
+  },
+  {
+    "hash": "67a10f2",
+    "message": "feat: add configure_ark for ARK persistent identifiers"
+  },
+  {
+    "hash": "53aac57",
+    "message": "[skip ci] Bump version to v2.2.0"
+  },
+  {
+    "hash": "8d21c6e",
+    "message": "fix: tests"
+  },
+  {
+    "hash": "4942a22",
+    "message": "fix: lint"
+  },
+  {
+    "hash": "f83936a",
+    "message": "fix: permission policy must be object"
+  },
+  {
+    "hash": "23460b0",
+    "message": "Add configure_sidebar for record detail sidebar"
+  },
+  {
+    "hash": "6093897",
+    "message": "lint"
+  },
+  {
+    "hash": "bef1aa4",
+    "message": "feat: migrated docs to markdown"
+  },
+  {
+    "hash": "65812b0",
+    "message": "refactor: rdm14"
+  },
+  {
+    "hash": "301daff",
+    "message": "[skip ci] Bump version to v2.1.3"
+  },
+  {
+    "hash": "258e570",
+    "message": "docs"
+  },
+  {
+    "hash": "4d234e1",
+    "message": "CSP settings"
+  },
+  {
+    "hash": "0bb5428",
+    "message": "[skip ci] Bump version to v2.1.2"
+  },
+  {
+    "hash": "39c4899",
+    "message": "fix: user access request"
+  },
+  {
+    "hash": "7c05b71",
+    "message": "[skip ci] Bump version to v2.1.1"
+  },
+  {
+    "hash": "ee99fd7",
+    "message": "feat: invenio stats configuration"
+  },
+  {
+    "hash": "ed48b36",
+    "message": "[skip ci] Bump version to v2.1.0"
+  },
+  {
+    "hash": "1d49664",
+    "message": "Change LLM model from 'mini' to 'nrp'"
+  },
+  {
+    "hash": "f685f9a",
+    "message": "feat: use alias for default llm model"
+  },
+  {
+    "hash": "bfd742f",
+    "message": "[skip ci] Bump version to v2.0.1"
+  },
+  {
+    "hash": "596cf48",
+    "message": "Major version bump due to major bump in packages: oarepo-communities, oarepo-oidc-einfra, oarepo-vocabularies, oarepo-related-resources"
+  },
+  {
+    "hash": "40a4838",
+    "message": "feat: entitlements parser"
+  },
+  {
+    "hash": "604b167",
+    "message": "Support for entitlement parser"
+  },
+  {
+    "hash": "8e26d99",
+    "message": "added documentation"
+  },
+  {
+    "hash": "8899a32",
+    "message": "feat/community membership request"
+  },
+  {
+    "hash": "cb2ea53",
+    "message": "added explicit dependencies to invenio packages in pyproject.toml"
+  }
+]

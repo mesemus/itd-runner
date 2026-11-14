@@ -1,0 +1,782 @@
+extracting messages from invenio_oaiserver/__init__.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/admin.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/config.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/errors.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/ext.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/fetchers.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/minters.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/models.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/percolator.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/provider.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/proxies.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/query.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/receivers.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/response.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/resumption_token.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/utils.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/verbs.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/alembic/5d25c1981985_add_system_created_field.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/alembic/759d47cbdba7_create_oaiserver_branch.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/alembic/e655021de0de_create_oiaserver_tables.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/alembic/f9b1e3f7d3b1_change_datetime_types.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/schemas/__init__.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/search/__init__.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/search/component_templates/__init__.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/search/component_templates/os-v2/__init__.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/search/component_templates/v7/__init__.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/views/__init__.py (encoding="utf-8")
+extracting messages from invenio_oaiserver/views/server.py (encoding="utf-8")
+writing PO template file to /dev/null
+ Image postgres:18 Pulling 
+ Image opensearchproject/opensearch:3.9.0 Pulling 
+ Image rabbitmq:3-management Pulling 
+ 4f4fb700ef54 Already exists 0B
+ Image rabbitmq:3-management Pulled 
+ Image postgres:18 Pulled 
+ Image opensearchproject/opensearch:3.9.0 Pulled 
+ Network docker_services_cli_default Creating 
+ Network docker_services_cli_default Created 
+ Container docker_services_cli-opensearch-1 Creating 
+ Container docker_services_cli-rabbitmq-1 Creating 
+ Container docker_services_cli-postgresql-1 Creating 
+ Container docker_services_cli-rabbitmq-1 Created 
+ Container docker_services_cli-postgresql-1 Created 
+ Container docker_services_cli-opensearch-1 Created 
+ Container docker_services_cli-postgresql-1 Starting 
+ Container docker_services_cli-opensearch-1 Starting 
+ Container docker_services_cli-rabbitmq-1 Starting 
+ Container docker_services_cli-opensearch-1 Started 
+ Container docker_services_cli-rabbitmq-1 Started 
+ Container docker_services_cli-postgresql-1 Started 
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oaiserver/original
+configfile: pyproject.toml
+testpaths: tests, invenio_oaiserver
+plugins: invenio-4.1.1, pycodestyle-2.5.0, cov-7.1.0, pydocstyle-2.4.0, platformdirs-4.16.0, github-actions-annotate-failures-0.4.3, flask-1.3.0, black-0.6.0, isort-4.0.0
+collected 151 items
+tests/conftest.py ...                                                    [  1%]
+tests/data/__init__.py ...                                               [  3%]
+tests/data/os-v1/__init__.py ...                                         [  5%]
+tests/data/os-v2/__init__.py ...                                         [  7%]
+tests/data/v7/__init__.py ...                                            [  9%]
+tests/helpers.py ...                                                     [ 11%]
+tests/test_admin.py 
+                                                  [ 13%]
+tests/test_alembic.py 
+                                                [ 15%]
+tests/test_app.py ....                                                   [ 18%]
+tests/test_invenio_oaiserver.py 
+s                                 [ 23%]
+tests/test_percolator.py 
+                                          [ 27%]
+tests/test_verbs.py 
+::error file=workdir/tests/invenio-oaiserver/original/tests/test_verbs.py,line=53::test_wrong_verb%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F
+::error file=workdir/tests/invenio-oaiserver/original/tests/test_verbs.py,line=62::test_verb_with_control_characters%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F
+::error file=workdir/tests/invenio-oaiserver/original/tests/test_verbs.py,line=414::test_identify_with_additional_args%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F
+::error file=workdir/tests/invenio-oaiserver/original/tests/test_verbs.py,line=634::test_fail_not_exist_metadataPrefix%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F
+::error file=workdir/tests/invenio-oaiserver/original/tests/test_verbs.py,line=1049::test_listidentifiers%0A%0AAttributeError: 'MultidirDomain' object has no attribute 'split'
+F
+                            [ 44%]
+invenio_oaiserver/__init__.py ...                                        [ 46%]
+invenio_oaiserver/admin.py ...                                           [ 48%]
+invenio_oaiserver/alembic/5d25c1981985_add_system_created_field.py ...   [ 50%]
+invenio_oaiserver/alembic/759d47cbdba7_create_oaiserver_branch.py ...    [ 52%]
+invenio_oaiserver/alembic/e655021de0de_create_oiaserver_tables.py ...    [ 54%]
+invenio_oaiserver/alembic/f9b1e3f7d3b1_change_datetime_types.py ...      [ 56%]
+invenio_oaiserver/config.py ...                                          [ 58%]
+invenio_oaiserver/errors.py ...                                          [ 60%]
+invenio_oaiserver/ext.py ...                                             [ 62%]
+invenio_oaiserver/fetchers.py ...                                        [ 64%]
+invenio_oaiserver/minters.py ...                                         [ 66%]
+invenio_oaiserver/models.py ...                                          [ 68%]
+invenio_oaiserver/percolator.py ...                                      [ 70%]
+invenio_oaiserver/provider.py ...                                        [ 72%]
+invenio_oaiserver/proxies.py ...                                         [ 74%]
+invenio_oaiserver/query.py ...                                           [ 76%]
+invenio_oaiserver/receivers.py ...                                       [ 78%]
+invenio_oaiserver/response.py ...                                        [ 80%]
+invenio_oaiserver/resumption_token.py ...                                [ 82%]
+invenio_oaiserver/schemas/__init__.py ...                                [ 84%]
+invenio_oaiserver/search/__init__.py ...                                 [ 86%]
+invenio_oaiserver/search/component_templates/__init__.py ...             [ 88%]
+invenio_oaiserver/search/component_templates/os-v2/__init__.py ...       [ 90%]
+invenio_oaiserver/search/component_templates/v7/__init__.py ...          [ 92%]
+invenio_oaiserver/utils.py ...                                           [ 94%]
+invenio_oaiserver/verbs.py ...                                           [ 96%]
+invenio_oaiserver/views/__init__.py ...                                  [ 98%]
+invenio_oaiserver/views/server.py ...                                    [100%]
+=================================== FAILURES ===================================
+_______________________________ test_wrong_verb ________________________________
+app = <Flask 'testapp'>
+    def test_wrong_verb(app):
+        """Test wrong verb."""
+        with app.test_client() as c:
+>           result = c.get("/oai2d?verb=Aaa")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_verbs.py:53: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/webargs/core.py:640: in wrapper
+    parsed_args = self.parse(
+venv/lib/python3.14/site-packages/webargs/core.py:437: in parse
+    data = self._process_location_data(
+venv/lib/python3.14/site-packages/webargs/core.py:391: in _process_location_data
+    data = schema.load(preprocessed_data, **load_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/invenio_rest/serializer.py:116: in load
+    result = super(BaseSchema, self).load(obj, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/marshmallow/schema.py:792: in load
+    return self._do_load(
+venv/lib/python3.14/site-packages/marshmallow/schema.py:974: in _do_load
+    self._invoke_schema_validators(
+venv/lib/python3.14/site-packages/marshmallow/schema.py:1267: in _invoke_schema_validators
+    self._run_validator(
+venv/lib/python3.14/site-packages/marshmallow/schema.py:845: in _run_validator
+    validator_func(output, partial=partial, many=many)
+invenio_oaiserver/verbs.py:88: in validate_verb_and_dates
+    _("This is not a valid OAI-PMH verb:%(verb)s") % {"verb": data["verb"]},
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f523e73b250>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f523e73a350>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+______________________ test_verb_with_control_characters _______________________
+app = <Flask 'testapp'>
+    def test_verb_with_control_characters(app):
+        """Test malicious verb with included control characters."""
+        with app.test_client() as c:
+>           result = c.get("/oai2d?verb=x%00x")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_verbs.py:62: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/webargs/core.py:640: in wrapper
+    parsed_args = self.parse(
+venv/lib/python3.14/site-packages/webargs/core.py:437: in parse
+    data = self._process_location_data(
+venv/lib/python3.14/site-packages/webargs/core.py:391: in _process_location_data
+    data = schema.load(preprocessed_data, **load_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/invenio_rest/serializer.py:116: in load
+    result = super(BaseSchema, self).load(obj, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/marshmallow/schema.py:792: in load
+    return self._do_load(
+venv/lib/python3.14/site-packages/marshmallow/schema.py:974: in _do_load
+    self._invoke_schema_validators(
+venv/lib/python3.14/site-packages/marshmallow/schema.py:1267: in _invoke_schema_validators
+    self._run_validator(
+venv/lib/python3.14/site-packages/marshmallow/schema.py:845: in _run_validator
+    validator_func(output, partial=partial, many=many)
+invenio_oaiserver/verbs.py:88: in validate_verb_and_dates
+    _("This is not a valid OAI-PMH verb:%(verb)s") % {"verb": data["verb"]},
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f523eb516d0>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f523e73f5c0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+______________________ test_identify_with_additional_args ______________________
+app = <Flask 'testapp'>
+    def test_identify_with_additional_args(app):
+        """Test identify with additional arguments."""
+        with app.test_client() as c:
+>           result = c.get("/oai2d?verb=Identify&notAValidArg=True")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_verbs.py:414: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/webargs/core.py:640: in wrapper
+    parsed_args = self.parse(
+venv/lib/python3.14/site-packages/webargs/core.py:430: in parse
+    data, req, location, validators, schema = self._prepare_for_parse(
+venv/lib/python3.14/site-packages/webargs/core.py:355: in _prepare_for_parse
+    schema = self._get_schema(argmap, req)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/webargs/core.py:335: in _get_schema
+    schema = argmap_callable(req)
+             ^^^^^^^^^^^^^^^^^^^^
+invenio_oaiserver/verbs.py:172: in make_request_validator
+    check_extra_params_in_request(initialized_verb)
+invenio_oaiserver/verbs.py:163: in check_extra_params_in_request
+    raise ValidationError({"_schema": [_("You have passed too many arguments.")]})
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f523e7ffd40>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f523e7fe300>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+______________________ test_fail_not_exist_metadataPrefix ______________________
+app = <Flask 'testapp'>
+    def test_fail_not_exist_metadataPrefix(app):
+        """Test ListRecords fail not exist metadataPrefix."""
+        queries = [
+            "/oai2d?verb=ListRecords&metadataPrefix=not-exist",
+            "/oai2d?verb=GetRecord&identifier=123&metadataPrefix=not-exist",
+            "/oai2d?verb=ListIdentifiers&metadataPrefix=not-exist",
+        ]
+        for query in queries:
+            with app.test_request_context():
+                with app.test_client() as c:
+>                   result = c.get(query)
+                             ^^^^^^^^^^^^
+tests/test_verbs.py:634: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/webargs/core.py:640: in wrapper
+    parsed_args = self.parse(
+venv/lib/python3.14/site-packages/webargs/core.py:437: in parse
+    data = self._process_location_data(
+venv/lib/python3.14/site-packages/webargs/core.py:391: in _process_location_data
+    data = schema.load(preprocessed_data, **load_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/invenio_rest/serializer.py:116: in load
+    result = super(BaseSchema, self).load(obj, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/marshmallow/schema.py:792: in load
+    return self._do_load(
+venv/lib/python3.14/site-packages/marshmallow/schema.py:951: in _do_load
+    result = self._deserialize(
+venv/lib/python3.14/site-packages/marshmallow/schema.py:734: in _deserialize
+    value = self._call_and_store(
+venv/lib/python3.14/site-packages/marshmallow/schema.py:570: in _call_and_store
+    value = getter_func(data)
+            ^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/marshmallow/schema.py:727: in getter
+    return field_obj.deserialize(
+venv/lib/python3.14/site-packages/marshmallow/fields.py:375: in deserialize
+    self._validate(output)
+venv/lib/python3.14/site-packages/marshmallow/fields.py:276: in _validate
+    self._validate_all(value)
+venv/lib/python3.14/site-packages/marshmallow/validate.py:82: in __call__
+    r = validator(value)
+        ^^^^^^^^^^^^^^^^
+invenio_oaiserver/verbs.py:28: in validate_metadata_prefix
+    _("metadataPrefix does not exist"), field_names=["metadataPrefix"]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f523e693310>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f523e4c2b70>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+_____________________________ test_listidentifiers _____________________________
+app = <Flask 'testapp'>
+    def test_listidentifiers(app):
+        """Test verb ListIdentifiers."""
+        from invenio_oaiserver.models import OAISet
+        with app.app_context():
+            current_oaiserver.unregister_signals_oaiset()
+            # create new OAI Set
+            with db.session.begin_nested():
+                oaiset = OAISet(
+                    spec="test0",
+                    name="Test0",
+                    description="test desc 0",
+                    search_pattern="title_statement.title:Test0",
+                    system_created=False,
+                )
+                db.session.add(oaiset)
+            db.session.commit()
+        run_after_insert_oai_set()
+        with app.test_request_context():
+            indexer = RecordIndexer()
+            # create a new record (inside the OAI Set)
+            with db.session.begin_nested():
+                record_id = uuid.uuid4()
+                data = {"title_statement": {"title": "Test0"}}
+                recid_minter(record_id, data)
+                pid = oaiid_minter(record_id, data)
+                record = current_oaiserver.record_cls.create(data, id_=record_id)
+            db.session.commit()
+            indexer.index_by_id(record_id)
+            current_search.flush_and_refresh("_all")
+            pid_value = pid.pid_value
+            # get the list of identifiers
+            with app.test_client() as c:
+                result = c.get("/oai2d?verb=ListIdentifiers&metadataPrefix=oai_dc")
+            tree = etree.fromstring(result.data)
+            assert len(tree.xpath("/x:OAI-PMH", namespaces=NAMESPACES)) == 1
+            assert (
+                len(tree.xpath("/x:OAI-PMH/x:ListIdentifiers", namespaces=NAMESPACES)) == 1
+            )
+            assert (
+                len(
+                    tree.xpath(
+                        "/x:OAI-PMH/x:ListIdentifiers/x:header", namespaces=NAMESPACES
+                    )
+                )
+                == 1
+            )
+            identifier = tree.xpath(
+                "/x:OAI-PMH/x:ListIdentifiers/x:header/x:identifier", namespaces=NAMESPACES
+            )
+            assert len(identifier) == 1
+            assert identifier[0].text == str(pid_value)
+            datestamp = tree.xpath(
+                "/x:OAI-PMH/x:ListIdentifiers/x:header/x:datestamp", namespaces=NAMESPACES
+            )
+            assert len(datestamp) == 1
+            assert datestamp[0].text == datetime_to_datestamp(record.updated)
+            # Check from:until range
+            with app.test_client() as c:
+                # Check date and datetime timestamps
+                for granularity in (False, True):
+                    result = c.get(
+                        "/oai2d?verb=ListIdentifiers&metadataPrefix=oai_dc"
+                        "&from={0}&until={1}".format(
+                            datetime_to_datestamp(
+                                record.updated - timedelta(1), day_granularity=granularity
+                            ),
+                            datetime_to_datestamp(
+                                record.updated + timedelta(1), day_granularity=granularity
+                            ),
+                        )
+                    )
+                    assert result.status_code == 200
+                    tree = etree.fromstring(result.data)
+                    from_ = tree.xpath("/x:OAI-PMH/x:request/@from", namespaces=NAMESPACES)
+                    assert len(from_) == 1
+                    until = tree.xpath("/x:OAI-PMH/x:request/@until", namespaces=NAMESPACES)
+                    assert len(until) == 1
+                    identifier = tree.xpath(
+                        "/x:OAI-PMH/x:ListIdentifiers/x:header/x:identifier",
+                        namespaces=NAMESPACES,
+                    )
+                    assert len(identifier) == 1
+            # Check from:until range with invalid values
+            with app.test_client() as c:
+                # Check date and datetime timestamps. from should be before until
+                for granularity in (False, True):
+>                   result = c.get(
+                        "/oai2d?verb=ListIdentifiers&metadataPrefix=oai_dc"
+                        "&from={0}&until={1}".format(
+                            datetime_to_datestamp(
+                                record.updated + timedelta(2), day_granularity=granularity
+                            ),
+                            datetime_to_datestamp(
+                                record.updated - timedelta(2), day_granularity=granularity
+                            ),
+                        )
+                    )
+tests/test_verbs.py:1049: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+venv/lib/python3.14/site-packages/werkzeug/test.py:1166: in get
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/testing.py:235: in open
+    response = super().open(
+venv/lib/python3.14/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/webargs/core.py:640: in wrapper
+    parsed_args = self.parse(
+venv/lib/python3.14/site-packages/webargs/core.py:437: in parse
+    data = self._process_location_data(
+venv/lib/python3.14/site-packages/webargs/core.py:391: in _process_location_data
+    data = schema.load(preprocessed_data, **load_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/invenio_rest/serializer.py:116: in load
+    result = super(BaseSchema, self).load(obj, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/marshmallow/schema.py:792: in load
+    return self._do_load(
+venv/lib/python3.14/site-packages/marshmallow/schema.py:974: in _do_load
+    self._invoke_schema_validators(
+venv/lib/python3.14/site-packages/marshmallow/schema.py:1267: in _invoke_schema_validators
+    self._run_validator(
+venv/lib/python3.14/site-packages/marshmallow/schema.py:845: in _run_validator
+    validator_func(output, partial=partial, many=many)
+invenio_oaiserver/verbs.py:93: in validate_verb_and_dates
+    raise ValidationError(_('Date "from" must be before "until".'))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:937: in gettext
+    return get_domain().gettext(string, **variables)
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:931: in get_domain
+    ctx.babel_domain = get_babel().instance.domain_instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:296: in domain_instance
+    return get_babel().domain_instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/werkzeug/utils.py:100: in __get__
+    value = self.fget(obj)  # type: ignore
+            ^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:70: in domain_instance
+    return Domain(domain=self.default_domain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+self = <[AttributeError("'Domain' object has no attribute 'domain'") raised in repr()] Domain object at 0x7f523e6f6350>
+translation_directories = None
+domain = <invenio_i18n.babel.MultidirDomain object at 0x7f523e6b46e0>
+    def __init__(
+        self,
+        translation_directories: str | Iterable[str] | None = None,
+        domain: str = "messages",
+    ) -> None:
+        if isinstance(translation_directories, str):
+            translation_directories = [translation_directories]
+        self._translation_directories = translation_directories
+>       self.domain: list[str] = domain.split(";")
+                                 ^^^^^^^^^^^^
+E       AttributeError: 'MultidirDomain' object has no attribute 'split'
+venv/lib/python3.14/site-packages/flask_babel/__init__.py:752: AttributeError
+------------------------------ Captured log call -------------------------------
+WARNING  opensearch:base.py:280 PUT http://localhost:9200/records-record-v1.0.0-percolators/_doc/oaiset-test0 [status:400 request:0.004s]
+WARNING  testapp:percolator.py:73 RequestError(400, 'mapper_parsing_exception', 'No field mapping can be found for the field with name [title_statement]')
+=============================== warnings summary ===============================
+venv/lib/python3.14/site-packages/flask_admin/contrib/__init__.py:2
+    __import__('pkg_resources').declare_namespace(__name__)
+venv/lib/python3.14/site-packages/flask_admin/contrib/__init__.py:2
+  Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+    __import__('pkg_resources').declare_namespace(__name__)
+venv/lib/python3.14/site-packages/pkg_resources/__init__.py:2560
+  Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+    declare_namespace(parent)
+tests/test_admin.py::test_admin
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oaiserver/original/.venv/lib/python3.14/site-packages/flask_admin/contrib/sqla/view.py:1119: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+    return self.session.query(self.model).get(tools.iterdecode(id))
+tests/test_alembic.py::test_alembic
+    util.warn_deprecated(
+tests/test_invenio_oaiserver.py::test_init
+    warnings.warn(
+    clear_context = _init_context(kwargs)
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oaiserver/original/.venv/lib/python3.14/site-packages/invenio_records/api.py:330: SAWarning: nested transaction already deassociated from connection
+    with db.session.begin_nested():
+tests/test_verbs.py::test_getrecord
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oaiserver/original/tests/test_verbs.py:269: SAWarning: nested transaction already deassociated from connection
+    with db.session.begin_nested():
+tests/test_verbs.py::test_getrecord_with_about
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oaiserver/original/tests/test_verbs.py:350: SAWarning: nested transaction already deassociated from connection
+    with db.session.begin_nested():
+tests/test_verbs.py::test_listmetadataformats_record
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oaiserver/original/tests/test_verbs.py:427: SAWarning: nested transaction already deassociated from connection
+    with db.session.begin_nested():
+tests/test_verbs.py::test_listrecords
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oaiserver/original/tests/test_verbs.py:661: SAWarning: nested transaction already deassociated from connection
+    with db.session.begin_nested():
+tests/test_verbs.py::test_listrecords
+tests/test_verbs.py::test_listrecords
+tests/test_verbs.py::test_listrecords
+tests/test_verbs.py::test_listrecords
+tests/test_verbs.py::test_listrecords
+tests/test_verbs.py::test_listrecords
+tests/test_verbs.py::test_listrecords
+tests/test_verbs.py::test_list_sets_long
+tests/test_verbs.py::test_list_sets_long
+    clear_context = _init_context(kwargs)
+tests/test_verbs.py::test_listidentifiers
+  /home/runner/work/itd-runner/itd-runner/workdir/tests/invenio-oaiserver/original/tests/test_verbs.py:971: SAWarning: nested transaction already deassociated from connection
+    with db.session.begin_nested():
+- generated xml file: /home/runner/work/itd-runner/itd-runner/workdir/artifacts/invenio-oaiserver/original_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.11-final-0 _______________
+Name                                                                 Stmts   Miss  Cover   Missing
+invenio_oaiserver/__init__.py                                            4      0   100%
+invenio_oaiserver/admin.py                                              21      3    86%   47-49
+invenio_oaiserver/alembic/5d25c1981985_add_system_created_field.py      10      1    90%   32
+invenio_oaiserver/alembic/759d47cbdba7_create_oaiserver_branch.py       10      1    90%   23
+invenio_oaiserver/alembic/e655021de0de_create_oiaserver_tables.py       12      2    83%   37-38
+invenio_oaiserver/alembic/f9b1e3f7d3b1_change_datetime_types.py         13      3    77%   28-30
+invenio_oaiserver/config.py                                             54      0   100%
+invenio_oaiserver/errors.py                                              3      0   100%
+invenio_oaiserver/ext.py                                                78      4    95%   71-72, 78-79
+invenio_oaiserver/fetchers.py                                           17      2    88%   25, 39
+invenio_oaiserver/minters.py                                            13      0   100%
+invenio_oaiserver/models.py                                             24      1    96%   80
+invenio_oaiserver/percolator.py                                         72     12    83%   64, 86, 113-134, 141, 173, 183-189
+invenio_oaiserver/provider.py                                           16      0   100%
+invenio_oaiserver/proxies.py                                             4      0   100%
+invenio_oaiserver/query.py                                              61      1    98%   22
+invenio_oaiserver/receivers.py                                           8      1    88%   23
+invenio_oaiserver/response.py                                          191      6    97%   157-161, 254, 260-261
+invenio_oaiserver/resumption_token.py                                   35      0   100%
+invenio_oaiserver/schemas/__init__.py                                    0      0   100%
+invenio_oaiserver/search/__init__.py                                     0      0   100%
+invenio_oaiserver/search/component_templates/__init__.py                 0      0   100%
+invenio_oaiserver/search/component_templates/os-v2/__init__.py           0      0   100%
+invenio_oaiserver/search/component_templates/v7/__init__.py              0      0   100%
+invenio_oaiserver/utils.py                                              90      2    98%   94, 197
+invenio_oaiserver/verbs.py                                              71      5    93%   46-48, 55, 62
+invenio_oaiserver/views/__init__.py                                      0      0   100%
+invenio_oaiserver/views/server.py                                       56     14    75%   21-23, 52-67, 89
+TOTAL                                                                  863     58    93%
+=========================== short test summary info ============================
+FAILED tests/test_verbs.py::test_wrong_verb - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_verbs.py::test_verb_with_control_characters - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_verbs.py::test_identify_with_additional_args - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_verbs.py::test_fail_not_exist_metadataPrefix - AttributeError: 'MultidirDomain' object has no attribute 'split'
+FAILED tests/test_verbs.py::test_listidentifiers - AttributeError: 'MultidirDomain' object has no attribute 'split'
+============ 5 failed, 145 passed, 1 skipped, 75 warnings in 30.00s ============
+ Container docker_services_cli-rabbitmq-1 Stopping 
+ Container docker_services_cli-opensearch-1 Stopping 
+ Container docker_services_cli-postgresql-1 Stopping 
+ Container docker_services_cli-postgresql-1 Stopped 
+ Container docker_services_cli-postgresql-1 Removing 
+ Container docker_services_cli-postgresql-1 Removed 
+ Container docker_services_cli-opensearch-1 Stopped 
+ Container docker_services_cli-opensearch-1 Removing 
+ Container docker_services_cli-opensearch-1 Removed 
+ Container docker_services_cli-rabbitmq-1 Stopped 
+ Container docker_services_cli-rabbitmq-1 Removing 
+ Container docker_services_cli-rabbitmq-1 Removed 
+ Network docker_services_cli_default Removing 
+ Network docker_services_cli_default Removed 
