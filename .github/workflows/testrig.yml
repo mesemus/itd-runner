@@ -92,6 +92,10 @@ on:
         required: false
         type: boolean
         default: false
+      pytest-opts:
+        description: "Extra pytest options per package, e.g. pkg:-x other-pkg:\"-k 'not slow' -v\""
+        required: false
+        type: string
 
 permissions:
   contents: write # Required for pushing reports to the repository
@@ -103,7 +107,7 @@ env:
 
 jobs:
   verify-patches:
-    uses: "oarepo/invenio-testrig/.github/workflows/verify-patches.yml@92be89bda8e264b6d7ffb7bbc9dd4ec79558a7b5"
+    uses: "oarepo/invenio-testrig/.github/workflows/verify-patches.yml@3da8e56c475e7b01387095dfd407a1bb9b6f35b1"
     with:
       name: ${{ inputs.name || 'Invenio Testrig' }}
       python-version: ${{ inputs.python-version }}
@@ -122,3 +126,4 @@ jobs:
       slow-test-splitting: ${{ inputs.slow-test-splitting }}
       use-editable-installation: ${{ inputs.use-editable-installation }}
       skip-audit: ${{ inputs.skip-audit }}
+      pytest-opts: ${{ inputs.pytest-opts }}
