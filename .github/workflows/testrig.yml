@@ -107,7 +107,7 @@ env:
 
 jobs:
   verify-patches:
-    uses: "oarepo/invenio-testrig/.github/workflows/verify-patches.yml@3a919ac62898689006cb37f19b57ea6e1c217a3d"
+    uses: "oarepo/invenio-testrig/.github/workflows/verify-patches.yml@63bd958671a1cfb7df333e2d122d5971de9ea1d2"
     with:
       name: ${{ inputs.name || 'Invenio Testrig' }}
       python-version: ${{ inputs.python-version }}
