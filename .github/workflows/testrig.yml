@@ -72,6 +72,11 @@ on:
         required: false
         type: boolean
         default: false
+      e2e-a11y-warnings:
+        description: "Report accessibility violations of the E2E UI tests as warnings. Default: they fail the tests."
+        required: false
+        type: boolean
+        default: false
       ignore-uv-lock:
         description: "Ignore uv.lock files and use latest compatible versions"
         required: false
@@ -122,6 +127,7 @@ jobs:
       repository: ${{ inputs.repository }}
       e2e: ${{ inputs.e2e }}
       e2e-ui: ${{ inputs.e2e-ui }}
+      e2e-a11y-warnings: ${{ inputs.e2e-a11y-warnings }}
       ignore-uv-lock: ${{ inputs.ignore-uv-lock }}
       slow-test-splitting: ${{ inputs.slow-test-splitting }}
       use-editable-installation: ${{ inputs.use-editable-installation }}
